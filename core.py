@@ -234,7 +234,7 @@ def ask_gemini(prompt, required_field, images=None, labels=None):
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
                 result = json.loads(text)
-                if not result.get(required_field) and result.get(required_field) != 0:
+                if not isinstance(result, dict) or result.get(required_field) in (None, "", []):  # fit=false — это ответ, а не сбой
                     raise ValueError(f"в ответе нет поля «{required_field}»")
                 print(f"[ok] Gemini ({model}) ответил")
                 # удачную модель ставим первой для следующих запросов

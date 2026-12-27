@@ -544,10 +544,10 @@ def single_post(style, by_id, lib, state, extra=""):
         if not photos and style != "event" or len(text) < MIN_TEXT and not photos:
             reject(lib, item)
             continue
-        choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "headline",
+        choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
                             images=[small(p[1]) for p in photos])
         good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:3]
-        if not choice.get("fit") or (not good and style != "event"):
+        if choice.get("fit") is not True or not choice.get("headline") or (not good and style != "event"):
             print(f"[..] Не взят (fit={choice.get('fit')}, фото={choice.get('photos')}): {choice.get('reason') or 'без причины'}")
             reject(lib, item)
             continue
