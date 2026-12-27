@@ -207,24 +207,55 @@ def link_items(page, base):
     return out[:KEEP_PER_SOURCE]
 
 
+def bigger(u):
+    """Адрес оригинала вместо уменьшенной копии: Wix, WordPress (-300x200), Cafe24/Shopify и похожие."""
+    m = re.match(r"(https?://static\.wixstatic\.com/media/[^/]+)/v1/", u)
+    if m:
+        return m.group(1)
+    return re.sub(r"[-_]\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)\b)", "", u, flags=re.I)
+
+
+IMG_FILE = re.compile(r"\.(?:jpe?g|png|webp)(?:$|[?&#])", re.I)
+LAZY_RE = re.compile(r"""\b(?:data-[\w-]*(?:src|original|image|large|full|url|lazy)[\w-]*|src|ec-data-src)=["']([^"']+)["']""", re.I)
+
+
 def gallery_items(page, base):
-    """Страница-галерея: каждая работа — отдельная запись (подпись к фото + само фото)."""
-    name, out = page_title(page), []
-    alts = {}
-    for tag in re.findall(r"(?is)<img\b[^>]*>", page):
-        alt = re.search(r'\balt=["\']([^"\']*)', tag)
-        for u in core.IMG_ATTR_RE.findall(tag) + [core._best_from_srcset(x) for x in core.SRCSET_RE.findall(tag)]:
-            if alt and u:
-                alts[core.photo_key(urljoin(base, html.unescape(u.strip())))] = clean_text(alt.group(1), 200)
-    # картинка для соцсетей (og:image) - обычно логотип: берём только то, что стоит на самой странице
-    metas = {core.photo_key(urljoin(base, html.unescape(u))) for tag in re.findall(r"(?is)<meta\b[^>]*(?:og|twitter):image[^>]*>", page)
-             for u in re.findall(r'content=["\']([^"\']+)', tag)}
-    for u in article_image_urls(page, base):
-        key = core.photo_key(u)
-        if key in metas and key not in alts:
+    """Страница-галерея: каждая работа — отдельная запись (подпись к фото + само фото).
+    Если превью ведёт на большое фото, берём большое."""
+    name = page_title(page)
+    body = re.sub(r"(?is)<!--.*?-->|<(script|style|nav|header|footer|form)\b[^>]*>.*?</\1>", " ", page)
+    out, seen, link = [], {}, ""
+    for tag in re.findall(r"(?is)</a>|<[a-z][^>]*>", body):
+        low = tag[:8].lower()
+        if low.startswith("</a"):
+            link = ""
             continue
-        mark = hashlib.sha1(key.encode()).hexdigest()[:10]
-        out.append({"title": alts.get(key) or name, "link": f"{base}#{mark}", "date": "", "text": alts.get(key, ""), "img": u})
+        if re.match(r"(?i)<a\s", tag):
+            m = re.search(r"""href=["']([^"']+)""", tag)
+            link = m.group(1) if m and IMG_FILE.search(m.group(1)) else ""
+            found = [link] if link else []
+        elif low.startswith(("<img", "<source")):
+            w = re.search(r"""\bwidth=["']?(\d+)""", tag)
+            if w and int(w.group(1)) < 120 and not link:
+                continue
+            sets = [core._best_from_srcset(x) for x in core.SRCSET_RE.findall(tag)]
+            found = [link] if link else (sets + [x for x in LAZY_RE.findall(tag) if not x.startswith("data:")])[:1]
+        else:
+            found = re.findall(r"""background(?:-image)?\s*:[^;"']*url\((?:&quot;|["'])?([^)"'&]+)""", tag)[:1]
+        alt = re.search(r"""\b(?:alt|title|data-caption)=["']([^"']*)""", tag)
+        alt = clean_text(alt.group(1), 200) if alt else ""
+        for u in found:
+            u = urljoin(base, html.unescape(u.strip()))
+            key = core.photo_key(bigger(u))
+            if not u.startswith("http") or core.BAD_IMG_WORDS.search(u):
+                continue
+            if key in seen:
+                if alt and not seen[key]["text"]:
+                    seen[key].update(title=alt, text=alt)
+                continue
+            mark = hashlib.sha1(key.encode()).hexdigest()[:10]
+            seen[key] = {"title": alt or name, "link": f"{base}#{mark}", "date": "", "text": alt, "img": u}
+            out.append(seen[key])
     return out[:KEEP_PER_SOURCE]
 
 
@@ -296,7 +327,7 @@ def load_page(item, src):
         shots = [f"https://i.ytimg.com/vi/{m.group(1)}/{n}.jpg" for n in ("maxresdefault", "sddefault")] if m else []
         return item.get("text", ""), shots
     if item.get("img"):
-        return f"Подпись к фото: {item['text']}" if item.get("text") else "", [item["img"]]
+        return f"Подпись к фото: {item['text']}" if item.get("text") else "", list(dict.fromkeys([bigger(item["img"]), item["img"]]))
     try:
         r = get(item["link"])
     except Exception as e:
