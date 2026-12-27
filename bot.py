@@ -12,6 +12,7 @@
 Источники — sources.json. Российских источников нет и быть не должно (решение пользователя).
 """
 import calendar
+import hashlib
 import datetime as dt
 import html
 import json
@@ -206,6 +207,22 @@ def link_items(page, base):
     return out[:KEEP_PER_SOURCE]
 
 
+def gallery_items(page, base):
+    """Страница-галерея: каждая работа — отдельная запись (подпись к фото + само фото)."""
+    name, out = page_title(page), []
+    alts = {}
+    for tag in re.findall(r"(?is)<img\b[^>]*>", page):
+        alt = re.search(r'\balt=["\']([^"\']*)', tag)
+        for u in core.IMG_ATTR_RE.findall(tag) + [core._best_from_srcset(x) for x in core.SRCSET_RE.findall(tag)]:
+            if alt and u:
+                alts[core.photo_key(urljoin(base, html.unescape(u.strip())))] = clean_text(alt.group(1), 200)
+    for u in article_image_urls(page, base):
+        key = core.photo_key(u)
+        mark = hashlib.sha1(key.encode()).hexdigest()[:10]
+        out.append({"title": alts.get(key) or name, "link": f"{base}#{mark}", "date": "", "text": alts.get(key, ""), "img": u})
+    return out[:KEEP_PER_SOURCE]
+
+
 def collect(src):
     """Все записи одного источника. Бросает ошибку, если сайт не открылся."""
     if src["kind"] == "youtube":
@@ -217,6 +234,8 @@ def collect(src):
     own = {"title": page_title(page) or src["name"], "link": src["url"], "date": page_date(page), "text": ""}
     if src["kind"] == "page":
         return [own]
+    if src["kind"] == "gallery":
+        return gallery_items(page, r.url)
     items = []
     for tag in re.findall(r"(?is)<link\b[^>]+application/(?:rss|atom)\+xml[^>]*>", page):
         href = re.search(r'href=["\']([^"\']+)', tag)
@@ -271,6 +290,8 @@ def load_page(item, src):
         m = re.search(r"(?:v=|shorts/)([\w-]{11})", item["link"])
         shots = [f"https://i.ytimg.com/vi/{m.group(1)}/{n}.jpg" for n in ("maxresdefault", "sddefault")] if m else []
         return item.get("text", ""), shots
+    if item.get("img"):
+        return f"Подпись к фото: {item['text']}" if item.get("text") else "", [item["img"]]
     try:
         r = get(item["link"])
     except Exception as e:
@@ -500,7 +521,7 @@ def candidates(style, by_id, lib, state):
     out = []
     for key, it in lib["items"].items():
         src = by_id.get(it["src"])
-        if not src or src["section"] not in SECTIONS[style] or key in bad or already_posted(it["title"], it["link"], state):
+        if not src or src["section"] not in SECTIONS[style] or key in bad or already_posted("" if it.get("img") else it["title"], it["link"], state):
             continue
         if src["country"] == "US" and us_full and style not in ("event", "review"):
             continue
@@ -717,13 +738,15 @@ def check_sources(sources, lib):
 def photo_sheets(sources, lib):
     """Листы с фото каждого источника (без ИИ): посмотреть глазами, настоящие ли работы. Кладёт их в preview/."""
     from PIL import ImageDraw
-    chosen = [s for s in sources if s["section"] in ("idea", "trend") and s["kind"] != "youtube"]
+    chosen = [s for s in sources if s.get("new")] or \
+             [s for s in sources if s["section"] in ("idea", "trend") and s["kind"] != "youtube"]
+    crawl(chosen, lib, ids=[s["id"] for s in chosen])
 
     def one(src):
         items = [i for i in lib["items"].values() if i["src"] == src["id"]]
         items.sort(key=lambda i: i["date"], reverse=True)
         shots = []
-        for it in items[:7]:
+        for it in items[:9]:
             try:
                 shots += fetch_photos(load_page(it, src)[1], [p[2] for p in shots], limit=2, tries=5)
             except Exception as e:
@@ -772,6 +795,7 @@ def main():
         return
     if MODE == "photos":
         photo_sheets(sources, lib)
+        _save("library.json", lib)
         return
     if MODE == "chatid":
         show_chat_ids()
