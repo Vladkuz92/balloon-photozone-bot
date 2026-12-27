@@ -37,7 +37,7 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.balloonista.com/blog/",
-  "active": true
+  "active": false
  },
  {
   "id": "ultimate-balloon",
@@ -67,7 +67,7 @@
   "section": "idea",
   "kind": "site",
   "url": "https://kikibaloniki.com/dekoracje-balonowe-realizacje/blog/",
-  "active": true
+  "active": false
  },
  {
   "id": "przeplatane-marzeniami",
@@ -97,7 +97,7 @@
   "section": "idea",
   "kind": "site",
   "url": "https://aerostudio.in.ua/uk/catalog/photo-zone/",
-  "active": true
+  "active": false
  },
  {
   "id": "gemar-usa",
@@ -197,7 +197,7 @@
   "section": "trend",
   "kind": "site",
   "url": "https://cursosyestrategias.com/tendencias-decoracion-con-globos-2026/",
-  "active": true
+  "active": false
  },
  {
   "id": "joy-expressions",
@@ -277,7 +277,7 @@
   "section": "technique",
   "kind": "site",
   "url": "https://www.burtonandburton.com/blog/organic-balloon-garland.aspx",
-  "active": true
+  "active": false
  },
  {
   "id": "starry-sky-balloon",
@@ -297,7 +297,7 @@
   "section": "technique",
   "kind": "site",
   "url": "https://theverybestballoonblog.blogspot.com/",
-  "active": true
+  "active": false
  },
  {
   "id": "world-balloon-festival",
@@ -497,7 +497,7 @@
   "section": "idea",
   "kind": "page",
   "url": "https://www.kvadratu.lt/dekoravimas-balionais/",
-  "active": true
+  "active": false
  },
  {
   "id": "sempertex-deutschland",
@@ -527,7 +527,7 @@
   "section": "trend",
   "kind": "site",
   "url": "https://ballonwerk.at/transparenter-luftballon/",
-  "active": true
+  "active": false
  },
  {
   "id": "north-shore-balloon-decor",
@@ -627,7 +627,7 @@
   "section": "technique",
   "kind": "youtube",
   "url": "https://www.youtube.com/playlist?list=PLuK0AoH41EuOUnML9l3YPbP2RcHLtOnjO",
-  "active": true
+  "active": false
  },
  {
   "id": "cv-linens",
@@ -667,7 +667,7 @@
   "section": "technique",
   "kind": "site",
   "url": "https://balloons.online/blog/",
-  "active": true
+  "active": false
  },
  {
   "id": "balloon-art-online",
@@ -677,7 +677,7 @@
   "section": "technique",
   "kind": "site",
   "url": "https://www.balloonartonline.com/blog/",
-  "active": true
+  "active": false
  },
  {
   "id": "digital-moments",
@@ -807,7 +807,7 @@
   "section": "idea",
   "kind": "site",
   "url": "https://velyneballoon.blogspot.com/",
-  "active": true
+  "active": false
  },
  {
   "id": "sano",
@@ -837,7 +837,7 @@
   "section": "idea",
   "kind": "site",
   "url": "http://www.szqqzs.com/",
-  "active": true
+  "active": false
  },
  {
   "id": "huahua",
@@ -847,7 +847,7 @@
   "section": "idea",
   "kind": "site",
   "url": "http://www.hhqiqiu.com/lists/9.html",
-  "active": true
+  "active": false
  },
  {
   "id": "beautifly",
@@ -1027,7 +1027,7 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.happyballoon.de/unsere-services/blog/",
-  "active": true
+  "active": false
  },
  {
   "id": "balloonking",
@@ -1047,6 +1047,6 @@
   "section": "technique",
   "kind": "site",
   "url": "https://www.partydekor.se/blogg/",
-  "active": true
+  "active": false
  }
 ]
