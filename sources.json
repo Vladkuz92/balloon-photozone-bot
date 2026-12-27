@@ -7,7 +7,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://vibeballoons.com/blog",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "the-balloon-guy",
@@ -17,7 +18,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.theballoonguyla.com/portfolio/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "partistry-balloons",
@@ -27,7 +29,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://partistryballoons.com/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloonista",
@@ -47,7 +50,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://ultimateballoon.co.uk/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "love-balloon-studio",
@@ -57,7 +61,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://loveballoonstudio.com.au/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "kiki-baloniki",
@@ -77,7 +82,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://przeplatanemarzeniami.pl/scianki-balonowe/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "gaudeo",
@@ -87,7 +93,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://gaudeo.pl/realizacje/realizacje/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "aerostudio",
@@ -117,7 +124,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.party-box-usa.com/blog",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "cody-balloons",
@@ -127,7 +135,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://codyballoons.com/blog/",
-  "active": false
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloon-planet",
@@ -137,7 +146,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://balloonplanet.blog/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "long-island-balloons-decor",
@@ -147,7 +157,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.longislandballoonsdecor.com/blog",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "hico",
@@ -157,27 +168,30 @@
   "section": "trend",
   "kind": "site",
   "url": "https://hicomemphis.com/academy/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloons-galore",
   "name": "Balloons Galore",
   "country": "AU",
   "country_name": "Австралия",
-  "section": "trend",
+  "section": "idea",
   "kind": "site",
   "url": "https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "eli-decor",
   "name": "Eli Decor",
   "country": "ES",
   "country_name": "Испания",
-  "section": "trend",
+  "section": "idea",
   "kind": "site",
   "url": "https://www.elidecor.es/blog",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "moderndeco",
@@ -407,7 +421,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://fantasyballoonstudio.com/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "atlanta-balloon-designer",
@@ -417,7 +432,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.atlantaballoondesigner.com/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "party-perks",
@@ -427,7 +443,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://partyperksstl.com/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "alina-balloon",
@@ -437,7 +454,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://alinaballoon.com/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloons-by-liliia",
@@ -447,7 +465,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://balloonsbyliliia.com/balloon-decoration-ideas-2027.html",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "myballoons",
@@ -457,7 +476,8 @@
   "section": "idea",
   "kind": "page",
   "url": "https://uamedia.ca/articles/aerodyzayn-u-kanadi-istoriya-myballoons-ca/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloon-co-uk",
@@ -467,7 +487,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://balloon.co.uk/archive/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "eleyce",
@@ -477,7 +498,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "fairytale-balloons",
@@ -487,7 +509,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.fairytaleballoons.com.au/blogs/balloon-popping-blog",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "kvadratu",
@@ -507,7 +530,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.sempertex-deutschland.de/trendwatch-2026-welche-ballonfarben-formen-und-looks-dominieren-die-kommende-saison/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "ballonking",
@@ -517,7 +541,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://ballonking.ch/en/blogs/ballonking",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "ballonwerk",
@@ -534,20 +559,22 @@
   "name": "North Shore Balloon Decor",
   "country": "",
   "country_name": "",
-  "section": "trend",
+  "section": "idea",
   "kind": "site",
   "url": "https://www.northshoreballoondecor.com/blogs/news",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloon-bay",
   "name": "Balloon Bay",
   "country": "US",
   "country_name": "США",
-  "section": "trend",
+  "section": "idea",
   "kind": "site",
   "url": "https://balloonbay.us/balloon-decoration-trends-2026/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "tk-balloons",
@@ -567,17 +594,19 @@
   "section": "trend",
   "kind": "site",
   "url": "https://bristowdirect.com/blogs/news",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "wilhelmina-balloons",
   "name": "Wilhelmina Balloons",
   "country": "",
   "country_name": "",
-  "section": "trend",
+  "section": "idea",
   "kind": "site",
   "url": "https://wilhelminaballoons.com/balloon-garland-ideas-2026/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "globolandia",
@@ -587,7 +616,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://globolandia.es/blog",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "amazing-party-life",
@@ -597,7 +627,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://amazingpartylife.com.au/blogs/news",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloons4you",
@@ -777,7 +808,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.balloonart-japan.com/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "loved-up-balloons",
@@ -787,7 +819,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://lovedup-balloons.com/case/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloon-kitchen",
@@ -797,7 +830,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://balloon-kitchen.com/blogs/column",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "velyne",
@@ -817,7 +851,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.sano.co.kr/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "miqixuan",
@@ -827,7 +862,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://qq.miqixuan.com/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "shenzhen-balloon-decor",
@@ -857,7 +893,8 @@
   "section": "idea",
   "kind": "page",
   "url": "https://www.beautiflyballoon.com/backdrop-and-balloon-garland-decoration-balloon-hk",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "hk-parties",
@@ -867,7 +904,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://hkparties.com/blog/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "sweet-balloon",
@@ -877,7 +915,8 @@
   "section": "idea",
   "kind": "page",
   "url": "https://www.sweet-balloon.com/%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80%E5%B1%95%E7%A4%BA/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "huachi",
@@ -887,7 +926,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://huachiballoon.com.tw/portfolio-item/%E3%80%90%E5%90%88%E8%BC%AF%E3%80%91%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "that-balloons",
@@ -897,7 +937,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "artsy-balloons",
@@ -907,7 +948,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://artsyballoons.com/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "monparty",
@@ -917,7 +959,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://monparty.vn/product/mau-trang-tri-sinh-nhat-be-trai-dep-nhat-2026/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "cherishx",
@@ -937,7 +980,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.sloshout.com/blog/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloons-n-beyond",
@@ -947,7 +991,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://balloonsnbeyond.com/luxury-balloon-decoration-dubai-trends-2026",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "eventify",
@@ -957,7 +1002,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://eventifydubai.com/blog/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "kreashop",
@@ -967,7 +1013,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.kreashop.it/trend-eventi-2026-balloon-art-organica-legno/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "palloncini-a-domicilio",
@@ -977,7 +1024,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://www.pallonciniadomicilio.it/balloon-art-matrimonio-idee-personalizzate-che-lasciano-gli-invitati-a-bocca-aperta/",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "bar-ballons",
@@ -997,7 +1045,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://ideafete.com/blogs/idees-fete",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "the-art-of-balloons",
@@ -1007,7 +1056,8 @@
   "section": "idea",
   "kind": "site",
   "url": "https://theartofballoons.nl/blog/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "partypro",

@@ -52,8 +52,9 @@ HOLIDAYS = {(2, 14): "День святого Валентина", (3, 8): "8 М
 LABELS = {"idea": "🎈 Идея дня", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
           "compare": "🌍 Как делают в разных странах", "review": "📈 Обзор месяца", "holiday": "📅 Скоро праздник",
           "event": "🏆 Событие"}
-SECTIONS = {"idea": ("idea",), "technique": ("technique",), "trend": ("trend",), "world": ("idea", "trend"),
-            "compare": ("idea", "trend"), "review": ("trend", "idea"), "holiday": ("idea", "trend", "technique"),
+# раздел idea — студии с настоящими работами (фото просмотрены глазами); решение пользователя 27.12.2026: упор на них
+SECTIONS = {"idea": ("idea",), "technique": ("technique",), "trend": ("trend", "idea"), "world": ("idea",),
+            "compare": ("idea",), "review": ("trend", "idea"), "holiday": ("idea",),
             "event": ("event",)}
 
 RUSSIA_RE = re.compile(r"\+7[\s(\-]*[3489]\d\d|\bRussia\b|\bMoscow\b|Росси[яий]|Москв[аеы]|Санкт-Петербург|vk\.com/", re.I)
