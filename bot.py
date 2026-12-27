@@ -216,8 +216,13 @@ def gallery_items(page, base):
         for u in core.IMG_ATTR_RE.findall(tag) + [core._best_from_srcset(x) for x in core.SRCSET_RE.findall(tag)]:
             if alt and u:
                 alts[core.photo_key(urljoin(base, html.unescape(u.strip())))] = clean_text(alt.group(1), 200)
+    # картинка для соцсетей (og:image) - обычно логотип: берём только то, что стоит на самой странице
+    metas = {core.photo_key(urljoin(base, html.unescape(u))) for tag in re.findall(r"(?is)<meta\b[^>]*(?:og|twitter):image[^>]*>", page)
+             for u in re.findall(r'content=["\']([^"\']+)', tag)}
     for u in article_image_urls(page, base):
         key = core.photo_key(u)
+        if key in metas and key not in alts:
+            continue
         mark = hashlib.sha1(key.encode()).hexdigest()[:10]
         out.append({"title": alts.get(key) or name, "link": f"{base}#{mark}", "date": "", "text": alts.get(key, ""), "img": u})
     return out[:KEEP_PER_SOURCE]
