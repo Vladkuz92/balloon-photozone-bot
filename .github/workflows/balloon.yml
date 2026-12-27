@@ -47,11 +47,14 @@ jobs:
         run: python bot.py
       - name: Сохранить пробный пост
         if: ${{ inputs.dry_run && hashFiles('preview/post.txt') != '' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview
-          path: preview/
-          retention-days: 7
+        run: |
+          # ветка preview: только последний пробный пост, на работу бота не влияет
+          tmp=$(mktemp -d) && cp -r preview/. "$tmp" && cd "$tmp"
+          git init -q -b preview && git add -A
+          git -c user.name=balloon-bot -c user.email=bot@users.noreply.github.com commit -q -m "Пробный пост"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" preview
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Запомнить опубликованное
         run: |
           git add -A -- '*.json'
