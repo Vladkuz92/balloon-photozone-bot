@@ -107,8 +107,7 @@
   "kind": "gallery",
   "url": "https://aerostudio.in.ua/uk/catalog/photo-zone/",
   "active": true,
-  "note": "",
-  "new": true
+  "note": ""
  },
  {
   "id": "gemar-usa",
@@ -1829,8 +1828,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://balonkypraha.cz/cs/balonkova-vyzdoba-dekorace",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balonkar",
@@ -1940,7 +1939,7 @@
   "kind": "gallery",
   "url": "https://paslaugos.lt/aksominis-debeselis-ab958",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "baliono-misija",
@@ -1951,7 +1950,7 @@
   "kind": "gallery",
   "url": "https://paslaugos.lt/baliono-misija-ib440",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "visos-vent-s",
@@ -1994,8 +1993,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://paslaugos.lt/big-day-decor-siauliai-jv419",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "svajoni-vent-s",
@@ -2006,6 +2005,6 @@
   "kind": "gallery",
   "url": "https://paslaugos.lt/svajoniu-sventes-rv969",
   "active": true,
-  "new": true
+  "note": ""
  }
 ]
