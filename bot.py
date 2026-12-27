@@ -212,6 +212,7 @@ def bigger(u):
     m = re.match(r"(https?://static\.wixstatic\.com/media/[^/]+)/v1/", u)
     if m:
         return m.group(1)
+    u = u.replace("paslaugos-img.dgn.lt/gallery_12_", "paslaugos-img.dgn.lt/gallery_10_")
     return re.sub(r"[-_]\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)\b)", "", u, flags=re.I)
 
 
@@ -247,7 +248,7 @@ def gallery_items(page, base):
         for u in found:
             u = urljoin(base, html.unescape(u.strip()))
             key = core.photo_key(bigger(u))
-            if not u.startswith("http") or core.BAD_IMG_WORDS.search(u):
+            if not u.startswith("http") or core.BAD_IMG_WORDS.search(u) or re.search(r"\.mp4|/profile_\d", u):
                 continue
             if key in seen:
                 if alt and not seen[key]["text"]:
@@ -782,7 +783,7 @@ def photo_sheets(sources, lib):
         items = [i for i in lib["items"].values() if i["src"] == src["id"]]
         items.sort(key=lambda i: i["date"], reverse=True)
         shots = []
-        for it in items[:9]:
+        for it in items[:16]:
             try:
                 shots += fetch_photos(load_page(it, src)[1], [p[2] for p in shots], limit=2, tries=5)
             except Exception as e:

@@ -38,15 +38,10 @@
   "country": "GB",
   "country_name": "Великобритания",
   "section": "idea",
-  "kind": "gallery",
+  "kind": "site",
   "url": "https://www.balloonista.com/blog/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "ultimate-balloon",
@@ -79,12 +74,7 @@
   "kind": "gallery",
   "url": "https://kikibaloniki.com/dekoracje-balonowe-realizacje/blog/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "нет подходящих фото"
-  ]
+  "note": ""
  },
  {
   "id": "przeplatane-marzeniami",
@@ -118,11 +108,7 @@
   "url": "https://aerostudio.in.ua/uk/catalog/photo-zone/",
   "active": true,
   "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "нет подходящих фото"
-  ]
+  "new": true
  },
  {
   "id": "gemar-usa",
@@ -539,15 +525,10 @@
   "country": "LT",
   "country_name": "Литва",
   "section": "idea",
-  "kind": "gallery",
+  "kind": "page",
   "url": "https://www.kvadratu.lt/dekoravimas-balionais/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "page",
-   "сайт не пускает бота"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "sempertex-deutschland",
@@ -1131,15 +1112,10 @@
   "country": "SE",
   "country_name": "Швеция",
   "section": "technique",
-  "kind": "gallery",
+  "kind": "site",
   "url": "https://www.partydekor.se/blogg/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "deglob",
@@ -1204,13 +1180,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.suenosyfantasias.com/decoracion-eventos-bogota",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "fiesta-y-deco",
@@ -1242,13 +1213,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "http://www.misterglobo.com.ar/photo5.html",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "eventoons",
@@ -1258,13 +1224,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.eventoons.cl/wp/decoracion-con-globos-galeria/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "globoschile",
@@ -1274,13 +1235,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.globoschile.com/quienes-somos.html",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "per-balloons",
@@ -1312,13 +1268,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://topballon.com.br/trabalhos-realizados",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "adriele-festas",
@@ -1361,13 +1312,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "http://dadobaloes.com.br/portfolio.php",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "mariazinha-bal-es",
@@ -1388,13 +1334,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.lualue.com.br/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "одно фото и коллаж"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "delu-balloon",
@@ -1404,13 +1345,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.deluballoon.com.br/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "рекламная картинка"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "dan-pierre",
@@ -1443,12 +1379,7 @@
   "kind": "gallery",
   "url": "https://www.charmingballoon.co.kr/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "боту видна только одна работа"
-  ]
+  "note": ""
  },
  {
   "id": "one-balloon",
@@ -1459,12 +1390,7 @@
   "kind": "gallery",
   "url": "https://oneballoon.co.kr/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "только одно фото"
-  ]
+  "note": ""
  },
  {
   "id": "booleoneun-art",
@@ -1474,13 +1400,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.boolaneon.co.kr/?idx=426",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "боту виден только логотип"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloonity-party",
@@ -1502,12 +1423,7 @@
   "kind": "gallery",
   "url": "https://lagomstory.com/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "site",
-   "боту виден только логотип"
-  ]
+  "note": ""
  },
  {
   "id": "more-shiny-party",
@@ -1561,13 +1477,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.hunnyballon.com/firstbirthday",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "боту виден только логотип"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "balloon-project",
@@ -1577,13 +1488,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.blnprjt.com/content/content.php?cont=references",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "yoonseul-atelier",
@@ -1593,13 +1499,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://yoonseul.winnerweb.kr/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "только одно фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "oryzae-celebrations",
@@ -1631,13 +1532,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "http://www.pifaqiqiu.com/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "нет подходящих фото"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "ssf-guangzhou",
@@ -1659,12 +1555,7 @@
   "kind": "gallery",
   "url": "https://gzyzqq.com/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "только одно фото"
-  ]
+  "note": ""
  },
  {
   "id": "zero-meter-chengdu",
@@ -1707,13 +1598,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://balloonjjj.com/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "коллажи"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "20balloon",
@@ -1746,12 +1632,7 @@
   "kind": "gallery",
   "url": "https://bubbleballoonhk.com/",
   "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "только одно фото"
-  ]
+  "note": ""
  },
  {
   "id": "ball-ball-expert",
@@ -1761,13 +1642,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.ballball.store/",
-  "active": true,
-  "note": "",
-  "new": true,
-  "was": [
-   "gallery",
-   "боту виден только логотип"
-  ]
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "sweet-balloon-gallery",
@@ -1799,7 +1675,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://bsjd.de/ballondeko",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "ballontom",
@@ -1809,7 +1686,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.ballontom.de/ballondekorationen/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "die-ballonkuenstler",
@@ -1820,7 +1698,7 @@
   "kind": "gallery",
   "url": "https://www.die-ballonkuenstler.de/ballonkunst/ballongirlanden",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "ballooni",
@@ -1830,8 +1708,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.ballooni.de/galerie.html",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "ballonladen-in-der-naehe",
@@ -1841,7 +1719,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.ballonladen-in-der-naehe.com/galerie",
-  "active": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "luftballonwelt",
@@ -1852,7 +1731,7 @@
   "kind": "gallery",
   "url": "https://www.luftballonwelt.at/ballondekorationen.html",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "jakalila",
@@ -1862,7 +1741,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://jakalila.fr/arches-decors-en-ballons/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "pic-event",
@@ -1873,7 +1753,7 @@
   "kind": "gallery",
   "url": "https://www.pic-event.fr/portfolio/decoration-de-ballons-pour-les-particuliers/",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "my-happy-company",
@@ -1883,7 +1763,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://my-happy-company.com/organisateurevenementsvannes/decorateurevenement",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "synergie-photo-animation",
@@ -1893,8 +1774,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.synergiephotoanimation.fr/decoration-evenementielle/nos-creations-ballons-arches-decoration/",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "arche-de-ballons-idf",
@@ -1904,7 +1785,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.arche-de-ballons.fr/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "une-fee-enchantee",
@@ -1915,7 +1797,7 @@
   "kind": "gallery",
   "url": "https://www.unefeeenchantee.fr/about-1",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "art-ballon",
@@ -1925,7 +1807,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.artballon.be/nos-creations/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balondekor",
@@ -1935,7 +1818,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.balondekor.cz/portfolio/organicka-balonkova-girlanda/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balonky-praha",
@@ -1956,7 +1840,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://balonkar.cz/balonkove-dekorace-na-akce/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "bablfuk",
@@ -1966,8 +1851,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.bablfuk.cz/",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "bam-bam-balloons",
@@ -1977,7 +1862,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.bambamballoons.co.uk/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloonista-gallery",
@@ -1988,7 +1874,7 @@
   "kind": "gallery",
   "url": "https://www.balloonista.com/gallery/",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "tricky-the-twister",
@@ -1999,7 +1885,7 @@
   "kind": "gallery",
   "url": "https://www.trickythetwister.co.uk/decor",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "london-balloons",
@@ -2009,7 +1895,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.londonballoons.net/balloon-gallery/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloon-inspirations",
@@ -2019,7 +1906,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://ballooninspirations.com/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "shenanigans",
@@ -2029,7 +1917,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://www.shenanigans.events/",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "party-inbox",
@@ -2040,7 +1929,7 @@
   "kind": "gallery",
   "url": "https://paslaugos.lt/party-inbox-pb295",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "aksominis-debes-lis",
@@ -2072,8 +1961,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://paslaugos.lt/diana-dp314",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "mon-siurprizai-ir-dekoras",
@@ -2083,8 +1972,8 @@
   "section": "idea",
   "kind": "gallery",
   "url": "https://paslaugos.lt/mon-siurprizai-ir-dekoras-mv2431",
-  "active": true,
-  "new": true
+  "active": false,
+  "note": "не подошло"
  },
  {
   "id": "r-ta-sereikien",
@@ -2095,7 +1984,7 @@
   "kind": "gallery",
   "url": "https://paslaugos.lt/ruta-sereikiene-rv1714",
   "active": true,
-  "new": true
+  "note": ""
  },
  {
   "id": "big-day-decor",
