@@ -3,23 +3,36 @@
 > Для бота `balloon-ideas-bot`. Рабочий список - `sources.json` в репозитории, здесь копия для чтения.
 > Российских источников не брать; упор на студии с настоящими работами (решения пользователя 27.12.2026). Цель - 300: Европа 110, Азия 90, США и Канада 40, Латинская Америка 25, Ближний Восток и Африка 20, Австралия и Новая Зеландия 15.
 
-**27.12.2026: рабочих 68 из 105.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото.
+**27.12.2026: рабочих 82 из 155.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото.
 «Последняя» - дата самой свежей записи, «-» - сайт дат не показывает.
 
-## Студии с настоящими работами (идеи, мир, сравнение) (29)
+## Студии с настоящими работами (идеи, мир, сравнение) (43)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
 | Австралия | [Balloons Galore](https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/) | 2026-11-04 |  |
 | Австралия | [Fairytale Balloons](https://www.fairytaleballoons.com.au/blogs/balloon-popping-blog) | 2026-06-16 |  |
 | Австралия | [Love Balloon Studio](https://loveballoonstudio.com.au/blog/) | 2026-10-26 |  |
+| Аргентина | [Viví Globos](https://viviglobos.com.ar/pages/galeria-arcodeco.html) | - |  |
+| Бразилия | [Adriele Festas](https://adrielefestas.com.br/) | - |  |
+| Бразилия | [Balloon Binha](https://balloonbinha.com.br/blog-balloon-binha/) | 2026-05-20 |  |
+| Бразилия | [Bambalalão](https://www.bambalalaodecoracao.com.br/) | - |  |
+| Бразилия | [Universo Decorado](https://universodecorado.com.br/decoracao-com-baloes/) | - |  |
 | Великобритания | [Ultimate Balloon](https://ultimateballoon.co.uk/blog/) | 2026-10-19 |  |
 | Великобритания | [balloon.co.uk](https://balloon.co.uk/archive/) | - |  |
+| Гонконг | [20Balloon](https://www.20balloon.com/) | - |  |
+| Гонконг | [BalloonBoBo](https://www.balloonbobo.com/baby-setup) | - |  |
 | Гонконг | [Beautifly](https://www.beautiflyballoon.com/backdrop-and-balloon-garland-decoration-balloon-hk) | - |  |
 | Испания | [Eleyce](https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/) | 2026-12-24 |  |
 | Испания | [Eli Decor](https://www.elidecor.es/blog) | - |  |
 | Канада | [MyBalloons](https://uamedia.ca/articles/aerodyzayn-u-kanadi-istoriya-myballoons-ca/) | 2026-11-02 |  |
 | Китай | [Miqixuan](https://qq.miqixuan.com/) | - |  |
+| Китай | [Sainuomei Xi'an](https://xianceremony.com/qiqiu/) | - |  |
+| Колумбия | [Fiesta Box](https://www.fiestaboxco.com/arcos-de-globos-y-decoraciones) | - |  |
+| Корея | [Balloonity Party](https://balloonityparty.com/graduation-reference) | - |  |
+| Корея | [J Pupple](https://j-pupple.com/service/corporate-event/index.html) | - |  |
+| Корея | [Lua Bloom](https://lua-bloom.com/balloon/) | - |  |
+| Корея | [Milyboo Balloon](https://milybooballoon.co.kr/) | - |  |
 | Нидерланды | [The Art of Balloons](https://theartofballoons.nl/blog/) | - |  |
 | Польша | [Gaudeo](https://gaudeo.pl/realizacje/realizacje/) | 2026-12-18 |  |
 | Польша | [Przeplatane Marzeniami](https://przeplatanemarzeniami.pl/scianki-balonowe/) | 2026-12-25 |  |
@@ -32,26 +45,28 @@
 | США | [Vibe Balloons](https://vibeballoons.com/blog) | - |  |
 | Сингапур | [Artsy Balloons](https://artsyballoons.com/) | 2026-12-25 |  |
 | Сингапур | [That Balloons](https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/) | 2026-12-22 |  |
+| Тайвань | [Balloon V](https://balloonv.com/%E6%B0%A3%E7%90%83%E4%BD%88%E7%BD%AE-%E5%A9%9A%E7%A6%AE%E4%BD%88%E7%BD%AE-%E6%B4%BB%E5%8B%95%E6%B0%A3%E7%90%83%E4%BD%88%E7%BD%AE-%E7%94%9F%E6%97%A5%E6%B4%BE%E5%B0%8D%E6%B0%A3%E7%90%83%E4%BD%88) | - |  |
 | Тайвань | [Huachi](https://huachiballoon.com.tw/portfolio-item/%E3%80%90%E5%90%88%E8%BC%AF%E3%80%91%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80/) | 2026-01-18 |  |
-| Тайвань | [Sweet Balloon](https://www.sweet-balloon.com/%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80%E5%B1%95%E7%A4%BA/) | 2025-04-28 |  |
+| Тайвань | [Sweet Balloon Gallery](https://www.sweet-balloon.com/balloon-art-gallery/) | - |  |
 | Япония | [Balloon Art Japan](https://www.balloonart-japan.com/blog/) | - |  |
 | Япония | [Balloon Kitchen](https://balloon-kitchen.com/blogs/column) | 2026-10-14 |  |
 | Япония | [Loved Up Balloons](https://lovedup-balloons.com/case/) | 2026-07-17 |  |
 | ? | [North Shore Balloon Decor](https://www.northshoreballoondecor.com/blogs/news) | 2026-11-23 |  |
 | ? | [Wilhelmina Balloons](https://wilhelminaballoons.com/balloon-garland-ideas-2026/) | 2026-12-23 |  |
 
-## Тренды и цвета (6)
+## Тренды и цвета (7)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
 | Индия | [CherishX](https://blog.cherishx.com/) | 2026-12-21 |  |
 | Польша | [Moderndeco](https://www.moderndeco.pl/dekoracje/) | - |  |
+| США | [CV Linens](https://www.cvlinens.com/blogs/styling-tips) | 2026-12-10 |  |
 | США | [Gemar USA](https://gemarusa.com/blog/) | - |  |
 | Франция | [Bar à Ballons](https://www.baraballons-herblay.fr/actualites/12-tendances-de-decoration-de-fete-pour-2026.html) | 2026-05-18 |  |
 | Швеция | [Balloonking](https://www.balloonking.com/) | - |  |
 | ? | [TK Balloons](https://tk-balloons.com/blog/) | 2026-09-15 |  |
 
-## Техника (16)
+## Техника (15)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
@@ -59,7 +74,6 @@
 | Великобритания | [Elevate Decor by Sam](https://elevatedecorbysam.co.uk/blog/) | 2026-12-10 |  |
 | Нидерланды | [PartyPro](https://www.partypro.nl/blogs/blogs) | 2026-12-27 |  |
 | Польша | [Happenings](https://happenings.pl/blog/) | 2021-04-07 |  |
-| США | [CV Linens](https://www.cvlinens.com/blogs/styling-tips) | 2026-12-10 |  |
 | США | [Joy Expressions](https://www.youtube.com/channel/UCx7yZkNP9M6CGC1BSE0htDQ) | 2026-12-15 |  |
 | Украина | [BalloonTime](https://www.youtube.com/watch?v=4RsV61dbHUQ) | 2024-11-18 |  |
 | ? | [Ask Me For A Balloon](https://www.youtube.com/user/askmeforaballoon) | 2026-12-24 |  |
@@ -94,7 +108,7 @@
 | Япония | [Japan Balloon Festival](https://en.atpress.com/news/651348) | - |  |
 | ? | [Sempertex Convention](https://sempertex.com/en/pages/ibc) | - |  |
 
-## Отключены (37)
+## Отключены (73)
 
 | Страна | Источник | Причина |
 |---|---|---|
@@ -126,6 +140,7 @@
 | Китай | [Shenzhen Balloon Decor](http://www.szqqzs.com/) | не подошло |
 | Китай | [Huahua](http://www.hhqiqiu.com/lists/9.html) | не подошло |
 | Гонконг | [HK Parties](https://hkparties.com/blog/) | не подошло |
+| Тайвань | [Sweet Balloon](https://www.sweet-balloon.com/%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80%E5%B1%95%E7%A4%BA/) | не подошло |
 | Вьетнам | [MonParty](https://monparty.vn/product/mau-trang-tri-sinh-nhat-be-trai-dep-nhat-2026/) | не подошло |
 | Индия | [SloshOut](https://www.sloshout.com/blog/) | не подошло |
 | ОАЭ | [Balloons N Beyond](https://balloonsnbeyond.com/luxury-balloon-decoration-dubai-trends-2026) | не подошло |
@@ -135,3 +150,38 @@
 | Франция | [Idée Fête](https://ideafete.com/blogs/idees-fete) | не подошло |
 | Германия | [Happy Balloon](https://www.happyballoon.de/unsere-services/blog/) | не подошло |
 | Швеция | [PartyDekor](https://www.partydekor.se/blogg/) | не подошло |
+| Мексика | [DEGLOB](https://fantasyglobos.com.mx/decoracion-con-globos/) | не подошло |
+| Мексика | [DEGLOB Arcos](https://fantasyglobos.com.mx/arcos-de-globos.html) | не подошло |
+| Мексика | [Event Planner Mexico](https://www.eventplannermexico.mx/decoracion-para-eventos/) | не подошло |
+| Колумбия | [Globos Flores y Fiestas](https://globosfloresyfiestas.com/portafolio/arco-organico-17/) | не подошло |
+| Колумбия | [Sueños y Fantasías](https://www.suenosyfantasias.com/decoracion-eventos-bogota) | не подошло |
+| Аргентина | [Fiesta y Deco](https://fiestaydeco.com.ar/decoraciones/es-para-mi-empresa/) | не подошло |
+| Аргентина | [Mister Globo](http://www.misterglobo.com.ar/photo5.html) | не подошло |
+| Чили | [Eventoons](https://www.eventoons.cl/wp/decoracion-con-globos-galeria/) | не подошло |
+| Чили | [GlobosChile](https://www.globoschile.com/quienes-somos.html) | не подошло |
+| Перу | [Perú Balloons](https://peruballoons.com/collections/decoracion-con-globos) | не подошло |
+| Перу | [Globilandia](https://www.globilandia.com.pe/collections/decoraciones-especiales) | не подошло |
+| Бразилия | [Top Ballon](https://topballon.com.br/trabalhos-realizados) | не подошло |
+| Бразилия | [Dado Balões](http://dadobaloes.com.br/portfolio.php) | не подошло |
+| Бразилия | [Mariazinha Balões](https://mariazinhabaloes.com.br/) | не подошло |
+| Бразилия | [Lualue](https://www.lualue.com.br/) | не подошло |
+| Бразилия | [DeLu Balloon](https://www.deluballoon.com.br/) | не подошло |
+| Бразилия | [Dan Pierre](https://www.danpierre.com.br/) | не подошло |
+| Корея | [Charming Balloon](https://www.charmingballoon.co.kr/) | не подошло |
+| Корея | [One Balloon](https://oneballoon.co.kr/) | не подошло |
+| Корея | [Booleoneun Art](https://www.boolaneon.co.kr/?idx=426) | не подошло |
+| Корея | [Lagom Story](https://lagomstory.com/) | не подошло |
+| Корея | [More Shiny Party](http://moreshinyparty.com/Corporate) | не подошло |
+| Корея | [Hunny Balloon](https://www.hunnyballon.com/firstbirthday) | не подошло |
+| Корея | [Balloon Project](https://www.blnprjt.com/content/content.php?cont=references) | не подошло |
+| Корея | [Yoonseul Atelier](https://yoonseul.winnerweb.kr/) | не подошло |
+| Япония | [Oryzae Celebrations](https://oryzae-celebrations.com/zh-hans/gallery/633/) | не подошло |
+| Китай | [Pifa Qiqiu Shenzhen](http://www.pifaqiqiu.com/) | не подошло |
+| Китай | [SSF Guangzhou](https://www.ssfqq.com/) | не подошло |
+| Китай | [Yazhuang Guangzhou](https://gzyzqq.com/) | не подошло |
+| Китай | [Zero Meter Chengdu](https://www.ohred.com/) | не подошло |
+| Китай | [Chengdu Hongxing](https://www.i-d.cn/25309.html) | не подошло |
+| Гонконг | [Tree Tree Deco](https://shop.treetreedeco.com/) | не подошло |
+| Гонконг | [Balloon jjj](https://balloonjjj.com/) | не подошло |
+| Гонконг | [Bubble Balloon HK](https://bubbleballoonhk.com/) | не подошло |
+| Гонконг | [Ball Ball Expert](https://www.ballball.store/) | не подошло |
