@@ -1,0 +1,68 @@
+name: Balloon ideas to Telegram
+
+on:
+  # Расписание включить при запуске канала (убрать # в начале трёх строк).
+  # schedule:
+    # Запасное расписание (UTC). Главный будильник — cron-job.org. Посты: 9:00, 14:00, 19:00 по Вильнюсу, зима и лето.
+  #   - cron: "3 6,7,11,12,16,17 * * *"
+  workflow_dispatch:
+    inputs:
+      style:
+        description: "Вид поста (check — проверить источники, chatid — узнать номер канала)"
+        type: choice
+        options: [auto, idea, technique, trend, world, compare, review, holiday, event, check, chatid]
+        default: auto
+      dry_run:
+        description: "Пробный запуск: в канал НЕ публиковать"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: balloon-bot
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Собрать материалы и сделать пост
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POST_STYLE: ${{ inputs.style || 'auto' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          PYTHONUNBUFFERED: "1"
+        run: python bot.py
+      - name: Сохранить пробный пост
+        if: ${{ inputs.dry_run && hashFiles('preview/post.txt') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview/
+          retention-days: 7
+      - name: Запомнить опубликованное
+        run: |
+          git add -A -- '*.json'
+          if ! git diff --cached --quiet; then
+            git config user.name "balloon-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git commit -q -m "Память бота"
+            for i in 1 2 3 4 5; do
+              if git pull --rebase -q origin main && git push -q; then exit 0; fi
+              echo "Не удалось сохранить память (попытка $i)"
+              sleep $((i * 15))
+            done
+            exit 1
+          fi

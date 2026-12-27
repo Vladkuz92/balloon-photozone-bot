@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "vibe-balloons",
+  "name": "Vibe Balloons",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://vibeballoons.com/blog",
+  "active": true
+ },
+ {
+  "id": "the-balloon-guy",
+  "name": "The Balloon Guy",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.theballoonguyla.com/portfolio/",
+  "active": true
+ },
+ {
+  "id": "partistry-balloons",
+  "name": "Partistry Balloons",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://partistryballoons.com/blog/",
+  "active": true
+ },
+ {
+  "id": "balloonista",
+  "name": "Balloonista",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.balloonista.com/blog/",
+  "active": true
+ },
+ {
+  "id": "ultimate-balloon",
+  "name": "Ultimate Balloon",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://ultimateballoon.co.uk/blog/",
+  "active": true
+ },
+ {
+  "id": "love-balloon-studio",
+  "name": "Love Balloon Studio",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://loveballoonstudio.com.au/blog/",
+  "active": true
+ },
+ {
+  "id": "kiki-baloniki",
+  "name": "Kiki Baloniki",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://kikibaloniki.com/dekoracje-balonowe-realizacje/blog/",
+  "active": true
+ },
+ {
+  "id": "przeplatane-marzeniami",
+  "name": "Przeplatane Marzeniami",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://przeplatanemarzeniami.pl/scianki-balonowe/",
+  "active": true
+ },
+ {
+  "id": "gaudeo",
+  "name": "Gaudeo",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://gaudeo.pl/realizacje/realizacje/",
+  "active": true
+ },
+ {
+  "id": "aerostudio",
+  "name": "Aerostudio",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://aerostudio.in.ua/uk/catalog/photo-zone/",
+  "active": true
+ },
+ {
+  "id": "gemar-usa",
+  "name": "Gemar USA",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://gemarusa.com/blog/",
+  "active": true
+ },
+ {
+  "id": "the-party-box",
+  "name": "The Party Box",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.party-box-usa.com/blog",
+  "active": true
+ },
+ {
+  "id": "cody-balloons",
+  "name": "Cody Balloons",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://codyballoons.com/blog/",
+  "active": true
+ },
+ {
+  "id": "balloon-planet",
+  "name": "Balloon Planet",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://balloonplanet.blog/",
+  "active": true
+ },
+ {
+  "id": "long-island-balloons-decor",
+  "name": "Long Island Balloons Decor",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.longislandballoonsdecor.com/blog",
+  "active": true
+ },
+ {
+  "id": "hico",
+  "name": "HICO",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://hicomemphis.com/academy/",
+  "active": true
+ },
+ {
+  "id": "balloons-galore",
+  "name": "Balloons Galore",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/",
+  "active": true
+ },
+ {
+  "id": "eli-decor",
+  "name": "Eli Decor",
+  "country": "ES",
+  "country_name": "Испания",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.elidecor.es/blog",
+  "active": true
+ },
+ {
+  "id": "moderndeco",
+  "name": "Moderndeco",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.moderndeco.pl/dekoracje/",
+  "active": true
+ },
+ {
+  "id": "cursos-y-estrategias",
+  "name": "Cursos y Estrategias",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://cursosyestrategias.com/tendencias-decoracion-con-globos-2026/",
+  "active": true
+ },
+ {
+  "id": "joy-expressions",
+  "name": "Joy Expressions",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCx7yZkNP9M6CGC1BSE0htDQ",
+  "active": true
+ },
+ {
+  "id": "balloon-sage",
+  "name": "Balloon Sage",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@BalloonSage",
+  "active": true
+ },
+ {
+  "id": "balloon-art-by-debbie",
+  "name": "Balloon Art by Debbie",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCE3Ot-uHS6VBAX7ahv7vFcQ",
+  "active": true
+ },
+ {
+  "id": "inflatedecoratecelebrate",
+  "name": "InflatedecorateCelebrate",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@InflatedecorateCelebrate",
+  "active": true
+ },
+ {
+  "id": "ask-me-for-a-balloon",
+  "name": "Ask Me For A Balloon",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/user/askmeforaballoon",
+  "active": true
+ },
+ {
+  "id": "us-art-balloons",
+  "name": "US Art Balloons",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCrMuUbopqID0jDFKxcGskTg",
+  "active": true
+ },
+ {
+  "id": "balloontime",
+  "name": "BalloonTime",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/watch?v=4RsV61dbHUQ",
+  "active": true
+ },
+ {
+  "id": "burton-burton",
+  "name": "burton + BURTON",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://www.burtonandburton.com/blog/organic-balloon-garland.aspx",
+  "active": true
+ },
+ {
+  "id": "starry-sky-balloon",
+  "name": "Starry Sky Balloon",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://starryskyballoon.com/organic-balloon-garland-tutorial/",
+  "active": true
+ },
+ {
+  "id": "sue-bowler-balloon-blog",
+  "name": "Sue Bowler Balloon Blog",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://theverybestballoonblog.blogspot.com/",
+  "active": true
+ },
+ {
+  "id": "world-balloon-festival",
+  "name": "World Balloon Festival",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "event",
+  "kind": "page",
+  "url": "https://amberexpo.pl/en/events/world-balloon-festival-2027/",
+  "active": true
+ },
+ {
+  "id": "float-fulcrum",
+  "name": "FLOAT / Fulcrum",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "page",
+  "url": "https://floatconvention.com/",
+  "active": true
+ },
+ {
+  "id": "christmasworld",
+  "name": "Christmasworld",
+  "country": "DE",
+  "country_name": "Германия",
+  "section": "event",
+  "kind": "page",
+  "url": "https://www.tradefairdates.com/Christmasworld-M198/Frankfurt.html",
+  "active": true
+ },
+ {
+  "id": "twist-shout",
+  "name": "Twist & Shout",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "page",
+  "url": "https://www.balloonconvention.com/",
+  "active": true
+ },
+ {
+  "id": "ballooniversity",
+  "name": "Ballooniversity",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "page",
+  "url": "https://www.burtonandburton.com/ballooniversity/default.aspx",
+  "active": true
+ },
+ {
+  "id": "sempertex-europe-workshops",
+  "name": "Sempertex Europe Workshops",
+  "country": "BE",
+  "country_name": "Бельгия",
+  "section": "event",
+  "kind": "page",
+  "url": "https://rezolvbv-sh-sempertex.odoo.com/en_GB/events",
+  "active": true
+ },
+ {
+  "id": "bapia-training-calendar",
+  "name": "BAPIA Training Calendar",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "event",
+  "kind": "page",
+  "url": "https://bapiaonline.com/training-calendar",
+  "active": true
+ },
+ {
+  "id": "balloon-guild-calendar",
+  "name": "Balloon Guild Calendar",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "page",
+  "url": "https://theballoonguild.com/resources/balloon-industry-events-and-training/",
+  "active": true
+ },
+ {
+  "id": "balloon-coach",
+  "name": "Balloon Coach",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "site",
+  "url": "https://ballooncoach.com/blog/",
+  "active": true
+ },
+ {
+  "id": "balloon-museum",
+  "name": "Balloon Museum",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "event",
+  "kind": "page",
+  "url": "https://balloonmuseum.world/",
+  "active": true
+ },
+ {
+  "id": "fantasy-balloon-studio",
+  "name": "Fantasy Balloon Studio",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://fantasyballoonstudio.com/blog/",
+  "active": true
+ },
+ {
+  "id": "atlanta-balloon-designer",
+  "name": "Atlanta Balloon Designer",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.atlantaballoondesigner.com/",
+  "active": true
+ },
+ {
+  "id": "party-perks",
+  "name": "Party Perks",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://partyperksstl.com/blog/",
+  "active": true
+ },
+ {
+  "id": "alina-balloon",
+  "name": "Alina Balloon",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://alinaballoon.com/blog/",
+  "active": true
+ },
+ {
+  "id": "balloons-by-liliia",
+  "name": "Balloons by Liliia",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://balloonsbyliliia.com/balloon-decoration-ideas-2027.html",
+  "active": true
+ },
+ {
+  "id": "myballoons",
+  "name": "MyBalloons",
+  "country": "CA",
+  "country_name": "Канада",
+  "section": "idea",
+  "kind": "page",
+  "url": "https://uamedia.ca/articles/aerodyzayn-u-kanadi-istoriya-myballoons-ca/",
+  "active": true
+ },
+ {
+  "id": "balloon-co-uk",
+  "name": "balloon.co.uk",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://balloon.co.uk/archive/",
+  "active": true
+ },
+ {
+  "id": "eleyce",
+  "name": "Eleyce",
+  "country": "ES",
+  "country_name": "Испания",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/",
+  "active": true
+ },
+ {
+  "id": "fairytale-balloons",
+  "name": "Fairytale Balloons",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.fairytaleballoons.com.au/blogs/balloon-popping-blog",
+  "active": true
+ },
+ {
+  "id": "kvadratu",
+  "name": "Kvadratu",
+  "country": "LT",
+  "country_name": "Литва",
+  "section": "idea",
+  "kind": "page",
+  "url": "https://www.kvadratu.lt/dekoravimas-balionais/",
+  "active": true
+ },
+ {
+  "id": "sempertex-deutschland",
+  "name": "Sempertex Deutschland",
+  "country": "DE",
+  "country_name": "Германия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.sempertex-deutschland.de/trendwatch-2026-welche-ballonfarben-formen-und-looks-dominieren-die-kommende-saison/",
+  "active": true
+ },
+ {
+  "id": "ballonking",
+  "name": "Ballonking",
+  "country": "CH",
+  "country_name": "Швейцария",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://ballonking.ch/en/blogs/ballonking",
+  "active": true
+ },
+ {
+  "id": "ballonwerk",
+  "name": "Ballonwerk",
+  "country": "AT",
+  "country_name": "Австрия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://ballonwerk.at/transparenter-luftballon/",
+  "active": true
+ },
+ {
+  "id": "north-shore-balloon-decor",
+  "name": "North Shore Balloon Decor",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.northshoreballoondecor.com/blogs/news",
+  "active": true
+ },
+ {
+  "id": "balloon-bay",
+  "name": "Balloon Bay",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://balloonbay.us/balloon-decoration-trends-2026/",
+  "active": true
+ },
+ {
+  "id": "tk-balloons",
+  "name": "TK Balloons",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://tk-balloons.com/blog/",
+  "active": true
+ },
+ {
+  "id": "bristow-direct",
+  "name": "Bristow Direct",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://bristowdirect.com/blogs/news",
+  "active": true
+ },
+ {
+  "id": "wilhelmina-balloons",
+  "name": "Wilhelmina Balloons",
+  "country": "",
+  "country_name": "",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://wilhelminaballoons.com/balloon-garland-ideas-2026/",
+  "active": true
+ },
+ {
+  "id": "globolandia",
+  "name": "Globolandia",
+  "country": "ES",
+  "country_name": "Испания",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://globolandia.es/blog",
+  "active": true
+ },
+ {
+  "id": "amazing-party-life",
+  "name": "Amazing Party Life",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://amazingpartylife.com.au/blogs/news",
+  "active": true
+ },
+ {
+  "id": "balloons4you",
+  "name": "Balloons4you",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@Balloons4you",
+  "active": true
+ },
+ {
+  "id": "don-t-forget-the-balloons",
+  "name": "Don't Forget The Balloons",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/watch?v=Dqi-JgYcL0U",
+  "active": true
+ },
+ {
+  "id": "bash-besties",
+  "name": "Bash Besties",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/playlist?list=PLuK0AoH41EuOUnML9l3YPbP2RcHLtOnjO",
+  "active": true
+ },
+ {
+  "id": "cv-linens",
+  "name": "CV Linens",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://www.cvlinens.com/blogs/styling-tips",
+  "active": true
+ },
+ {
+  "id": "balloon-market",
+  "name": "Balloon Market",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://blog.balloonmarket.co.uk/",
+  "active": true
+ },
+ {
+  "id": "elevate-decor-by-sam",
+  "name": "Elevate Decor by Sam",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://elevatedecorbysam.co.uk/blog/",
+  "active": true
+ },
+ {
+  "id": "balloons-online",
+  "name": "Balloons Online",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://balloons.online/blog/",
+  "active": true
+ },
+ {
+  "id": "balloon-art-online",
+  "name": "Balloon Art Online",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://www.balloonartonline.com/blog/",
+  "active": true
+ },
+ {
+  "id": "digital-moments",
+  "name": "Digital Moments",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://digitalmomentsrio.com/blogs/digital-moments-blog",
+  "active": true
+ },
+ {
+  "id": "happenings",
+  "name": "Happenings",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://happenings.pl/blog/",
+  "active": true
+ },
+ {
+  "id": "balloon-industry-calendar",
+  "name": "Balloon Industry Calendar",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "site",
+  "url": "https://balloonindustrycalendar.com/",
+  "active": true
+ },
+ {
+  "id": "japan-balloon-festival",
+  "name": "Japan Balloon Festival",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "event",
+  "kind": "page",
+  "url": "https://en.atpress.com/news/651348",
+  "active": true
+ },
+ {
+  "id": "jban",
+  "name": "JBAN",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "event",
+  "kind": "page",
+  "url": "https://jban.jp/",
+  "active": true
+ },
+ {
+  "id": "cap-expo",
+  "name": "CAP Expo",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "event",
+  "kind": "page",
+  "url": "https://www.capexpo.co.uk/",
+  "active": true
+ },
+ {
+  "id": "sempertex-convention",
+  "name": "Sempertex Convention",
+  "country": "",
+  "country_name": "",
+  "section": "event",
+  "kind": "page",
+  "url": "https://sempertex.com/en/pages/ibc",
+  "active": true
+ },
+ {
+  "id": "baci",
+  "name": "BACI",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "event",
+  "kind": "page",
+  "url": "https://partyworldwide.net/qualatex-sponsors-balloon-arts-convention-italy/",
+  "active": true
+ },
+ {
+  "id": "florists-review",
+  "name": "Florists' Review",
+  "country": "US",
+  "country_name": "США",
+  "section": "event",
+  "kind": "page",
+  "url": "https://floristsreview.com/event/twist-shout-balloon-convention-2027/",
+  "active": true
+ },
+ {
+  "id": "balloon-art-japan",
+  "name": "Balloon Art Japan",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.balloonart-japan.com/blog/",
+  "active": true
+ },
+ {
+  "id": "loved-up-balloons",
+  "name": "Loved Up Balloons",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://lovedup-balloons.com/case/",
+  "active": true
+ },
+ {
+  "id": "balloon-kitchen",
+  "name": "Balloon Kitchen",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://balloon-kitchen.com/blogs/column",
+  "active": true
+ },
+ {
+  "id": "velyne",
+  "name": "Velyne",
+  "country": "KR",
+  "country_name": "Корея",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://velyneballoon.blogspot.com/",
+  "active": true
+ },
+ {
+  "id": "sano",
+  "name": "Sano",
+  "country": "KR",
+  "country_name": "Корея",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.sano.co.kr/",
+  "active": true
+ },
+ {
+  "id": "miqixuan",
+  "name": "Miqixuan",
+  "country": "CN",
+  "country_name": "Китай",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://qq.miqixuan.com/",
+  "active": true
+ },
+ {
+  "id": "shenzhen-balloon-decor",
+  "name": "Shenzhen Balloon Decor",
+  "country": "CN",
+  "country_name": "Китай",
+  "section": "idea",
+  "kind": "site",
+  "url": "http://www.szqqzs.com/",
+  "active": true
+ },
+ {
+  "id": "huahua",
+  "name": "Huahua",
+  "country": "CN",
+  "country_name": "Китай",
+  "section": "idea",
+  "kind": "site",
+  "url": "http://www.hhqiqiu.com/lists/9.html",
+  "active": true
+ },
+ {
+  "id": "beautifly",
+  "name": "Beautifly",
+  "country": "HK",
+  "country_name": "Гонконг",
+  "section": "idea",
+  "kind": "page",
+  "url": "https://www.beautiflyballoon.com/backdrop-and-balloon-garland-decoration-balloon-hk",
+  "active": true
+ },
+ {
+  "id": "hk-parties",
+  "name": "HK Parties",
+  "country": "HK",
+  "country_name": "Гонконг",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://hkparties.com/blog/",
+  "active": true
+ },
+ {
+  "id": "sweet-balloon",
+  "name": "Sweet Balloon",
+  "country": "TW",
+  "country_name": "Тайвань",
+  "section": "idea",
+  "kind": "page",
+  "url": "https://www.sweet-balloon.com/%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80%E5%B1%95%E7%A4%BA/",
+  "active": true
+ },
+ {
+  "id": "huachi",
+  "name": "Huachi",
+  "country": "TW",
+  "country_name": "Тайвань",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://huachiballoon.com.tw/portfolio-item/%E3%80%90%E5%90%88%E8%BC%AF%E3%80%91%E6%B0%A3%E7%90%83%E6%8B%B1%E9%96%80/",
+  "active": true
+ },
+ {
+  "id": "that-balloons",
+  "name": "That Balloons",
+  "country": "SG",
+  "country_name": "Сингапур",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/",
+  "active": true
+ },
+ {
+  "id": "artsy-balloons",
+  "name": "Artsy Balloons",
+  "country": "SG",
+  "country_name": "Сингапур",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://artsyballoons.com/",
+  "active": true
+ },
+ {
+  "id": "monparty",
+  "name": "MonParty",
+  "country": "VN",
+  "country_name": "Вьетнам",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://monparty.vn/product/mau-trang-tri-sinh-nhat-be-trai-dep-nhat-2026/",
+  "active": true
+ },
+ {
+  "id": "cherishx",
+  "name": "CherishX",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://blog.cherishx.com/",
+  "active": true
+ },
+ {
+  "id": "sloshout",
+  "name": "SloshOut",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.sloshout.com/blog/",
+  "active": true
+ },
+ {
+  "id": "balloons-n-beyond",
+  "name": "Balloons N Beyond",
+  "country": "AE",
+  "country_name": "ОАЭ",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://balloonsnbeyond.com/luxury-balloon-decoration-dubai-trends-2026",
+  "active": true
+ },
+ {
+  "id": "eventify",
+  "name": "Eventify",
+  "country": "AE",
+  "country_name": "ОАЭ",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://eventifydubai.com/blog/",
+  "active": true
+ },
+ {
+  "id": "kreashop",
+  "name": "Kreashop",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.kreashop.it/trend-eventi-2026-balloon-art-organica-legno/",
+  "active": true
+ },
+ {
+  "id": "palloncini-a-domicilio",
+  "name": "Palloncini a Domicilio",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.pallonciniadomicilio.it/balloon-art-matrimonio-idee-personalizzate-che-lasciano-gli-invitati-a-bocca-aperta/",
+  "active": true
+ },
+ {
+  "id": "bar-ballons",
+  "name": "Bar à Ballons",
+  "country": "FR",
+  "country_name": "Франция",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.baraballons-herblay.fr/actualites/12-tendances-de-decoration-de-fete-pour-2026.html",
+  "active": true
+ },
+ {
+  "id": "id-e-f-te",
+  "name": "Idée Fête",
+  "country": "FR",
+  "country_name": "Франция",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://ideafete.com/blogs/idees-fete",
+  "active": true
+ },
+ {
+  "id": "the-art-of-balloons",
+  "name": "The Art of Balloons",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://theartofballoons.nl/blog/",
+  "active": true
+ },
+ {
+  "id": "partypro",
+  "name": "PartyPro",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://www.partypro.nl/blogs/blogs",
+  "active": true
+ },
+ {
+  "id": "happy-balloon",
+  "name": "Happy Balloon",
+  "country": "DE",
+  "country_name": "Германия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.happyballoon.de/unsere-services/blog/",
+  "active": true
+ },
+ {
+  "id": "balloonking",
+  "name": "Balloonking",
+  "country": "SE",
+  "country_name": "Швеция",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.balloonking.com/",
+  "active": true
+ },
+ {
+  "id": "partydekor",
+  "name": "PartyDekor",
+  "country": "SE",
+  "country_name": "Швеция",
+  "section": "technique",
+  "kind": "site",
+  "url": "https://www.partydekor.se/blogg/",
+  "active": true
+ }
+]
