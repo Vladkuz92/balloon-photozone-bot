@@ -665,10 +665,11 @@
   "name": "CV Linens",
   "country": "US",
   "country_name": "США",
-  "section": "technique",
+  "section": "trend",
   "kind": "site",
   "url": "https://www.cvlinens.com/blogs/styling-tips",
-  "active": true
+  "active": true,
+  "note": ""
  },
  {
   "id": "balloon-market",
