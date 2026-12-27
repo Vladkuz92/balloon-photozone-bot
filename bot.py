@@ -712,6 +712,43 @@ def check_sources(sources, lib):
               f"посл. {r['last'] or '-'} | фото {r['photos']} | текст {r['text']} | {r['error']}")
 
 
+def photo_sheets(sources, lib):
+    """Листы с фото каждого источника (без ИИ): посмотреть глазами, настоящие ли работы. Кладёт их в preview/."""
+    from PIL import ImageDraw
+    chosen = [s for s in sources if s["section"] in ("idea", "trend") and s["kind"] != "youtube"]
+
+    def one(src):
+        items = [i for i in lib["items"].values() if i["src"] == src["id"]]
+        items.sort(key=lambda i: i["date"], reverse=True)
+        shots = []
+        for it in items[:7]:
+            try:
+                shots += fetch_photos(load_page(it, src)[1], [p[2] for p in shots], limit=2, tries=5)
+            except Exception as e:
+                print(f"[!] {src['name']}: {e}")
+            if len(shots) >= 5:
+                break
+        return src, shots[:5]
+
+    with ThreadPoolExecutor(6) as pool:
+        rows = list(pool.map(one, chosen))
+    os.makedirs(os.path.join(HERE, "preview"), exist_ok=True)
+    names = []
+    for n in range(0, len(rows), 7):
+        sheet = Image.new("RGB", (1300, 7 * 215), "white")
+        draw = ImageDraw.Draw(sheet)
+        for k, (src, shots) in enumerate(rows[n:n + 7]):
+            draw.text((5, k * 215 + 2), f"{n + k}. {src['id']} [{src['country']}] {src['section']}", fill="black", font_size=14)
+            for j, shot in enumerate(shots):
+                img = Image.open(BytesIO(shot[1]))
+                img.thumbnail((255, 190))
+                sheet.paste(img, (j * 260, k * 215 + 22))
+            names.append(f"{n + k}. {src['id']}: {len(shots)}")
+        sheet.save(os.path.join(HERE, "preview", f"sheet{n // 7}.jpg"), quality=85)
+    with open(os.path.join(HERE, "preview", "post.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(names))
+
+
 def show_chat_ids():
     """Номер закрытого канала: добавить бота администратором, написать в канал любое сообщение, запустить режим chatid."""
     data = core._tg("getUpdates", json={"allowed_updates": ["channel_post", "my_chat_member"]})
@@ -730,6 +767,9 @@ def main():
     if MODE == "check":
         check_sources(sources, lib)
         _save("library.json", lib)
+        return
+    if MODE == "photos":
+        photo_sheets(sources, lib)
         return
     if MODE == "chatid":
         show_chat_ids()
