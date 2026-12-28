@@ -48,6 +48,6 @@ jobs:
           tmp=$(mktemp -d) && cp -r preview/. "$tmp" && cd "$tmp"
           git init -q -b preview && git add -A
           git -c user.name=balloon-bot -c user.email=bot@users.noreply.github.com commit -q -m "Пробный пост"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" preview-cand
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" preview:preview-cand
         env:
           GH_TOKEN: ${{ github.token }}
