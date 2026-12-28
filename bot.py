@@ -597,7 +597,8 @@ def candidates(style, by_id, lib, state):
     recent = [p for p in state["posted"] if p["date"] >= week]
     us_full = sum(p.get("country") == "US" for p in recent) >= US_PER_WEEK
     seen_countries = {p.get("country") for p in recent} - {""}
-    bad = set(lib.get("rejected", []))
+    lib["later"] = {k: d for k, d in lib.get("later", {}).items() if d > str(today)}
+    bad = set(lib.get("rejected", [])) | set(lib["later"])
     pause = str(today - dt.timedelta(days=SAME_STUDIO_DAYS - 1))
     tired = {p.get("source") for p in state["posted"] if p["date"] >= pause} if style not in ("event", "review") else set()
     out = []
@@ -649,7 +650,11 @@ def single_post(style, by_id, lib, state, extra=""):
         print(f"[ok] Кандидат: {src['name']} — {item['title']} ({item['link']}): текст {len(text)} символов, фото {len(photos)}")
         if not photos \
                 or style == "technique" and len(text) < MIN_TECH_TEXT:
-            reject(lib, item)
+            if len(text) < MIN_TEXT and not item.get("img"):
+                # сайт не ответил или показал заглушку - это не вина статьи: вернёмся к ней через 2 дня
+                lib.setdefault("later", {})[normalize_link(item["link"])] = str(dt.datetime.now(TIMEZONE).date() + dt.timedelta(days=2))
+            else:
+                reject(lib, item)
             continue
         ready.append((item, src, text, photos))
     # сначала самые подробные: до 6 очков за текст (от 6000 символов) и до 4 за фото; при равенстве - порядок ИИ
