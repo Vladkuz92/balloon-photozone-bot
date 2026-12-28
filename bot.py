@@ -229,6 +229,7 @@ def bigger(u):
     if m:
         return m.group(1)
     u = u.replace("paslaugos-img.dgn.lt/gallery_12_", "paslaugos-img.dgn.lt/gallery_10_")
+    u = re.sub(r"(//media\.svetki\.com)/i/[a-z-]+/", r"\1/", u)
     return re.sub(r"[-_]\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)\b)", "", u, flags=re.I)
 
 
@@ -240,6 +241,11 @@ def gallery_items(page, base):
     """Страница-галерея: каждая работа — отдельная запись (подпись к фото + само фото).
     Если превью ведёт на большое фото, берём большое."""
     name = page_title(page)
+    if "addtoevent.co.uk/" in base:
+        # каталог: снимки мастера лежат в адресах x_large, ниже отметки идут уже чужие работы
+        own = page.split("ate-featured-suppliers")[0]
+        page = "".join(f'<img src="{x}">' for x in dict.fromkeys(
+            re.findall(r"https://[^\"'\s,)&]+/styles/x_large/[^\"'\s,)&]+/uploads/[^\"'\s,)&]+", own)))
     body = re.sub(r"(?is)<!--.*?-->|<(script|style|nav|header|footer|form)\b[^>]*>.*?</\1>", " ", page)
     out, seen, link = [], {}, ""
     for tag in re.findall(r"(?is)</a>|<[a-z][^>]*>", body):
