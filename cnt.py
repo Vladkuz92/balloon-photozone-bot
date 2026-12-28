@@ -3,7 +3,7 @@ from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
 U={x["url"].rstrip("/") for x in json.load(open("flowers_ready.json"))}
-S=[s for s in json.load(open("sources.json")) if s["url"].rstrip("/") in U]
+S=[s for s in json.load(open("sources.json")) if s["id"] in ("lily-fleur","floreventi","dreamzkraft","boutique-souk")]
 def one(s):
     if "paslaugos" in s["url"]: time.sleep(3*S.index(s)%11)
     try: it=bot.collect(s)
@@ -18,7 +18,7 @@ def one(s):
     for p in ps[:3]: sh+=bot.fetch_photos(p[4],[q[2] for q in sh],limit=3)
     return s,f"статей {len(it)}",[p[:4] for p in ps],sh
 with ThreadPoolExecutor(12) as p: R=list(p.map(one,S))
-os.makedirs("preview",exist_ok=True);Q=[r for r in R if r[0]["kind"]=="site" or r[0]["name"] in("Cocktaildecor","Stellar Backdrops") or len(r[3])<4]
+os.makedirs("preview",exist_ok=True);Q=[r for r in R ]
 s=Image.new("RGB",(1520,len(Q)*160),"white");d=ImageDraw.Draw(s)
 for j,r in enumerate(Q):
     d.text((4,j*160+1),r[0]["id"]+" "+r[0]["url"],fill="black",font_size=13)

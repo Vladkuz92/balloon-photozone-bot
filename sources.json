@@ -5686,7 +5686,7 @@
   "country": "GR",
   "country_name": "Греция",
   "section": "idea",
-  "kind": "site",
+  "kind": "gallery",
   "url": "https://lilyfleur.gr/portfolio/",
   "active": true,
   "note": ""
@@ -5719,7 +5719,7 @@
   "country": "IT",
   "country_name": "Италия",
   "section": "idea",
-  "kind": "site",
+  "kind": "gallery",
   "url": "https://www.floreventi.com/en/portfolio/",
   "active": true,
   "note": ""
@@ -5972,8 +5972,8 @@
   "country": "MA",
   "country_name": "Марокко",
   "section": "idea",
-  "kind": "site",
-  "url": "https://boutiquesouk.com/",
+  "kind": "page",
+  "url": "https://boutiquesouk.com/portfolio-item/jessica-darren/",
   "active": true,
   "note": ""
  },
@@ -6016,7 +6016,7 @@
   "country": "IN",
   "country_name": "Индия",
   "section": "idea",
-  "kind": "site",
+  "kind": "gallery",
   "url": "https://dreamzkraft.com/wedding-stories/",
   "active": true,
   "note": ""
