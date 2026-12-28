@@ -41,11 +41,11 @@ MODE = os.getenv("POST_STYLE", "auto")
 FORCE = MODE != "auto"
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"
 
-STYLES = ("idea", "technique", "trend", "world", "compare", "review", "holiday", "event")
+STYLES = ("idea", "pin", "technique", "trend", "world", "compare", "review", "holiday", "event")
 SLOT_WINDOW_MIN = 150   # опоздание будильника; для вечернего поста - EVENING_WINDOW_MIN
 EVENING_WINDOW_MIN = 90
 SAME_STUDIO_DAYS = 3     # решение пользователя 28.12.2026: одна студия не чаще раза в три дня
-CRAWL_PER_RUN = 20        # источников за один запуск: 5 постов в день — около 100 источников
+CRAWL_PER_RUN = 20        # источников за один запуск: 8 постов в день — около 160 источников
 KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одного сайта
 MAX_FOR_AI = 40
 US_PER_WEEK = 2           # решение пользователя: США не чаще двух раз в неделю
@@ -69,11 +69,13 @@ HOLIDAYS = {(2, 14): "День святого Валентина", (3, 8): "8 М
             (6, 20): "выпускные", (9, 1): "1 сентября", (10, 31): "Хэллоуин", (12, 25): "Рождество",
             (12, 31): "Новый год"}
 
-LABELS = {"idea": "🎈 Идея дня", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
+LABELS = {"idea": "🎈 Идея дня", "pin": "📌 Из Pinterest", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
           "compare": "🌍 Как делают в разных странах", "review": "📈 Обзор месяца", "holiday": "📅 Скоро праздник",
           "event": "🏆 Событие"}
+# нет хорошего материала - время не пропускаем, выходит другая рубрика (решение пользователя 28.12.2026); не больше двух замен
+REPLACE = {"idea": ("pin", "trend"), "pin": ("idea", "world"), "world": ("pin", "idea"), "technique": ("idea", "pin"), "trend": ("idea", "pin")}
 # раздел idea — студии с настоящими работами (фото просмотрены глазами); решение пользователя 27.12.2026: упор на них
-SECTIONS = {"idea": ("idea",), "technique": ("technique",), "trend": ("trend", "idea"), "world": ("idea",),
+SECTIONS = {"idea": ("idea",), "pin": ("idea",), "technique": ("technique",), "trend": ("trend", "idea"), "world": ("idea",),
             "compare": ("idea",), "review": ("trend", "idea"), "holiday": ("idea",),
             "event": ("event",)}
 
@@ -148,9 +150,10 @@ def current_slot(now=None):
     if FORCE:
         return now.strftime("%Y-%m-%d %H:%M manual"), MODE
     day, minute = now.date(), now.hour * 60 + now.minute
-    # до 5 постов в день (решение пользователя 28.12.2026); нет хорошего материала - слот пропускается
-    plan = ((9 * 60, "idea"), (12 * 60, "technique"), (15 * 60, "world"), (18 * 60, "trend"), (20 * 60 + 30, evening_style(day)))
-    for start, style in plan:
+    # до 8 постов в день (решение пользователя 28.12.2026); нет хорошего материала - слот пропускается
+    plan = ((9 * 60, "idea"), (10 * 60 + 30, "pin"), (12 * 60, "technique"), (13 * 60 + 30, "idea"), (15 * 60, "world"),
+            (16 * 60 + 30, "pin"), (18 * 60, "trend"), (20 * 60 + 30, evening_style(day)))
+    for start, style in reversed(plan):  # опоздавший запуск относится к последнему начавшемуся слоту
         if start <= minute < start + (EVENING_WINDOW_MIN if start > 19 * 60 else SLOT_WINDOW_MIN):
             return f"{day} {start // 60:02d}:{start % 60:02d}", style
     return None, None
@@ -458,6 +461,7 @@ STYLE = """ПРАВИЛА:
 
 WHAT = {
     "idea": "конкретная красивая фотозона или оформление шарами, которую мастер может взять за основу",
+    "pin": "красивые и разные фотозоны и оформление шарами, которые мастер может взять за основу",
     "world": "конкретная работа или местная особенность оформления шарами, интересная мастеру из другой страны",
     "technique": "приём работы именно с воздушными шарами: сборка, плетение, крепление, каркас, видеоурок; "
                  "статьи про цвета, ткани, посуду и общий декор сюда не подходят",
@@ -469,6 +473,7 @@ BODY = {
     "idea": "**Что сделано** (вид работы, форма, размеры, для какого события), **Цвета и шары** (палитра, размеры и фактуры шаров), "
             "**Каркас и декор** (основа, ткань, цветы, фигуры, свет), **Как собрано** (по шагам), **Что взять себе** (приёмы из этой "
             "работы и для каких праздников они подойдут)",
+    "pin": "**Что общего**, **Что взять себе**",
     "world": "**Что сделано**, **Цвета и шары**, **Каркас и декор**, **Как собрано**, **Чем отличается** (что в этой работе необычного), "
              "**Что взять себе**",
     "technique": "**Что понадобится** (материалы, размеры, количество), **Как делать** (все шаги по порядку, ничего не пропуская), "
@@ -488,7 +493,7 @@ AI_SIGNS = """Признаки нейросети: открыточный вид
 # 28.12.2026, решение пользователя: в «Технике» важен приём, а в статьях про него часто рекламные картинки
 AI_OK = "Рекламная или нарисованная картинка здесь допустима, если на ней видно то, о чём пост. Настоящее фото работы лучше - ставь его первым."
 _DECOR = "Должно быть видно само оформление шарами."
-PHOTO_OK = {"idea": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Подойдёт фото или афиша события.",
+PHOTO_OK = {"idea": _DECOR, "pin": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Подойдёт фото или афиша события.",
             "trend": "Подойдут оформление, сами шары, палитра или новинка производителя.",
             "technique": "Подойдут шаги работы, готовое изделие или обложка видео, где видны шары."}
 
@@ -684,6 +689,8 @@ def candidates(style, by_id, lib, state):
     for key, it in lib["items"].items():
         src = by_id.get(it["src"])
         if not src or src["section"] not in SECTIONS[style] or key in bad or already_posted("" if it.get("img") else it["title"], it["link"], state):
+            continue
+        if (src["kind"] == "pinterest") != (style == "pin"):  # у Pinterest свои 2 слота из 8, поэтому доля известна заранее
             continue
         if src["kind"] == "youtube" and len(it.get("text", "")) < MIN_TECH_TEXT:
             continue
@@ -1043,6 +1050,7 @@ def main():
         feedback.status()
         return
     if MODE == "report":
+        feedback.collect(False)
         feedback.weekly(state, force=True)
         return
     if MODE == "chatid":
@@ -1070,10 +1078,14 @@ def main():
     crawl(sources, lib)
     by_id = {s["id"]: s for s in sources}
     result = None
-    # особая вечерняя рубрика не сложилась — выходит вторая идея дня
-    for kind in [style] + (["idea"] if style in ("event", "holiday", "compare", "review") and not FORCE else []):
+    for kind in [style, *(() if FORCE else REPLACE.get(style, ("idea", "pin")))]:
+        if kind != style:
+            print(f"[..] Замена рубрики: «{LABELS[kind]}» вместо «{LABELS[style]}»")
         try:
             result = make_post(kind, by_id, lib, state)
+        except core.GeminiDown as e:
+            print(f"[!] «{LABELS[kind]}» не получилась, ИИ недоступен: {e}")
+            break
         except Exception as e:
             print(f"[!] «{LABELS[kind]}» не получилась: {e}")
         if result:
