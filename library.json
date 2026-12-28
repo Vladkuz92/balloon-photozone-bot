@@ -26189,44 +26189,44 @@
   },
   "ballooniversity": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "sempertex-europe-workshops": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "bapia-training-calendar": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "balloon-guild-calendar": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "balloon-coach": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 2,
    "error": ""
   },
   "balloon-museum": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "fantasy-balloon-studio": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
-   "found": 11,
+   "at": "2026-12-28T15:01:33+02:00",
+   "found": 1,
    "error": ""
   },
   "atlanta-balloon-designer": {
@@ -26237,31 +26237,31 @@
   },
   "party-perks": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 11,
    "error": ""
   },
   "alina-balloon": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
-   "found": 13,
+   "at": "2026-12-28T15:01:33+02:00",
+   "found": 1,
    "error": ""
   },
   "balloons-by-liliia": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "myballoons": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 1,
    "error": ""
   },
   "balloon-co-uk": {
    "fails": 0,
-   "at": "2026-12-28T10:53:10+02:00",
+   "at": "2026-12-28T15:01:33+02:00",
    "found": 60,
    "error": ""
   },
@@ -27099,5 +27099,11 @@
    "found": 55,
    "error": ""
   }
- }
+ },
+ "rejected": [
+  "https://artsyballoons.com/2026/12/25/toy-theme-sculpted-balloon-arch-woodlands-community-event",
+  "https://www.thatballoons.com/balloon-letter-layouts",
+  "https://www.balloonart-japan.com/blog/anniversary20261221",
+  "https://fantasyballoonstudio.com/microsoft-holiday-balloon-decor-redmond"
+ ]
 }
