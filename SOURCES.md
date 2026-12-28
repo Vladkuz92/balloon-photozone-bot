@@ -3,10 +3,10 @@
 > Для бота `balloon-photozone-bot`. Рабочий список - `sources.json` в репозитории, здесь копия для чтения.
 > Российских источников не брать; упор на студии с настоящими работами (решения пользователя 27.12.2026). Цель - 300: Европа 110, Азия 90, США и Канада 40, Латинская Америка 25, Ближний Восток и Африка 20, Австралия и Новая Зеландия 15.
 
-**27.12.2026: рабочих 374 из 508.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
+**27.12.2026: рабочих 382 из 516.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
 «Последняя» - дата самой свежей записи, «-» - сайт дат не показывает.
 
-## Студии с настоящими работами (идеи, мир, сравнение) (335)
+## Студии с настоящими работами (идеи, мир, сравнение) (343)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
@@ -268,11 +268,16 @@
 | США | [Bucks Balloons](https://www.bucksballoons.com/balloon-arches) | - |  |
 | США | [Clik-Clik](https://clik-clik.com/pages/gallery) | - |  |
 | США | [Cloud Events](https://www.cloudeventsca.com/portfolio) | - |  |
+| США | [Colin Cowie](https://www.colincowie.com/wedding-and-event-galleries/weddings/) | - |  |
 | США | [Creations by Antoinette](https://www.creationsbyantoinette.com/) | - |  |
 | США | [Creative Balloons by Cathy](https://www.creativeballoonsbycathy.com/) | - |  |
+| США | [David Stark](https://davidstarkdesign.com/personal-celebrations/) | - |  |
+| США | [David Tutera](https://www.davidtutera.com/gallery) | - |  |
 | США | [Event Accents](https://eventaccentsco.com/corporate-balloons-gallery/) | - |  |
 | США | [Fantasy Balloon Studio](https://fantasyballoonstudio.com/blog/) | 2026-12-25 |  |
+| США | [Jove Meyer](https://jovemeyer.com/journal) | - |  |
 | США | [Lush Balloons](https://www.lushballoons.com/collections/balloon-arch) | - |  |
+| США | [Mindy Weiss](https://mindyweiss.com/gallery/mindy-weiss-weddings-events/) | - |  |
 | США | [North Shore Balloon Decor](https://www.pinterest.com/northshoreballoondecor/) | - |  |
 | США | [North Texas Balloons](https://northtexasballoons.com/corporate-balloon-decor/) | - |  |
 | США | [North Texas Balloons](https://www.pinterest.com/northtexasballoons/balloon-decor-north-texas-balloons/) | - |  |
@@ -281,6 +286,8 @@
 | США | [Partistry Balloons](https://partistryballoons.com/blog/) | 2026-11-30 |  |
 | США | [Partistry Balloons](https://www.pinterest.com/partistryevents/) | - |  |
 | США | [Party Perks](https://partyperksstl.com/blog/) | 2026-12-11 |  |
+| США | [Preston Bailey](https://prestonbailey.com/gallery/ceremonies/) | - |  |
+| США | [Rafanelli Events](https://www.rafanellievents.com/portfolio/) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.tabithasballoonbar.com/our-work) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.pinterest.com/tabithasballoonbar/) | - |  |
 | США | [The Art of the Party](https://www.theartoftheparty.com/balloon-gallery) | - |  |
@@ -344,6 +351,7 @@
 | ? | [North Shore Balloon Decor](https://www.northshoreballoondecor.com/blogs/news) | 2026-11-23 |  |
 | ? | [Organic balloon decor](https://www.pinterest.com/balloonbay/organic-balloon-decor/) | - |  |
 | ? | [Sempertex](https://www.pinterest.com/sempertex/) | - |  |
+| ? | [The Lane](https://thelane.com/category/real-weddings/) | - |  |
 | ? | [Wilhelmina Balloons](https://wilhelminaballoons.com/balloon-garland-ideas-2026/) | 2026-12-23 |  |
 
 ## Тренды и цвета (7)
