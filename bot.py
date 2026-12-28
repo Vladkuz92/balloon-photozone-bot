@@ -49,6 +49,7 @@ MIN_TEXT = 150
 # 28.12.2026, решение пользователя: постов мало, поэтому каждый максимально подробный - альбом и отдельное сообщение с разбором
 # 28.12.2026, решение пользователя: в пост идут все хорошие фото статьи; альбом Telegram - до 10, остальные следующими альбомами
 MAX_PHOTOS = 60         # только защита от страниц с сотнями картинок
+GALLERY_LOOK = 24       # студия с галереей: столько работ смотрит ИИ, чтобы собрать подборку до 10 (решение пользователя 28.12.2026)
 SUMMARY_PHOTOS = 10     # сравнение и обзор: фото из разных мест, хватает одного альбома
 DETAILS_LIMIT = 4000    # лимит Telegram для сообщения - 4096
 BODY_CHARS = 3500
@@ -465,7 +466,7 @@ PHOTO_OK = {"idea": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Под
 
 def describe(i, it, src):
     where = src["country_name"] or "страна не указана"
-    return f"{i}. [{where}; {src['name']}; {it['date'] or 'без даты'}{'; одно фото' if it.get('img') else ''}] {it['title']}"
+    return f"{i}. [{where}; {src['name']}; {it['date'] or 'без даты'}{'; галерея' if it.get('img') else ''}] {it['title']}"
 
 
 def pick_prompt(pool, by_id, style, recent, extra=""):
@@ -476,7 +477,8 @@ def pick_prompt(pool, by_id, style, recent, extra=""):
 
 Не подходят: полёты на воздушных шарах с корзиной, страницы цен и заказа, доставка, общие слова без идеи,
 материалы из России, то, что уже было в канале. Свежее при равном интересе лучше старого.
-Пост будет подробным: предпочитай материалы, где описаны состав, размеры и сборка. «Одно фото» - на странице почти нет текста.
+Пост будет подробным: предпочитай материалы, где описаны состав, размеры и сборка. «Галерея» - страница с фото работ студии почти без
+текста: из неё выйдет подборка до 10 работ, поэтому из одной галереи называй только один материал.
 
 Уже было:
 {chr(10).join('- ' + t for t in recent) or '- ничего'}
@@ -519,6 +521,35 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 
 Верни ТОЛЬКО JSON:
 {{"fit": true, "headline": "...", "summary": "1-2 предложения сути, до 200 символов", "body": "...", "photos": [0, 1], "reason": ""}}"""
+
+
+def gallery_prompt(src, titles, style, extra=""):
+    rows = "\n".join(f"{i}. {t}" for i, t in enumerate(titles))
+    return f"""{ROLE}
+
+Рубрика: {LABELS[style]}. Сегодня {dt.datetime.now(TIMEZONE):%d.%m.%Y}.{extra}
+Источник: галерея студии {src['name']}, страна: {src['country_name'] or 'не указана - не называй её'}.
+Каждое фото - отдельная работа. Подписи с сайта (часто их нет или это просто название страницы):
+<<<
+{rows}
+>>>
+
+Сделай подборку: до {SUMMARY_PHOTOS} лучших и РАЗНЫХ работ этой студии. Если есть из чего выбрать, бери работы, которые вместе раскрывают одну тему
+(повод, палитра, форма, приём), и назови её в заголовке. Одну и ту же работу с разных сторон второй раз не бери.
+{PHOTO_OK[style]} Не бери логотипы, портреты, объявления, коллажи и картинки, сделанные нейросетью. {AI_SIGNS}
+Почти всё известно только по фото: описывай то, что ясно видно (форма, цвета, крупные и мелкие шары, фон, декор, свет, расположение).
+Сантиметры, количество шаров и марки не называй, если их нет в подписи: по фото их не узнать. Пиши «мелкие», «крупные».
+
+"works" - выбранные работы, лучшая первой: номер фото и текст до 200 символов, что в этой работе интересно мастеру. Номер фото в тексте не пиши.
+"body" - после списка работ: **Что общего** (цвета, формы, приёмы, которые повторяются), **Что взять себе** (конкретные решения для своей фотозоны).
+Не повторяй в "body" описания работ. Без общих фраз и догадок.
+"bad" - номера фото, которые каналу не подходят совсем: не оформление шарами, реклама, логотип, нейросеть. Хорошие, но не вошедшие сюда не ставь.
+"fit": false, если подходящих работ нет; тогда "reason" - одной фразой почему.
+
+{STYLE}
+
+Верни ТОЛЬКО JSON:
+{{"fit": true, "headline": "...", "summary": "1-2 предложения сути, до 200 символов", "works": [{{"photo": 0, "text": "..."}}], "body": "...", "bad": [], "reason": ""}}"""
 
 
 # ----------------------------- СБОРКА ПОСТА -----------------------------
@@ -600,7 +631,8 @@ def candidates(style, by_id, lib, state):
     today = dt.datetime.now(TIMEZONE).date()
     week = str(today - dt.timedelta(days=6))
     recent = [p for p in state["posted"] if p["date"] >= week]
-    us_full = sum(p.get("country") == "US" for p in recent) >= US_PER_WEEK
+    # подборка из галереи - много записей, но один пост
+    us_full = len({(p["date"], p.get("style"), p.get("source")) for p in recent if p.get("country") == "US"}) >= US_PER_WEEK
     seen_countries = {p.get("country") for p in recent} - {""}
     lib["later"] = {k: d for k, d in lib.get("later", {}).items() if d > str(today)}
     bad = set(lib.get("rejected", [])) | set(lib["later"])
@@ -640,6 +672,53 @@ def remember(state, lib, slot, style, used, headline, summary, photos):
     state["photo_hashes"] = (state["photo_hashes"] + [str(p[2]) for p in photos])[-PHOTO_MEMORY:]
 
 
+def gallery_set(item, src, lib, state):
+    """Работы для подборки: названная ИИ и ещё не показанные из той же галереи. Возвращает [(запись, фото)]."""
+    done = {normalize_link(p["link"]) for p in state["posted"]} | set(lib.get("rejected", [])) | set(lib.get("later", {}))
+    first = normalize_link(item["link"])
+    rest = [it for key, it in lib["items"].items() if it["src"] == src["id"] and it.get("img") and key != first and key not in done]
+    items = [item] + rest[:GALLERY_LOOK - 1]
+    with ThreadPoolExecutor(6) as pool:
+        shots = list(pool.map(lambda it: fetch_photos(load_page(it, src)[1], state["photo_hashes"], limit=1), items))
+    out = []
+    for it, shot in zip(items, shots):
+        if shot and not _same_photo(shot[0][2], [p[2] for _, p in out]):
+            out.append((it, shot[0]))
+    return out
+
+
+def gallery_post(works, src, style, lib, extra=""):
+    """Подборка до 10 работ одной студии: одно фото - одна строка в разборе, в том же порядке, что в альбоме."""
+    choice = ask_gemini(gallery_prompt(src, [it.get("text") or "без подписи" for it, _ in works], style, extra), "fit",
+                        images=[small(p[1], 640 if len(works) <= 12 else 480) for _, p in works])
+    if choice.get("fit") is not True:
+        print(f"[..] Подборка не взята: {choice.get('reason') or 'без причины'}")
+        # совсем негодное - навсегда, к остальным работам вернёмся через 2 дня
+        for n, (it, _) in enumerate(works):
+            if n == 0 or n in (choice.get("bad") or []):
+                reject(lib, it)
+            else:
+                lib.setdefault("later", {})[normalize_link(it["link"])] = str(dt.datetime.now(TIMEZONE).date() + dt.timedelta(days=2))
+        return None
+    chosen = {}
+    for w in choice.get("works") or []:
+        n = w.get("photo") if isinstance(w, dict) else None
+        if isinstance(n, int) and 0 <= n < len(works) and n not in chosen and len(chosen) < SUMMARY_PHOTOS:
+            chosen[n] = re.sub(r"\s+", " ", str(w.get("text") or "")).strip()
+    for n in choice.get("bad") or []:
+        if isinstance(n, int) and 0 <= n < len(works) and n not in chosen:
+            reject(lib, works[n][0])
+    if not chosen or not choice.get("headline"):
+        reject(lib, works[0][0])
+        return None
+    print(f"[ok] Подборка: {len(chosen)} работ из {len(works)}")
+    rows = "\n".join(f"{i}. {t}" for i, t in enumerate(chosen.values(), 1) if t)
+    title = "**Работы по порядку**\n" if len(chosen) > 1 else "**Работа**\n"
+    choice["body"] = "\n\n".join(x for x in (title + rows if rows else "", str(choice.get("body") or "").strip()) if x)
+    used = [(works[n][0], src) for n in chosen]
+    return choice, build_post(choice, style, [(source_label(src), src["url"])]), [works[n][1] for n in chosen], used
+
+
 def single_post(style, by_id, lib, state, extra=""):
     """Обычная рубрика: ИИ называет 3 материала, берём первый годный. Возвращает True, если пост вышел."""
     pool = candidates(style, by_id, lib, state)
@@ -650,6 +729,16 @@ def single_post(style, by_id, lib, state, extra=""):
     ready = []
     for i in dict.fromkeys(n for n in (picks[:5] if isinstance(picks, list) else []) if isinstance(n, int) and 0 <= n < len(pool)):
         item, src = pool[i], by_id[pool[i]["src"]]
+        if item.get("img"):
+            if any(r[1]["id"] == src["id"] for r in ready):
+                continue  # эта галерея уже в списке целиком
+            works = gallery_set(item, src, lib, state)
+            print(f"[ok] Кандидат: галерея {src['name']} ({src['url']}): работ {len(works)}")
+            if works:
+                ready.append((item, src, "", works))
+            else:
+                reject(lib, item)
+            continue
         text, urls = load_page(item, src)
         photos = fetch_photos(urls, state["photo_hashes"], limit=MAX_PHOTOS, tries=MAX_PHOTOS + 20)
         print(f"[ok] Кандидат: {src['name']} — {item['title']} ({item['link']}): текст {len(text)} символов, фото {len(photos)}")
@@ -662,10 +751,15 @@ def single_post(style, by_id, lib, state, extra=""):
                 reject(lib, item)
             continue
         ready.append((item, src, text, photos))
-    # сначала самые подробные: до 6 очков за текст (от 6000 символов) и до 4 за фото; при равенстве - порядок ИИ
+    # сначала самые подробные: до 6 очков за текст (от 6000 символов) и до 4 за фото или работы галереи; при равенстве - порядок ИИ
     ready.sort(key=lambda x: -(min(len(x[2]), 6000) // 1000 + min(len(x[3]), 4)))
     for item, src, text, photos in ready[:3]:
         print(f"[ok] Материал: {src['name']} — {item['title']}")
+        if item.get("img"):
+            result = gallery_post(photos, src, style, lib, extra)
+            if result:
+                return result
+            continue
         choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
                             images=[small(p[1], 640 if len(photos) <= 12 else 480) for p in photos])
         good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
