@@ -1,0 +1,354 @@
+[
+ {
+  "name": "Fillo Flowerstudio",
+  "country": "GR",
+  "country_name": "Греция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.fillo.gr/portfolio"
+ },
+ {
+  "name": "Lily Fleur",
+  "country": "GR",
+  "country_name": "Греция",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://lilyfleur.gr/portfolio/"
+ },
+ {
+  "name": "Manfler",
+  "country": "GR",
+  "country_name": "Греция",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://manfler.com/portfolio"
+ },
+ {
+  "name": "Vincenzo Dascanio",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.vincenzodascanio.it/"
+ },
+ {
+  "name": "Floreventi",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.floreventi.com/en/portfolio/"
+ },
+ {
+  "name": "Leandro Flowers",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.leandroflowers.com/wedding/"
+ },
+ {
+  "name": "FedeFloralDesign",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.fedefloraldesign.com/"
+ },
+ {
+  "name": "Giuseppina Comoli",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.giuseppinacomoli.it/it_IT/home/matrimoni/cerimonia_civile"
+ },
+ {
+  "name": "Florésie",
+  "country": "FR",
+  "country_name": "Франция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.floresie.com/wedding"
+ },
+ {
+  "name": "Simon Lycett",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.simonlycett.co.uk/gallery"
+ },
+ {
+  "name": "Larry Walshe",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.larrywalshe.com/"
+ },
+ {
+  "name": "The Backdrop Boutique",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.thebackdropboutique.co.uk/"
+ },
+ {
+  "name": "Midlands Flower Wall",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://midlandsflowerwallco.co.uk/flower-wall-hire/"
+ },
+ {
+  "name": "Frog Prince",
+  "country": "IE",
+  "country_name": "Ирландия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.frogprince.ie/gallery/"
+ },
+ {
+  "name": "Appassionata Flowers",
+  "country": "IE",
+  "country_name": "Ирландия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.appassionata.ie/order-event-occasion-flowers"
+ },
+ {
+  "name": "Orinta (Dekori)",
+  "country": "LT",
+  "country_name": "Литва",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://paslaugos.lt/orinta-baliukoniene-ov331"
+ },
+ {
+  "name": "Gėlių fone",
+  "country": "LT",
+  "country_name": "Литва",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://paslaugos.lt/geliu-fone-gv1157"
+ },
+ {
+  "name": "Diana",
+  "country": "LT",
+  "country_name": "Литва",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://paslaugos.lt/diana-dp314"
+ },
+ {
+  "name": "Bride Vibes",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://bridevibes.pl/portfolio/"
+ },
+ {
+  "name": "Cocktaildecor",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://cocktaildecor.com.ua/oformlennya-vesilly"
+ },
+ {
+  "name": "Pava",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://pavadecor.lpg.tf/"
+ },
+ {
+  "name": "Tasay",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.tasay.com.ua/vesillya/"
+ },
+ {
+  "name": "Davetim Organizasyon",
+  "country": "TR",
+  "country_name": "Турция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://davetimorganizasyon.com/nisan-organizasyonu"
+ },
+ {
+  "name": "Marry Me Events",
+  "country": "TR",
+  "country_name": "Турция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://marryme-events.com/"
+ },
+ {
+  "name": "Dona Organizasyon",
+  "country": "TR",
+  "country_name": "Турция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.donaorganizasyon.com/galeri/"
+ },
+ {
+  "name": "Karem Events",
+  "country": "TR",
+  "country_name": "Турция",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.karemevents.com/"
+ },
+ {
+  "name": "EventChic Designs",
+  "country": "AE",
+  "country_name": "ОАЭ",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.eventchicdesigns.com/weddings"
+ },
+ {
+  "name": "Carousel",
+  "country": "AE",
+  "country_name": "ОАЭ",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://carousel.ae/wedding-portfolio/"
+ },
+ {
+  "name": "Boutique Souk",
+  "country": "MA",
+  "country_name": "Марокко",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://boutiquesouk.com/"
+ },
+ {
+  "name": "Okasie",
+  "country": "ZA",
+  "country_name": "ЮАР",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://okasie.co.za/Events"
+ },
+ {
+  "name": "Devika Narain",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.devikanarainandcompany.com/"
+ },
+ {
+  "name": "House of Homes",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://houseofhomes.in/floral-decoration-service/"
+ },
+ {
+  "name": "DreamzKraft",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://dreamzkraft.com/wedding-stories/"
+ },
+ {
+  "name": "Floral Rhapsody",
+  "country": "SG",
+  "country_name": "Сингапур",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://floralrhapsody.squarespace.com/venue-styling"
+ },
+ {
+  "name": "Fiore Dorato",
+  "country": "SG",
+  "country_name": "Сингапур",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://fioredorato.com.sg/pages/weddings"
+ },
+ {
+  "name": "Bucket Full of Roses",
+  "country": "SG",
+  "country_name": "Сингапур",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://bucketfullofroses.com/portfolio/"
+ },
+ {
+  "name": "Khim Cruz",
+  "country": "PH",
+  "country_name": "Филиппины",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.khimcruz.com/weddings/"
+ },
+ {
+  "name": "Far Weddings",
+  "country": "TW",
+  "country_name": "Тайвань",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://vocus.cc/salon/farweddings"
+ },
+ {
+  "name": "Two Girls & Some Flowers",
+  "country": "VN",
+  "country_name": "Вьетнам",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://twogirlsandsomeflowers.com/wedding-florals-decor-vietnam/"
+ },
+ {
+  "name": "Dramatic Flowers",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.dramaticflowers.jp/service/event2/index.html"
+ },
+ {
+  "name": "Flower Creation Room",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://flowercreationroom.com/works/"
+ },
+ {
+  "name": "Mondo Floral Designs",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.mondofloraldesigns.com.au/"
+ },
+ {
+  "name": "Bloom & Co",
+  "country": "NZ",
+  "country_name": "Новая Зеландия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://bloomandco.co.nz/pages/portfolio"
+ },
+ {
+  "name": "Stellar Backdrops",
+  "country": "NZ",
+  "country_name": "Новая Зеландия",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.stellarbackdrops.com/backdrops"
+ }
+]
