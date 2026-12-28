@@ -271,7 +271,20 @@ def _drop_last_sentence(text):
 
 
 def _tg(method, **kwargs):
-    return requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{method}", timeout=90, **kwargs).json()
+    # Сначала проверяем связь безобидным getMe (с повторами) и шлём пост по уже открытому соединению:
+    # обрыв связи не срывает пост, а сам пост никогда не отправляется повторно вслепую.
+    api = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
+    for attempt in range(6):
+        session = requests.Session()
+        try:
+            session.get(f"{api}/getMe", timeout=20)
+            break
+        except requests.RequestException as e:
+            print(f"[!] Нет связи с Telegram ({type(e).__name__}), попытка {attempt + 1}")
+            time.sleep(10 * (attempt + 1))
+    else:
+        raise RuntimeError("Нет связи с Telegram")
+    return session.post(f"{api}/{method}", timeout=90, **kwargs).json()
 
 
 def send_details(text):
