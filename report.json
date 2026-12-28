@@ -624,7 +624,7 @@
   "items": 31,
   "last": "2026-12-10",
   "photos": 3,
-  "text": 11259,
+  "text": 11244,
   "error": "",
   "sample": "https://www.cvlinens.com/blogs/styling-tips/pantone-color-of-the-year-2027-aqua-splash-event-decor",
   "ok": true
@@ -929,13 +929,13 @@
   "country": "Нидерланды",
   "section": "idea",
   "url": "https://theartofballoons.nl/blog/",
-  "items": 0,
+  "items": 6,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "502 Server Error: Bad Gateway for url: https://theartofballoons.nl/blog/",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 6988,
+  "error": "",
+  "sample": "https://theartofballoons.nl/blog/ballonnenboog-voor-een-bruiloft-kleuren-stijlen-en-ideeen/",
+  "ok": true
  },
  {
   "id": "partypro",
@@ -2077,13 +2077,13 @@
   "country": "Венгрия",
   "section": "idea",
   "url": "https://lufiverzum.hu/referenciak",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='lufiverzum.hu', port=443): Max retries exceeded with url: /referenciak (Caused by ConnectTimeoutError(<HTTPSConnection(host='lufiverzu",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 24,
+  "error": "",
+  "sample": "https://lufiverzum.hu/referenciak#72297e2733",
+  "ok": true
  },
  {
   "id": "parade",
@@ -4224,7 +4224,7 @@
   "photos": 1,
   "text": 134,
   "error": "",
-  "sample": "https://shimmerandconfetti.com/collections/balloon-garland?shpxid=6a563d0c-f298-45ed-9e99-a0d15ff628ed#5a6c937b48",
+  "sample": "https://shimmerandconfetti.com/collections/balloon-garland?shpxid=29dfdc92-87db-40dd-bca6-aeaa2353008f#5a6c937b48",
   "ok": true
  }
 ]
