@@ -300,14 +300,47 @@ def send_details(text):
             print("[ok] Подробный разбор опубликован")
             return
         print(f"[!] Разбор не отправился: {data.get('description')}")
-        time.sleep(5)
+        time.sleep(min(int((data.get("parameters") or {}).get("retry_after") or 5), 120) + 1)
+
+
+ALBUM = 10  # больше Telegram в один альбом не принимает
+
+
+def send_more_photos(photos):
+    """Остальные фото поста - альбомами до 10, без звука. Пост уже вышел, поэтому сбой здесь его не отменяет (иначе вышел бы дубль)."""
+    sent = 0
+    for start in range(0, len(photos), ALBUM):
+        group = photos[start:start + ALBUM]
+        base = {"chat_id": TELEGRAM_CHANNEL, "disable_notification": "true"}
+        for _ in range(4):
+            try:
+                if len(group) > 1:
+                    media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(group))]
+                    data = _tg("sendMediaGroup", data={**base, "media": json.dumps(media)},
+                               files={f"p{i}": (f"p{i}.jpg", p[1], "image/jpeg") for i, p in enumerate(group)})
+                else:
+                    data = _tg("sendPhoto", data=base, files={"photo": ("p0.jpg", group[0][1], "image/jpeg")})
+            except Exception as e:
+                data = {"description": str(e).replace(TELEGRAM_TOKEN or "\0", "***")}
+            wait = (data.get("parameters") or {}).get("retry_after")
+            if data.get("ok") or not wait:
+                break  # повторяем, только если Telegram сам попросил подождать: тогда альбом точно не вышел
+            print(f"[..] Telegram просит подождать {wait} сек")
+            time.sleep(min(int(wait), 120) + 1)
+        if data.get("ok"):
+            sent += len(group)
+        else:
+            print(f"[!] Альбом не отправился ({len(group)} фото): {data.get('description')}")
+    if photos:
+        print(f"[ok] Ещё фото опубликовано: {sent} из {len(photos)}")
 
 
 def send_to_telegram(text, photos):
-    """2-3 фото — альбом с подписью; 1 фото — фото с подписью. Если Telegram отказал — пробуем одно фото."""
+    """До 10 фото — альбом с подписью; 1 фото — фото с подписью. Если Telegram отказал — пробуем одно фото.
+    Возвращает, сколько фото вышло: остальные отправляет send_more_photos."""
     attempts = []
     if len(photos) >= 2:
-        attempts.append(photos)
+        attempts.append(photos[:ALBUM])
     if photos:
         attempts.append(photos[:1])
     # только текстом пост не выходит (решение пользователя 28.12.2026); не вышло - попробует следующий запуск
@@ -330,6 +363,7 @@ def send_to_telegram(text, photos):
     if not data.get("ok"):
         raise RuntimeError(f"Telegram ответил ошибкой: {data}")
     print("[ok] Пост опубликован в канале")
+    return len(group)
 
 
 EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D\u2B00-\u2BFF]+")
