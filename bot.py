@@ -8,7 +8,8 @@
          вместо неё: последний день месяца — review (обзор), воскресенье — compare (сравнение стран),
          среда за 3-4 недели до праздника — holiday, пятница — event, если есть будущее событие.
 
-Ручные режимы: check (проверить все источники, без ИИ), chatid (узнать номер закрытого канала).
+Ручные режимы: check (проверить все источники, без ИИ), chatid (узнать номер закрытого канала),
+feedback (настроены ли отзывы), report (прислать разбор отзывов владельцу сейчас).
 Источники — sources.json. Российских сайтов нет и быть не должно (решение пользователя); для Pinterest русские авторы
 и подписи разрешены (28.12.2026).
 """
@@ -30,6 +31,7 @@ import requests
 from PIL import Image
 
 import core
+import feedback
 from core import (ARTICLE_CHARS, BROWSER_HEADERS, CAPTION_LIMIT, EMOJI_RE, PHOTO_MEMORY, TIMEZONE, _drop_last_sentence,
                   _same_photo, _tiny_hash, already_posted, article_image_urls, ask_gemini, clean_text, normalize_link,
                   tg_len)
@@ -574,7 +576,7 @@ def gallery_prompt(src, titles, style, extra=""):
 Почти всё известно только по фото: описывай то, что ясно видно (форма, цвета, крупные и мелкие шары, фон, декор, свет, расположение).
 Сантиметры, количество шаров и марки не называй, если их нет в подписи: по фото их не узнать. Пиши «мелкие», «крупные».
 
-"works" - выбранные работы, лучшая первой: номер фото и текст до 200 символов, что в этой работе интересно мастеру. Номер фото в тексте не пиши.
+"works" - выбранные работы, лучшая первой: номер фото и текст до 200 символов, что в этой работе интересно мастеру. Номер фото в тексте не пиши, с «На фото» не начинай, иностранных слов вместо русских не ставь.
 "body" - после списка работ: **Что общего** (цвета, формы, приёмы, которые повторяются), **Что взять себе** (конкретные решения для своей фотозоны).
 Не повторяй в "body" описания работ. Без общих фраз и догадок.
 "bad" - номера фото, которые каналу не подходят совсем: не оформление шарами, реклама, логотип, нейросеть. Хорошие, но не вошедшие сюда не ставь.
@@ -1037,9 +1039,20 @@ def main():
         photo_sheets(sources, lib)
         _save("library.json", lib)
         return
+    if MODE == "feedback":
+        feedback.status()
+        return
+    if MODE == "report":
+        feedback.weekly(state, force=True)
+        return
     if MODE == "chatid":
         show_chat_ids()
         return
+    if not DRY_RUN:
+        try:
+            feedback.collect(False)
+        except Exception as e:  # отзывы не должны мешать посту
+            print(f"[!] Отзывы не собрались: {type(e).__name__}")
     slot, style = current_slot()
     if not slot:
         print("Сейчас не время для поста — выходим.")
@@ -1071,6 +1084,7 @@ def main():
         publish(text, photos)
         if not DRY_RUN:
             remember(state, lib, slot, style, used, choice.get("headline", ""), str(choice.get("summary") or "")[:300], photos)
+            state["posted"][-len(used)]["msg"] = list(core.SENT)
             _save("posted.json", state)
     else:
         print("Подходящего материала не нашлось — пост не выходит.")
@@ -1078,5 +1092,15 @@ def main():
         _save("library.json", lib)
 
 
+def weekly_report():
+    if DRY_RUN or MODE not in ("", "auto"):
+        return
+    try:
+        feedback.weekly(load_state())
+    except Exception as e:
+        print(f"[!] Недельный разбор не получился: {type(e).__name__}")
+
+
 if __name__ == "__main__":
     main()
+    weekly_report()

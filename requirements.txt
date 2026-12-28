@@ -2,3 +2,4 @@ feedparser>=6.0
 requests>=2.31
 Pillow>=10.0
 tzdata
+cryptography>=42
