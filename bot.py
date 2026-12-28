@@ -820,7 +820,10 @@ def photo_sheets(sources, lib):
 
 def show_chat_ids():
     """Номер закрытого канала: добавить бота администратором, написать в канал любое сообщение, запустить режим chatid."""
+    me = core._tg("getMe", json={})
+    print("Токен:", f"рабочий, бот @{me['result']['username']}" if me.get("ok") else f"не подошёл ({me.get('description')})")
     data = core._tg("getUpdates", json={"allowed_updates": ["channel_post", "my_chat_member"]})
+    print("Телеграм ответил:", f"сообщений {len(data.get('result', []))}" if data.get("ok") else data.get("description"))
     chats = {}
     for u in data.get("result", []):
         chat = (u.get("channel_post") or u.get("my_chat_member") or {}).get("chat") or {}
