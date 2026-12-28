@@ -72,6 +72,8 @@ HOLIDAYS = {(2, 14): "День святого Валентина", (3, 8): "8 М
 LABELS = {"idea": "🎈 Идея дня", "pin": "📌 Из Pinterest", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
           "compare": "🌍 Как делают в разных странах", "review": "📈 Обзор месяца", "holiday": "📅 Скоро праздник",
           "event": "🏆 Событие"}
+# нет хорошего материала - время не пропускаем, выходит другая рубрика (решение пользователя 28.12.2026); не больше двух замен
+REPLACE = {"idea": ("pin", "trend"), "pin": ("idea", "world"), "world": ("pin", "idea"), "technique": ("idea", "pin"), "trend": ("idea", "pin")}
 # раздел idea — студии с настоящими работами (фото просмотрены глазами); решение пользователя 27.12.2026: упор на них
 SECTIONS = {"idea": ("idea",), "pin": ("idea",), "technique": ("technique",), "trend": ("trend", "idea"), "world": ("idea",),
             "compare": ("idea",), "review": ("trend", "idea"), "holiday": ("idea",),
@@ -1076,10 +1078,14 @@ def main():
     crawl(sources, lib)
     by_id = {s["id"]: s for s in sources}
     result = None
-    # особая вечерняя рубрика не сложилась — выходит вторая идея дня
-    for kind in [style] + (["idea"] if style in ("event", "holiday", "compare", "review") and not FORCE else []):
+    for kind in [style, *(() if FORCE else REPLACE.get(style, ("idea", "pin")))]:
+        if kind != style:
+            print(f"[..] Замена рубрики: «{LABELS[kind]}» вместо «{LABELS[style]}»")
         try:
             result = make_post(kind, by_id, lib, state)
+        except core.GeminiDown as e:
+            print(f"[!] «{LABELS[kind]}» не получилась, ИИ недоступен: {e}")
+            break
         except Exception as e:
             print(f"[!] «{LABELS[kind]}» не получилась: {e}")
         if result:

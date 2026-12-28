@@ -198,6 +198,10 @@ def list_gemini_models():
 _MODELS_CACHE = []
 
 
+class GeminiDown(RuntimeError):
+    """Google перегружен или кончился лимит: другая рубрика не поможет, попробует следующий запуск."""
+
+
 def ask_gemini(prompt, required_field, images=None, labels=None):
     """Пробует модели по очереди; при перегрузке Google ждёт и повторяет. Возвращает JSON-ответ.
     images — список JPEG (байты): Gemini видит их как «Фото 0», «Фото 1»… (для серии «Тест-драйв»)."""
@@ -218,7 +222,7 @@ def ask_gemini(prompt, required_field, images=None, labels=None):
     for round_no in range(1, GEMINI_ROUNDS + 1):
         for model in list(models):
             if time.time() > deadline:
-                raise RuntimeError(f"Gemini не ответил вовремя: {last_error}")
+                raise GeminiDown(f"Gemini не ответил вовремя: {last_error}")
             try:
                 r = requests.post(f"{GEMINI_API}/models/{model}:generateContent",
                                   params={"key": GEMINI_KEY}, json=body, timeout=120)
@@ -250,7 +254,8 @@ def ask_gemini(prompt, required_field, images=None, labels=None):
         pause = 60
         print(f"[..] Google перегружен — ждём {pause} сек и пробуем снова")
         time.sleep(pause)
-    raise RuntimeError(f"Gemini не ответил: {last_error}")
+    down = last_error is None or isinstance(last_error, (requests.RequestException, LookupError)) and not isinstance(last_error, (KeyError, IndexError, ValueError))
+    raise (GeminiDown if down else RuntimeError)(f"Gemini не ответил: {last_error}")
 
 
 CAPTION_LIMIT = 1024  # лимит Telegram для подписи к фото и альбому
