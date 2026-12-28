@@ -28,7 +28,7 @@ from urllib.parse import unquote, urljoin, urlparse
 
 import feedparser
 import requests
-from PIL import Image
+from PIL import Image, ImageOps
 
 import core
 import feedback
@@ -410,6 +410,7 @@ def fetch_photos(urls, used, limit=5, tries=12):
             r.raise_for_status()
             img = Image.open(BytesIO(r.content))
             img.load()
+            img = ImageOps.exif_transpose(img)  # фото с телефона: поворот записан в метке, без этого снимок выходит боком
         except Exception:
             continue
         w, h = img.size
