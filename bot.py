@@ -44,6 +44,15 @@ KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одн
 MAX_FOR_AI = 40
 US_PER_WEEK = 2           # решение пользователя: США не чаще двух раз в неделю
 MIN_TEXT = 150
+# 28.12.2026, решение пользователя: постов мало, поэтому каждый максимально подробный - альбом и отдельное сообщение с разбором
+MAX_PHOTOS = 8
+DETAILS_LIMIT = 4000    # лимит Telegram для сообщения - 4096
+BODY_CHARS = 3500
+FULL = f"""Это подробный разбор для мастера, а не заметка. Перенеси из источника всё полезное: размеры, количество, материалы,
+цвета, шаги, причины решений. Объём - до {BODY_CHARS} символов, если фактов хватает; мало фактов - пиши короче.
+Не повторяй одно и то же другими словами, не добавляй общих фраз и своих догадок ради длины.
+Раздел начинай с подзаголовка **звёздочками** на отдельной строке, между разделами пустая строка. Раздел без фактов пропусти.
+Абзацы до 3 предложений, перечисления и шаги - списком через «- »."""
 MIN_TECH_TEXT = 300   # с 28.12.2026: приём без описания (одна строка под видео) - не материал, ИИ додумывает советы
 HOLIDAY_DAYS = (18, 30)   # за сколько дней до праздника выпускать подборку
 
@@ -403,7 +412,7 @@ STYLE = """ПРАВИЛА:
 3. Без шуток, восторгов, восклицательных знаков, вопросов читателю, рекламы и призывов купить или заказать.
 4. Заголовок до 80 символов, без эмодзи: суть идеи, а не название студии.
 5. Не обобщай одну студию на всю страну: «студия из Японии сделала», а не «в Японии делают».
-6. Вместо длинного тире - дефис. Списки через «- ». Главное выделяй **звёздочками**, не больше 4 раз.
+6. Вместо длинного тире - дефис. Списки через «- ». Главное выделяй **звёздочками**, не больше 6 раз, не считая подзаголовков.
 7. Названия студий, шаров и цветов производителей пиши точно как в источнике.
 8. Перечитай текст перед ответом: согласование слов, падежи, никаких канцелярских оборотов.
 9. Размеры из источника переводи в метры и сантиметры и пиши только их, футы и дюймы не оставляй: фут = 30 см, дюйм = 2,5 см.
@@ -419,13 +428,18 @@ WHAT = {
     "holiday": "идеи оформления шарами к празднику",
 }
 BODY = {
-    "idea": "разбор работы на выбранном фото: цвета, форма, декор, какой приём из неё можно взять себе",
-    "world": "что сделано, чем отличается, что из этого можно взять себе",
-    "technique": "суть приёма по шагам, материалы и размеры, если они названы. Каждый шаг и совет - только из текста источника; "
-                 "своих советов, предположений и общих фраз не добавляй. Если в тексте нет описания, как это делать, - fit=false",
-    "trend": "что именно в моде, с примерами из источника, и как применить в фотозоне",
-    "event": "что это, даты, город, для кого, что там будет полезного мастеру; чего на странице нет - так и скажи",
-    "holiday": "2-4 идеи к празднику с цветами и декором, что стоит закупить заранее",
+    "idea": "**Что сделано** (вид работы, форма, размеры, для какого события), **Цвета и шары** (палитра, размеры и фактуры шаров), "
+            "**Каркас и декор** (основа, ткань, цветы, фигуры, свет), **Как собрано** (по шагам), **Что взять себе** (приёмы из этой "
+            "работы и для каких праздников они подойдут)",
+    "world": "**Что сделано**, **Цвета и шары**, **Каркас и декор**, **Как собрано**, **Чем отличается** (что в этой работе необычного), "
+             "**Что взять себе**",
+    "technique": "**Что понадобится** (материалы, размеры, количество), **Как делать** (все шаги по порядку, ничего не пропуская), "
+                 "**Важные мелочи** (предупреждения и советы источника), **Где пригодится**. Каждый шаг и совет - только из текста "
+                 "источника; своих советов не добавляй. Если в тексте нет описания, как это делать, - fit=false",
+    "trend": "**Что в моде** (каждый тренд отдельным пунктом: цвета, формы, фактуры, примеры источника), **Как применить в фотозоне**, "
+             "**Какие шары и материалы названы**",
+    "event": "**Что это**, **Когда и где**, **Что будет**, **Для кого**, **Как попасть** (цены, запись, сроки); чего на странице нет - так и скажи",
+    "holiday": "**Идеи к празднику** (каждая отдельным пунктом: форма, цвета, декор), **Как собрать**, **Что подготовить заранее**",
 }
 
 
@@ -443,7 +457,7 @@ PHOTO_OK = {"idea": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Под
 
 def describe(i, it, src):
     where = src["country_name"] or "страна не указана"
-    return f"{i}. [{where}; {src['name']}; {it['date'] or 'без даты'}] {it['title']}"
+    return f"{i}. [{where}; {src['name']}; {it['date'] or 'без даты'}{'; одно фото' if it.get('img') else ''}] {it['title']}"
 
 
 def pick_prompt(pool, by_id, style, recent, extra=""):
@@ -454,6 +468,7 @@ def pick_prompt(pool, by_id, style, recent, extra=""):
 
 Не подходят: полёты на воздушных шарах с корзиной, страницы цен и заказа, доставка, общие слова без идеи,
 материалы из России, то, что уже было в канале. Свежее при равном интересе лучше старого.
+Пост будет подробным: предпочитай материалы, где описаны состав, размеры и сборка. «Одно фото» - на странице почти нет текста.
 
 Уже было:
 {chr(10).join('- ' + t for t in recent) or '- ничего'}
@@ -461,7 +476,7 @@ def pick_prompt(pool, by_id, style, recent, extra=""):
 Материалы:
 {rows}
 
-Верни ТОЛЬКО JSON: {{"indexes": [лучший, запасной, ещё запасной]}}. Если не подходит ни один - {{"indexes": [-1]}}."""
+Верни ТОЛЬКО JSON: {{"indexes": [лучший и ещё 4 запасных]}}. Если не подходит ни один - {{"indexes": [-1]}}."""
 
 
 def write_prompt(item, src, text, style, n_photos, extra=""):
@@ -479,13 +494,16 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 
 Фото с этой страницы: {n_photos} шт., приложены ниже с номерами.
 
-Напиши пост. Поле "body": {BODY[style]}. До 600 символов, 2-4 коротких абзаца.
+Напиши пост. Поле "body" - разделы: {BODY[style]}.
+{FULL}
+Если на странице несколько разных работ, разбирай каждую отдельным пунктом и не смешивай их детали.
+То, чего нет в тексте, описывай только по фото и только то, что ясно видно.
 
 {STYLE}
 
 Сначала реши, годится ли материал. "fit": false, если он не про оформление воздушными шарами, это реклама без идеи,
 автор из России, событие уже прошло или фактов слишком мало для честного поста.
-"photos": номера фото из этого материала, лучшее первым, до 3. {PHOTO_OK[style]}
+"photos": номера фото из этого материала, лучшее первым, до {MAX_PHOTOS}: бери все подходящие и разные. {PHOTO_OK[style]}
 Не бери логотипы и портреты. {AI_OK if style == "technique" else "Не бери картинки, сделанные нейросетью. " + AI_SIGNS}
 "reason": одной фразой, почему материал не годится или почему нет подходящих фото; если всё хорошо - пустая строка.
 
@@ -504,20 +522,22 @@ def flag(code):
     return "".join(chr(0x1F1E6 + ord(c) - 65) for c in code) if len(code) == 2 else ""
 
 
-def build_post(choice, style, links, collapse=True):
-    """links: [(текст ссылки, адрес)]. Длинный текст подрезается целыми предложениями."""
-    choice = dict(choice)
-    while True:
-        headline = EMOJI_RE.sub("", str(choice.get("headline") or "")).strip().rstrip("!")
-        body = esc(choice.get("body"))
-        parts = [LABELS[style], f"<b>{esc(headline)}</b>", esc(choice.get("summary"))]
-        if body:
-            parts.append(f"<blockquote expandable>{body}</blockquote>" if collapse else body)
-        parts.append("\n".join(f'🔗 <a href="{html.escape(u, quote=True)}">{esc(t)}</a>' for t, u in links))
-        text = "\n\n".join(p for p in parts if p)
-        if tg_len(text) <= CAPTION_LIMIT or not str(choice.get("body") or "").strip():
-            return text
-        choice["body"] = _drop_last_sentence(choice["body"])
+def build_post(choice, style, links):
+    """Возвращает (подпись к альбому, подробный разбор). Разбор, который помещается под фото, отдельно не выносится.
+    links: [(текст ссылки, адрес)]. Длинное подрезается целыми предложениями."""
+    headline = f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')).strip().rstrip('!'))}</b>"
+    summary, body = str(choice.get("summary") or "").strip(), str(choice.get("body") or "").strip()
+    sources = "\n".join(f'🔗 <a href="{html.escape(u, quote=True)}">{esc(t)}</a>' for t, u in links)
+    quote = lambda b: f"<blockquote expandable>{esc(b)}</blockquote>" if b else ""
+    join = lambda *parts: "\n\n".join(p for p in parts if p)
+    one = join(LABELS[style], headline, esc(summary), quote(body), sources)
+    if tg_len(one) <= CAPTION_LIMIT:
+        return one, ""
+    while tg_len(join(LABELS[style], headline, esc(summary))) > CAPTION_LIMIT and summary:
+        summary = _drop_last_sentence(summary)
+    while tg_len(join("📖 <b>Подробный разбор</b>", quote(body), sources)) > DETAILS_LIMIT and body:
+        body = _drop_last_sentence(body)
+    return join(LABELS[style], headline, esc(summary)), join("📖 <b>Подробный разбор</b>", quote(body), sources)
 
 
 def source_label(src):
@@ -526,18 +546,26 @@ def source_label(src):
 
 
 def publish(text, photos):
-    print(f"\n----- ПОСТ -----\n{text}\n----------------\n[ok] Длина: {tg_len(text)} из {CAPTION_LIMIT}, фото: {len(photos)}")
+    caption, details = text
+    if details and not photos:  # без фото хватает одного сообщения
+        caption, details = f"{caption}\n\n{details}", ""
+        if tg_len(caption) > 4096:
+            caption, details = text
+    print(f"\n----- ПОСТ -----\n{caption}\n\n----- РАЗБОР -----\n{details or '(всё поместилось под фото)'}\n----------------\n"
+          f"[ok] Длина: подпись {tg_len(caption)} из {CAPTION_LIMIT}, разбор {tg_len(details)} из 4096, фото: {len(photos)}")
     if DRY_RUN:
         folder = os.path.join(HERE, "preview")
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, "post.txt"), "w", encoding="utf-8") as f:
-            f.write(text + "\n\n" + "\n".join(u for u, _, _ in photos))
+            f.write(caption + "\n\n" + details + "\n\n" + "\n".join(u for u, _, _ in photos))
         for i, (_, data, _) in enumerate(photos):
             with open(os.path.join(folder, f"photo{i}.jpg"), "wb") as f:
                 f.write(data)
         print("Пробный запуск: в Telegram не отправляем.")
         return
-    core.send_to_telegram(text, photos)
+    core.send_to_telegram(caption, photos)
+    if details:
+        core.send_details(details)
 
 
 # ----------------------------- ВЫБОР -----------------------------
@@ -602,21 +630,24 @@ def single_post(style, by_id, lib, state, extra=""):
     if not pool:
         return None
     picks = ask_gemini(pick_prompt(pool, by_id, style, recent_titles(state), extra), "indexes")["indexes"]
-    for i in picks[:3] if isinstance(picks, list) else []:
-        if not isinstance(i, int) or not 0 <= i < len(pool):
-            continue
+    ready = []
+    for i in dict.fromkeys(n for n in (picks[:5] if isinstance(picks, list) else []) if isinstance(n, int) and 0 <= n < len(pool)):
         item, src = pool[i], by_id[pool[i]["src"]]
-        print(f"[ok] Материал: {src['name']} — {item['title']} ({item['link']})")
         text, urls = load_page(item, src)
-        photos = fetch_photos(urls, state["photo_hashes"])
-        print(f"[ok] Текст {len(text)} символов, фото {len(photos)}")
+        photos = fetch_photos(urls, state["photo_hashes"], limit=MAX_PHOTOS, tries=24)
+        print(f"[ok] Кандидат: {src['name']} — {item['title']} ({item['link']}): текст {len(text)} символов, фото {len(photos)}")
         if not photos and style != "event" or len(text) < MIN_TEXT and not photos \
                 or style == "technique" and len(text) < MIN_TECH_TEXT:
             reject(lib, item)
             continue
+        ready.append((item, src, text, photos))
+    # сначала самые подробные: до 6 очков за текст (от 6000 символов) и до 4 за фото; при равенстве - порядок ИИ
+    ready.sort(key=lambda x: -(min(len(x[2]), 6000) // 1000 + min(len(x[3]), 4)))
+    for item, src, text, photos in ready[:3]:
+        print(f"[ok] Материал: {src['name']} — {item['title']}")
         choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
                             images=[small(p[1]) for p in photos])
-        good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:3]
+        good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
         if choice.get("fit") is not True or not choice.get("headline") or (not good and style != "event"):
             print(f"[..] Не взят (fit={choice.get('fit')}, фото={choice.get('photos')}): {choice.get('reason') or 'без причины'}")
             reject(lib, item)
@@ -656,7 +687,7 @@ def compare_post(by_id, lib, state):
         photos = fetch_photos(urls, state["photo_hashes"], limit=2)
         if photos:
             countries.add(src["country"])
-            used.append((item, src, text[:2000], photos))
+            used.append((item, src, text[:5000], photos))
     if len(used) < 3:
         print("[..] Для сравнения набралось меньше трёх стран")
         return None
@@ -672,23 +703,25 @@ def compare_post(by_id, lib, state):
 
 Верни ТОЛЬКО JSON:
 {{"headline": "тема сравнения", "summary": "в чём главное отличие, до 200 символов",
-"rows": [{{"country": 0, "text": "что сделала студия, до 110 символов", "photo": <номер фото с оформлением шарами>}}],
-"body": "что из этого взять себе, до 200 символов"}}
-Страну, где материал не про оформление шарами, реклама без идеи или фото не подходит, в rows не включай. {AI_SIGNS}
+"rows": [{{"country": 0, "text": "что сделала студия, до 110 символов", "photos": [до 2 номеров фото с оформлением шарами]}}],
+"body": "разделы: по одному на каждую страну (**Страна, студия**: что сделано, цвета, шары, каркас, декор, сборка), затем **Чем отличаются** и **Что взять себе**"}}
+Страну, где материал не про оформление шарами, реклама без идеи или фото не подходит, в rows не включай и в body не упоминай. {AI_SIGNS}
+{FULL}
 
 {STYLE}""", "rows", images=[small(p[1]) for _, p in flat], labels=[f"страна {n}" for n, _ in flat])
     lines, good, kept = [], [], []
     for row in choice["rows"]:
-        n, ph = row.get("country"), row.get("photo")
-        if isinstance(n, int) and 0 <= n < len(used) and isinstance(ph, int) and 0 <= ph < len(flat) and flat[ph][0] == n and used[n][:2] not in kept:
+        n = row.get("country")
+        shots = [ph for ph in dict.fromkeys(row.get("photos") or []) if isinstance(ph, int) and 0 <= ph < len(flat) and flat[ph][0] == n][:2]
+        if isinstance(n, int) and 0 <= n < len(used) and shots and used[n][:2] not in kept:
             src = used[n][1]
             lines.append(f"{flag(src['country'])} **{src['country_name']}:** {str(row.get('text') or '')[:140]}")
-            good.append(flat[ph][1])
+            good += [flat[ph][1] for ph in shots]
             kept.append(used[n][:2])
     if len(kept) < 3:
         return None
     choice["summary"] = "\n".join([str(choice.get("summary") or ""), ""] + lines)
-    text = build_post(choice, "compare", [(f"{flag(s['country'])} {s['name']}", it["link"]) for it, s in kept], collapse=False)
+    text = build_post(choice, "compare", [(f"{flag(s['country'])} {s['name']}", it["link"]) for it, s in kept])
     return choice, text, good, kept
 
 
@@ -703,7 +736,7 @@ def review_post(by_id, lib, state):
             continue
         text, urls = load_page(it, src)
         if len(text) >= 600:
-            used.append((it, src, text[:1800], urls))
+            used.append((it, src, text[:3500], urls))
             countries.append(src["country"])
         if len(used) == 10:
             break
@@ -723,17 +756,18 @@ def review_post(by_id, lib, state):
 Материалы:
 {blocks}
 
-"body": 3-5 пунктов через «- »: что повторяется минимум в двух странах (назови страны) и что встретилось только в одной.
-До 650 символов. Это выборка из нескольких студий, а не статистика - не пиши «весь мир» и проценты.
+"body" - разделы: **Что повторяется** (в двух странах и больше, назови их), **Цвета**, **Формы и фактуры**, **Что встретилось один раз**,
+**Что взять себе**. С примерами работ и студий. {FULL}
+Это выборка из нескольких студий, а не статистика - не пиши «весь мир» и проценты.
 
 {STYLE}
 
 Верни ТОЛЬКО JSON: {{"headline": "...", "summary": "до 200 символов", "body": "...",
-"used": [номера 3 главных материалов], "photos": [до 3 номеров фото, где видно оформление шарами]}}
+"used": [номера 3 главных материалов], "photos": [до {MAX_PHOTOS} номеров разных фото, где видно оформление шарами]}}
 {AI_SIGNS}""",
                         "body", images=[small(p[1]) for p in photos])
     kept = [used[n][:2] for n in dict.fromkeys(choice.get("used") or []) if isinstance(n, int) and 0 <= n < len(used)][:3]
-    good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:3]
+    good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
     if not kept:
         return None
     return choice, build_post(choice, "review", [(f"{flag(s['country'])} {s['name']}", it["link"]) for it, s in kept]), good, kept

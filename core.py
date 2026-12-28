@@ -23,7 +23,7 @@ PREFERRED_MODELS = [m.strip() for m in os.getenv("PREFERRED_MODELS", "gemini-3.8
 GEMINI_TIME_BUDGET = 6 * 60  # не дольше 6 минут на один запрос к ИИ
 GEMINI_ROUNDS = 2            # кругов по моделям при перегрузке (было 4) — неудачные попытки тоже съедают дневной лимит
 GEMINI_PAUSE = 13            # секунд между попытками: бесплатно 5 запросов в минуту на модель
-ARTICLE_CHARS = 6000  # сколько текста статьи отдаём ИИ
+ARTICLE_CHARS = 16000  # сколько текста статьи отдаём ИИ
 BROWSER_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/140.0 Safari/537.36",
@@ -272,6 +272,22 @@ def _drop_last_sentence(text):
 
 def _tg(method, **kwargs):
     return requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{method}", timeout=90, **kwargs).json()
+
+
+def send_details(text):
+    """Второе сообщение - подробный разбор. Альбом уже в канале, поэтому сбой здесь не отменяет пост (иначе вышел бы дубль)."""
+    plain = html.unescape(re.sub(r"<[^>]+>", "", text))
+    for payload in ({"text": text, "parse_mode": "HTML"}, {"text": text, "parse_mode": "HTML"}, {"text": plain}):
+        try:
+            data = _tg("sendMessage", json={"chat_id": TELEGRAM_CHANNEL, "disable_notification": True,
+                                            "link_preview_options": {"is_disabled": True}, **payload})
+        except Exception as e:
+            data = {"description": str(e).replace(TELEGRAM_TOKEN or "\0", "***")}
+        if data.get("ok"):
+            print("[ok] Подробный разбор опубликован")
+            return
+        print(f"[!] Разбор не отправился: {data.get('description')}")
+        time.sleep(5)
 
 
 def send_to_telegram(text, photos):
