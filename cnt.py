@@ -4,6 +4,14 @@ from urllib.parse import urljoin,urlparse
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
 S=[(l.split()[0],u) for l in open("fl.txt") for u in l.split()[1:]]
+H=[("NZ","https://driftevents.co.nz/styling/auckland/"),("NZ","https://driftevents.co.nz/styling/canterbury/"),("NZ","https://driftevents.co.nz/styling/wellington/"),("TR","https://www.oggusto.com/wedding/en-iyi-20-dugun-organizasyonu-firmasi"),("MX","https://twblog.com.mx/ideas-de-decoracion-para-transformar-tu-boda/")]
+NO=re.compile(r"facebook|instagram|google|youtube|tiktok|pinterest|twitter|x\.com|linkedin|whatsapp|wa\.me|apple|schema|w3\.org|gstatic|wp\.com|cloudflare|balloon",re.I)
+for c,u in H:
+    try:
+        t=bot.get(u).text;me=urlparse(u).netloc
+        d=[x for x in dict.fromkeys(urlparse(x).netloc.replace("www.","") for x in re.findall(r'href=["\'](https?://[^"\']+)',t)) if x and x not in me and me.replace("www.","") not in x and not NO.search(x)]
+        print("CNT каталог",u,len(d),d[:40]);S+=[(c,x) for x in d[:28] if (c,x) not in S]
+    except Exception as e: print("CNT каталог",u,str(e)[:80])
 GAL=re.compile(r"galer|galler|portfol|work|wedding|event|project|proyect|projet|realiza|boda|matrimon|mariage|hochzeit|casament|casam|decor|install|ceremon|backdrop|our-|referen|styling|inspir",re.I)
 BAD=re.compile(r"\.(css|js|png|jpe?g|svg|xml|pdf|webp|ico)|wp-json|/feed|contact|about|privacy|cart|account|shop|product|terms|faq|bouquet|login",re.I)
 def dom(u): return urlparse(u).netloc.replace("www.","")
@@ -39,7 +47,14 @@ def one(cu):
         if len(sh)>=6: break
     for i,p in enumerate(o["s"]): o["s"][i]=bot.small(p[1],220)
     return o
+import threading,time
+LK=threading.Lock()
 def safe(x):
+    if 'paslaugos' in x[1]:
+        with LK:
+            time.sleep(4)
+            try: return one(x)
+            except Exception as e: return dict(c=x[0],u=x[1],err=str(e)[:60],pages=[],s=[])
     try: return one(x)
     except Exception as e: return dict(c=x[0],u=x[1],err="сбой "+str(e)[:60],pages=[],s=[])
 with ThreadPoolExecutor(20) as p: R=list(p.map(safe,S))

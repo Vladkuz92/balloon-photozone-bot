@@ -1,24 +1,5 @@
-GR fillo.gr/portfolio lilyfleur.gr/portfolio/ manfler.com/portfolio felicia.gr studiofloralart.com uniqueflowerscreations.gr
-IT floreventi.com/en/portfolio/ leandroflowers.com fedefloraldesign.com sugokuii.com/portfolio
-NZ stellarbackdrops.com theflowerwallnz.com bloomandco.co.nz/pages/portfolio bloomandco.co.nz statementevents.co.nz
-GB thebackdropboutique.co.uk midlandsflowerwallco.co.uk/flower-wall-hire/ icatchingevents.co.uk
-ID mutiaridecoration.com woemmy.id kyukyuorganizer.com/vendor-dekorasi-pernikahan/
-MX ayimala.com/diseno-floral-para-eventos/ 1310studio.mx/eventos bloomingdahlia.com.mx teresafloral.com
-CO lirios.com.co/decoracion-de-bodas-y-eventos-en-cali-floristeria-lirios/
-TR pembebegonvilwedding.com/galeri/nisan-organizasyonlari destinacicekcilik.com simorganizasyon.com crossorganizasyon.com.tr/organizasyonlarimiz/ egemorganizasyon.com/nisan-organizasyonu-galerisi/ davetimorganizasyon.com/nisan-organizasyonu/ eginaorganizasyon.com
-PL magicznekwiaty.com.pl weseleznatura.pl pracowniaregionalna.pl wkorcumaku.pl slubnagwardia.com bridevibes.pl/portfolio/
-UA pavadecor.lpg.tf cocktaildecor.com.ua/oformlennya-vesilly kvitnekohannya.com tasay.com.ua/vesillya/ tasay.com.ua art-zona.com
-JP flo-dance.com/wedding/ lebouquet-net.com/%E7%A9%BA%E9%96%93%E8%A3%85%E9%A3%BE dramaticflowers.jp/service/event2/index.html hanahiro-d.com/grand-flower-order/ flowercreationroom.com/works/
-VN wdflorist.com/en/services/wedding-flowers/ botanicaflower.vn twogirlsandsomeflowers.com/vietnam-destination-wedding-packages/ twogirlsandsomeflowers.com
-TH kaidangdesign.com/overview kaidangdesign.com
-IT puscinaflowers.com/portfolio-matrimoni/ tearose.it/wedding.html giuseppinacomoli.it/it_IT/home/matrimoni/cerimonia_civile
-IE frogprince.ie/gallery
-AE carousel.ae/wedding-portfolio/ latableevents.ae/portfolio
-AU florisianfloraldesign.com.au/gallery thriveflowers.com.au/events/events-gallery/ mondofloraldesigns.com.au/mondo-real-weddings-sunshine-coast/
-IN rosewalls.in/portfolio dreamzkraft.com/wedding-stories/ houseofhomes.in
-SG bucketfullofroses.com/portfolio/ fioredorato.com.sg/pages/events-transformation
-FR debeaulieu-paris.com/blogs/projets
-ZA okasie.co.za/weddings fleurlecordeur.co.za/weddings
-MA boutiquesouk.com/portfolio/
-PH khimcruz.com/kids-events/
-LT paslaugos.lt/kristina-dekoras-kv801
+LT paslaugos.lt/monika-simanaviciute-karnevic-mv3142 paslaugos.lt/orinta-baliukoniene-ov331 paslaugos.lt/bloomjazz-studija-mv3053 paslaugos.lt/momentu-dirbtuves-mv3030 paslaugos.lt/geliu-fone-gv1157 paslaugos.lt/diana-dp314 paslaugos.lt/big-day-decor-siauliai-jv419
+FR floresie.com/wedding
+IE appassionata.ie/weddings
+AU mondofloraldesigns.com.au/wedding-flowers/
+PL weseleznatura.pl/blog/
