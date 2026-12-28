@@ -5580,5 +5580,93 @@
   "active": true,
   "note": "",
   "board": true
+ },
+ {
+  "id": "preston-bailey",
+  "name": "Preston Bailey",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://prestonbailey.com/gallery/ceremonies/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "mindy-weiss",
+  "name": "Mindy Weiss",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://mindyweiss.com/gallery/mindy-weiss-weddings-events/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "david-stark",
+  "name": "David Stark",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://davidstarkdesign.com/personal-celebrations/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "colin-cowie",
+  "name": "Colin Cowie",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "gallery",
+  "url": "https://www.colincowie.com/wedding-and-event-galleries/weddings/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "david-tutera",
+  "name": "David Tutera",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.davidtutera.com/gallery",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "jove-meyer",
+  "name": "Jove Meyer",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://jovemeyer.com/journal",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "rafanelli-events",
+  "name": "Rafanelli Events",
+  "country": "US",
+  "country_name": "США",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://www.rafanellievents.com/portfolio/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "the-lane",
+  "name": "The Lane",
+  "country": "",
+  "country_name": "",
+  "section": "idea",
+  "kind": "site",
+  "url": "https://thelane.com/category/real-weddings/",
+  "active": true,
+  "note": ""
  }
 ]
