@@ -38,7 +38,9 @@ FORCE = MODE != "auto"
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"
 
 STYLES = ("idea", "technique", "trend", "world", "compare", "review", "holiday", "event")
-SLOT_WINDOW_MIN = 90
+SLOT_WINDOW_MIN = 150   # опоздание будильника; для вечернего поста - EVENING_WINDOW_MIN
+EVENING_WINDOW_MIN = 90
+SAME_STUDIO_DAYS = 3     # решение пользователя 28.12.2026: одна студия не чаще раза в три дня
 CRAWL_PER_RUN = 12        # источников за один запуск: 3 запуска в день — около 36 источников
 KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одного сайта
 MAX_FOR_AI = 40
@@ -131,7 +133,7 @@ def evening_style(day):
         return "holiday"
     if day.weekday() == 4:
         return "event"
-    return "world"
+    return "idea"
 
 
 def current_slot(now=None):
@@ -139,10 +141,11 @@ def current_slot(now=None):
     if FORCE:
         return now.strftime("%Y-%m-%d %H:%M manual"), MODE
     day, minute = now.date(), now.hour * 60 + now.minute
-    plan = ((9, "idea"), (14, "technique" if day.toordinal() % 2 else "trend"), (19, evening_style(day)))
-    for hour, style in plan:
-        if hour * 60 <= minute < hour * 60 + SLOT_WINDOW_MIN:
-            return f"{day} {hour:02d}:00", style
+    # до 5 постов в день (решение пользователя 28.12.2026); нет хорошего материала - слот пропускается
+    plan = ((9 * 60, "idea"), (12 * 60, "technique"), (15 * 60, "world"), (18 * 60, "trend"), (20 * 60 + 30, evening_style(day)))
+    for start, style in plan:
+        if start <= minute < start + (EVENING_WINDOW_MIN if start > 19 * 60 else SLOT_WINDOW_MIN):
+            return f"{day} {start // 60:02d}:{start % 60:02d}", style
     return None, None
 
 
@@ -517,7 +520,7 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 # ----------------------------- СБОРКА ПОСТА -----------------------------
 
 def esc(s):
-    s = re.sub(r"(?i)\b(фото)\s*№?\s*\d+\b", r"\1", str(s or ""))
+    s = re.sub(r"(?i)\b(фото)\s*№?\s*\d+\b(?!\s*(?:см|м|шт|[.,]\d))", r"\1", str(s or ""))
     s = html.escape(str(s or "").strip().replace("—", "-").replace("–", "-"))
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s, flags=re.S).replace("**", "")
 
@@ -595,6 +598,8 @@ def candidates(style, by_id, lib, state):
     us_full = sum(p.get("country") == "US" for p in recent) >= US_PER_WEEK
     seen_countries = {p.get("country") for p in recent} - {""}
     bad = set(lib.get("rejected", []))
+    pause = str(today - dt.timedelta(days=SAME_STUDIO_DAYS - 1))
+    tired = {p.get("source") for p in state["posted"] if p["date"] >= pause} if style not in ("event", "review") else set()
     out = []
     for key, it in lib["items"].items():
         src = by_id.get(it["src"])
@@ -603,6 +608,8 @@ def candidates(style, by_id, lib, state):
         if src["kind"] == "youtube" and len(it.get("text", "")) < MIN_TECH_TEXT:
             continue
         if src["country"] == "US" and us_full and style not in ("event", "review"):
+            continue
+        if src["name"] in tired:
             continue
         if style in ("world", "compare") and not src["country"]:
             continue
@@ -906,8 +913,8 @@ def main():
     crawl(sources, lib)
     by_id = {s["id"]: s for s in sources}
     result = None
-    # особая вечерняя рубрика не сложилась — выходит обычная «Мир»
-    for kind in [style] + (["world"] if style in ("event", "holiday", "compare", "review") and not FORCE else []):
+    # особая вечерняя рубрика не сложилась — выходит вторая идея дня
+    for kind in [style] + (["idea"] if style in ("event", "holiday", "compare", "review") and not FORCE else []):
         try:
             result = make_post(kind, by_id, lib, state)
         except Exception as e:
