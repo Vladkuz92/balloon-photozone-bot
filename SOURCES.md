@@ -3,10 +3,10 @@
 > Для бота `balloon-photozone-bot`. Рабочий список - `sources.json` в репозитории, здесь копия для чтения.
 > Российских источников не брать; упор на студии с настоящими работами (решения пользователя 27.12.2026). Цель - 300: Европа 110, Азия 90, США и Канада 40, Латинская Америка 25, Ближний Восток и Африка 20, Австралия и Новая Зеландия 15.
 
-**27.12.2026: рабочих 216 из 350.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
+**27.12.2026: рабочих 302 из 436.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
 «Последняя» - дата самой свежей записи, «-» - сайт дат не показывает.
 
-## Студии с настоящими работами (идеи, мир, сравнение) (177)
+## Студии с настоящими работами (идеи, мир, сравнение) (263)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
@@ -28,25 +28,64 @@
 | Болгария | [BubbleLand](https://bubbleland.bg/ukrasa-za-rozhden-den-sofia/) | - |  |
 | Болгария | [Chateau Balon](https://chateaubalon.bg/produkt-etiket/organic_arches/) | - |  |
 | Болгария | [Event Studio 22](https://www.proeventdecor.com/foto-stena-s-baloni.html) | - |  |
+| Босния и Герцеговина | [Balon Dekor](https://balondekor.ba/galerija/) | - |  |
 | Бразилия | [Adriele Festas](https://adrielefestas.com.br/) | - |  |
 | Бразилия | [Balloon Binha](https://balloonbinha.com.br/blog-balloon-binha/) | 2026-05-20 |  |
 | Бразилия | [Bambalalão](https://www.bambalalaodecoracao.com.br/) | - |  |
 | Бразилия | [Universo Decorado](https://universodecorado.com.br/decoracao-com-baloes/) | - |  |
 | Великобритания | [Balloon Inspirations](https://ballooninspirations.com/) | - |  |
+| Великобритания | [Balloon Your Party](https://www.addtoevent.co.uk/suppliers/balloon-your-party) | - |  |
+| Великобритания | [BalloonIt](https://www.addtoevent.co.uk/suppliers/balloonit) | - |  |
 | Великобритания | [Balloonista Gallery](https://www.balloonista.com/gallery/) | - |  |
+| Великобритания | [Balloons & Beyond](https://www.addtoevent.co.uk/suppliers/balloons-beyond) | - |  |
+| Великобритания | [Balloons by Emily W](https://www.addtoevent.co.uk/suppliers/balloons-by-emily-w) | - |  |
+| Великобритания | [Balloonsie](https://www.addtoevent.co.uk/suppliers/balloonsie) | - |  |
 | Великобритания | [Bam Bam Balloons](https://www.bambamballoons.co.uk/) | - |  |
+| Великобритания | [Bears N Blooms](https://www.addtoevent.co.uk/suppliers/bears-n-blooms) | - |  |
+| Великобритания | [Becca's Blooms and Balloons](https://www.addtoevent.co.uk/suppliers/beccas-blooms-and-balloons) | - |  |
+| Великобритания | [Belle and Blokes Events](https://www.addtoevent.co.uk/suppliers/belle-and-blokes-events) | - |  |
+| Великобритания | [Berries & Blue Events](https://www.addtoevent.co.uk/suppliers/berries-blue-events) | - |  |
+| Великобритания | [Bubble Events](https://www.addtoevent.co.uk/suppliers/bubble-events) | - |  |
+| Великобритания | [Buggaballoons](https://www.addtoevent.co.uk/suppliers/buggaballoons) | - |  |
+| Великобритания | [Bunny Rose Balloons](https://www.addtoevent.co.uk/suppliers/bunny-rose-balloons) | - |  |
 | Великобритания | [Claire's Floral and Balloon Designs](https://clairesfloralandballoondesigns.co.uk/gallery/) | - |  |
+| Великобритания | [Confetti Events](https://www.addtoevent.co.uk/suppliers/confetti-events) | - |  |
+| Великобритания | [Creative Decorations](https://www.addtoevent.co.uk/suppliers/creative-decorations) | - |  |
+| Великобритания | [Curated Moments Northants](https://www.addtoevent.co.uk/suppliers/curated-moments-northants) | - |  |
+| Великобритания | [Ellabelle Decor](https://www.addtoevent.co.uk/suppliers/ellabelle-decor) | - |  |
+| Великобритания | [Evented by Mish](https://www.addtoevent.co.uk/suppliers/evented-by-mish) | - |  |
+| Великобритания | [Events By Nashe](https://www.addtoevent.co.uk/suppliers/events-by-nashe) | - |  |
+| Великобритания | [Fairy Craft Events](https://www.addtoevent.co.uk/suppliers/fairy-craft-events) | - |  |
+| Великобритания | [Illumi-Lights](https://www.addtoevent.co.uk/suppliers/illumi-lights) | - |  |
+| Великобритания | [KR Luxe Events](https://www.addtoevent.co.uk/suppliers/kr-luxe-events) | - |  |
 | Великобритания | [Let's Balloon Around](https://www.letsballoonaround.com/) | - |  |
 | Великобритания | [London Balloons](https://www.londonballoons.net/balloon-gallery/) | - |  |
+| Великобритания | [Megs Event Decor](https://www.addtoevent.co.uk/suppliers/megseventdecor) | - |  |
+| Великобритания | [Moments Like This Events](https://www.addtoevent.co.uk/suppliers/moments-like-this-events) | - |  |
+| Великобритания | [Noble Events](https://www.addtoevent.co.uk/suppliers/noble-events) | - |  |
+| Великобритания | [Nuts About Events](https://www.addtoevent.co.uk/suppliers/nuts-about-events) | - |  |
+| Великобритания | [Oh So Bonnie](https://www.addtoevent.co.uk/suppliers/oh-so-bonnie) | - |  |
+| Великобритания | [Party Crafters](https://www.addtoevent.co.uk/suppliers/party-crafters) | - |  |
+| Великобритания | [Paty's Party Planning](https://www.addtoevent.co.uk/suppliers/patys-party-planning) | - |  |
+| Великобритания | [Paul's Events and Decor](https://www.addtoevent.co.uk/suppliers/pauls-events-and-decor) | - |  |
+| Великобритания | [Pop & Present](https://www.addtoevent.co.uk/suppliers/pop-present-balloons-events) | - |  |
+| Великобритания | [Pop Party Balloons](https://www.addtoevent.co.uk/suppliers/pop-party-balloons) | - |  |
 | Великобритания | [Shenanigans](https://www.shenanigans.events/) | - |  |
+| Великобритания | [Snapped and Styled Events](https://www.addtoevent.co.uk/suppliers/snapped-and-styled-events) | - |  |
+| Великобритания | [Soft Play Celebrations & Balloons](https://www.addtoevent.co.uk/suppliers/soft-play-celebrations-balloons) | - |  |
+| Великобритания | [Sparkle Events UK](https://www.addtoevent.co.uk/suppliers/sparkle-events-uk) | - |  |
+| Великобритания | [TDEE Events](https://www.addtoevent.co.uk/suppliers/tdee-events-rentals) | - |  |
+| Великобритания | [The Picture Perfect Party Co](https://www.addtoevent.co.uk/suppliers/the-picture-perfect-party-co) | - |  |
 | Великобритания | [Tricky the Twister](https://www.trickythetwister.co.uk/decor) | - |  |
 | Великобритания | [Ultimate Balloon](https://ultimateballoon.co.uk/blog/) | 2026-10-19 |  |
+| Великобритания | [Wild About Events](https://www.addtoevent.co.uk/suppliers/wild-about-events) | - |  |
 | Великобритания | [balloon.co.uk](https://balloon.co.uk/archive/) | - |  |
 | Венгрия | [3D Party Center](https://3dpartycenter.hu/referenciaink/) | - |  |
 | Венгрия | [Lufiverzum](https://lufiverzum.hu/referenciak) | - |  |
 | Венгрия | [Parade](https://www.parade.hu/referenciaink) | - |  |
 | Германия | [BSJD](https://bsjd.de/ballondeko) | - |  |
 | Германия | [Ballon-Verdreher](https://ballon-verdreher.de/bildergalerie/) | - |  |
+| Германия | [Ballons Bremen](https://www.ballons-bremen.de/) | - |  |
 | Германия | [Ballontom](https://www.ballontom.de/ballondekorationen/) | - |  |
 | Германия | [Chrollo Balloon](https://www.chrolloballoon.de/) | - |  |
 | Германия | [DekoHamburg](https://www.dekohamburg.de/) | - |  |
@@ -60,7 +99,10 @@
 | Дания | [Ballonkompagniet](https://ballonkompagniet.dk/dekoration/) | - |  |
 | Дания | [Bows and Balloons](https://bowsandballoons.dk/balloner/) | - |  |
 | Израиль | [Balloonim](https://www.balloonim.co.il/gallery.html) | - |  |
+| Индия | [Balloon Decoration Kolkata](https://balloondecorationkolkata.com/gallery/) | - |  |
+| Индия | [Balloon Decorator Gurgaon](https://balloondecorator.in/birthday-decoration-in-gurgaon/) | - |  |
 | Индия | [BalloonDekor](https://balloondekor.com/our-recent-work) | - |  |
+| Индия | [Jaipur Balloon Decor](https://balloondecorjaipur.com/category/birthday-decoration) | - |  |
 | Ирландия | [Air and Adorn](https://airandadorn.ie/) | - |  |
 | Ирландия | [Bespoke Balloons](https://www.bespokeballoons.ie/) | - |  |
 | Ирландия | [Dublin Balloon Studio](https://www.dublinballoonstudio.ie/balloons) | - |  |
@@ -69,24 +111,33 @@
 | Испания | [Eleyce](https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/) | 2026-12-24 |  |
 | Испания | [Eli Decor](https://www.elidecor.es/blog) | - |  |
 | Испания | [Giramon](https://giramon.net/galeria/globos-y-decoracion/decoracion-con-globos/arcos-y-columnas-de-globos/) | - |  |
+| Испания | [Globos Barcelona](https://www.globosbarcelona.es/) | - |  |
+| Испания | [Globos y Eventos](https://globosyeventos.es/galeria.html) | - |  |
+| Испания | [Globosymas](https://globosymas.com/) | - |  |
 | Испания | [Mi Fiesta Guay](https://mifiestaguay.com/eventos-corporativos-o-empresas-en-madrid/) | - |  |
 | Испания | [Miss Globos](https://missglobos.com/) | - |  |
 | Испания | [Tabatha](https://www.tabathadecoratufiesta.com/decoracion-con-globos-pv/) | - |  |
 | Испания | [Yolanda Coronado](https://yolandacoronado.com/) | - |  |
+| Италия | [Balloon & Events](https://www.balloonevents.it/) | - |  |
 | Италия | [Balloon Artist Italia](http://www.balloonartist.it/portfolio.php?gallery=Compleanni) | - |  |
 | Италия | [Balloon Siena](https://www.balloonsiena.it/portfolio/) | - |  |
+| Италия | [Palloncineria](https://www.palloncineria.com/) | - |  |
 | Италия | [Palloncini Roma](https://www.palloncini-roma.com/gallery-compleanni-baby/) | - |  |
+| Канада | [Balloon Bar](https://balloonbar.ca/) | - |  |
 | Канада | [Balloon Celebrations](https://www.ballooncelebrations.ca/baby-children-party-balloons/) | - |  |
 | Канада | [Balloon Duet](https://balloonduet.com/) | - |  |
+| Канада | [Balloon Events Canada](https://www.balloonevents.ca/event-gallery) | - |  |
 | Канада | [Balloon Trix](https://balloontrix.com/portfolio-grid/) | - |  |
 | Канада | [Balloonique](https://balloonique.ca/portfolio) | - |  |
 | Канада | [Balloons Bash](https://balloonsbash.ca/popular-balloon-decor-designs/) | - |  |
 | Канада | [Decora Events](https://www.decoraevents.com/balloon-decoration-gallery) | - |  |
 | Канада | [MyBalloons](https://uamedia.ca/articles/aerodyzayn-u-kanadi-istoriya-myballoons-ca/) | 2026-11-02 |  |
+| Канада | [Shimmer & Confetti](https://shimmerandconfetti.ca/collections/balloon-garland) | - |  |
 | Канада | [We Balloonz](https://www.weballoonz.com/balloon-garlands/) | - |  |
 | Китай | [Miqixuan](https://qq.miqixuan.com/) | - |  |
 | Китай | [Sainuomei Xi'an](https://xianceremony.com/qiqiu/) | - |  |
 | Китай | [Yazhuang Guangzhou](https://gzyzqq.com/) | - |  |
+| Колумбия | [Decoración con Globos Pereira](https://decoracionconglobos.com.co/sobre-nosotros-decoraciones-con-globos-pereira-santa-rosa-de-cabal-dosquebradas) | - |  |
 | Колумбия | [Fiesta Box](https://www.fiestaboxco.com/arcos-de-globos-y-decoraciones) | - |  |
 | Корея | [Balloonity Party](https://balloonityparty.com/graduation-reference) | - |  |
 | Корея | [Charming Balloon](https://www.charmingballoon.co.kr/) | - |  |
@@ -95,24 +146,52 @@
 | Корея | [Lua Bloom](https://lua-bloom.com/balloon/) | - |  |
 | Корея | [Milyboo Balloon](https://milybooballoon.co.kr/) | - |  |
 | Корея | [One Balloon](https://oneballoon.co.kr/) | - |  |
+| Латвия | [Bērnu ballītes dekorēšana](https://svetki.com/lv/services/bernu-ballites-dekoresana-dnssjq) | - |  |
+| Латвия | [Pop The Balloon Latvia](https://svetki.com/lv/services/balonu-dekoracijas-foto-zonas-un-davanas-pop-the-balloon-n4axg7) | - |  |
 | Литва | [Aksominis debesėlis](https://paslaugos.lt/aksominis-debeselis-ab958) | - |  |
+| Литва | [Andžela Baidikovienė](https://paslaugos.lt/andzela-baidikoviene-av2122) | - |  |
+| Литва | [Aurumdeko](https://paslaugos.lt/aurumdeko-af870) | - |  |
+| Литва | [Baliomanija](https://paslaugos.lt/uab-baliomanija-lt-ub526) | - |  |
 | Литва | [Baliono misija](https://paslaugos.lt/baliono-misija-ib440) | - |  |
+| Литва | [Blisgu](https://paslaugos.lt/blisgu-kv914) | - |  |
+| Литва | [Double K Event](https://paslaugos.lt/double-k-event-uv850) | - |  |
+| Литва | [Evelina](https://paslaugos.lt/evelina-eb447) | - |  |
+| Литва | [Fotosiena Klaipėda](https://paslaugos.lt/fotosiena-gf551) | - |  |
+| Литва | [Fotosienele.lt](https://paslaugos.lt/fotosienelelt-fv210) | - |  |
+| Литва | [FroLOVE decor](https://paslaugos.lt/frolove-decor-fb160) | - |  |
+| Литва | [Gitana](https://paslaugos.lt/gitana-gb430) | - |  |
+| Литва | [Jekaterina K](https://paslaugos.lt/jekaterina-k-jv658) | - |  |
+| Литва | [Jurga](https://paslaugos.lt/jurga-jv1099) | - |  |
 | Литва | [Kristina dekoras](https://paslaugos.lt/kristina-dekoras-kv801) | - |  |
+| Литва | [M.O.N Siurprizai](https://paslaugos.lt/mon-siurprizai-ir-dekoras-mv2306) | - |  |
+| Литва | [Maryna Grunska](https://paslaugos.lt/maryna-grunska-mb802) | - |  |
 | Литва | [Party Inbox](https://paslaugos.lt/party-inbox-pb295) | - |  |
 | Литва | [Party Inbox 2](https://paslaugos.lt/party-inbox-pv795) | - |  |
+| Литва | [Podeko](https://paslaugos.lt/podeko-pv453) | - |  |
 | Литва | [Rūta Sereikienė](https://paslaugos.lt/ruta-sereikiene-rv1714) | - |  |
+| Литва | [Solo Decor](https://paslaugos.lt/solo-decor-sv861) | - |  |
 | Литва | [Svajonių šventės](https://paslaugos.lt/svajoniu-sventes-rv969) | - |  |
+| Литва | [Tvisku](https://paslaugos.lt/tvisku-tv1335) | - |  |
+| Литва | [Šventinis dekoras](https://paslaugos.lt/sventinis-dekoras-vv2291) | - |  |
 | Мексика | [Balloonica](https://www.balloonica.mx/eventos-sociales) | - |  |
 | Мексика | [Monyur](https://monyur.com/decoracion-con-globos/) | - |  |
+| Нидерланды | [Ballondecoratie Tilburg](https://ballondecoratietilburg.nl/portfolio/) | - |  |
+| Нидерланды | [Ballonnendecoratie](https://www.ballonnendecoratie.nl/) | - |  |
 | Нидерланды | [De Ballonnenkoning](https://deballonnenkoning.nl/ballondecoratie/organic-ballondecoratie/) | - |  |
+| Нидерланды | [Out of Thin Air](https://outofthinair.nl/portfolio/) | - |  |
 | Нидерланды | [The Art of Balloons](https://theartofballoons.nl/blog/) | - |  |
 | Нидерланды | [Your Balloons](https://www.yourballoons.nl/) | - |  |
 | Норвегия | [The Balloon Company](https://theballooncompany.com/events/) | - |  |
 | Норвегия | [Youballong](https://youballong.com/galleri/) | - |  |
+| ОАЭ | [Balloons UAE](https://balloonsuae.com/past-projects/) | - |  |
 | ОАЭ | [Cheeky Monkeys](https://cheekymonkeysuae.com/birthday-parties) | - |  |
+| Польша | [Balon Art](https://www.balon-art.pl/) | - |  |
+| Польша | [Balonowe Dekoracje](https://balonowedekoracje.pl/portfolio/) | - |  |
+| Польша | [Balonowy Świat](https://balonowyswiat.pl/dekoracje-balonowe/) | - |  |
 | Польша | [Gaudeo](https://gaudeo.pl/realizacje/realizacje/) | 2026-12-18 |  |
 | Польша | [Kiki Baloniki](https://kikibaloniki.com/dekoracje-balonowe-realizacje/blog/) | - |  |
 | Польша | [Pan Balon](https://panbalon.pl/galeria/) | - |  |
+| Польша | [Pani Balon](https://panibalon.pl/dekoracje/) | - |  |
 | Польша | [Przeplatane Marzeniami](https://przeplatanemarzeniami.pl/scianki-balonowe/) | 2026-12-25 |  |
 | Польша | [Stroimy](https://stroimy.pl/pages/dekoracje-balonowe) | - |  |
 | Польша | [Studio DB](https://studiodb.pl/bramy-balonowe/) | - |  |
@@ -121,7 +200,9 @@
 | Португалия | [Oficina de Festas](https://www.oficinadefestas.com.pt/corporativos) | - |  |
 | Португалия | [Partimpim](https://partimpim.pt/pt/servicos/decoracoes-com-baloes-eventos) | - |  |
 | Португалия | [Villas Balloons](https://villasballoons.com/) | - |  |
+| Румыния | [Baloane Oradea](https://baloaneoradea.ro/corporate/) | - |  |
 | Румыния | [Baloane net](https://baloane.net/galerie_baloane_paste.php) | - |  |
+| Румыния | [Decor Baloane](https://decorbaloane.ro/) | - |  |
 | Румыния | [Party Lino](https://partylino.ro/) | - |  |
 | Румыния | [Zouka Events](https://zoukaevents.ro/baloane-arcade/) | - |  |
 | США | [AeroPole](https://www.aeropolesystem.com/gallery) | - |  |
@@ -162,17 +243,22 @@
 | Турция | [İzmir Organizasyon](https://www.izmirorganizasyon.com/balon-susleme.html) | - |  |
 | Украина | [Aerostudio](https://aerostudio.in.ua/uk/catalog/photo-zone/) | - |  |
 | Франция | [Arche de Ballons IDF](https://www.arche-de-ballons.fr/) | - |  |
+| Франция | [Balloon Event](https://www.balloonevent.fr/portfolio_page/scenographie/) | - |  |
 | Франция | [Coquelicot BallOons](https://www.coquelicot-balloons.fr/decoration-ballons/centres/) | - |  |
 | Франция | [Déco Concept](https://www.deco-concept.fr/pages/decoration-ballon-organique.html) | - |  |
+| Франция | [Décoration Ballons](https://www.decorationballons.fr/galerie-%C3%A0-th%C3%A8mes/) | - |  |
 | Франция | [Jakalila](https://jakalila.fr/arches-decors-en-ballons/) | - |  |
 | Франция | [My Happy Company](https://my-happy-company.com/organisateurevenementsvannes/decorateurevenement) | - |  |
 | Франция | [Pic Event](https://www.pic-event.fr/portfolio/decoration-de-ballons-pour-les-particuliers/) | - |  |
 | Франция | [Une Fee Enchantee](https://www.unefeeenchantee.fr/about-1) | - |  |
+| Хорватия | [Balon Art Hrvatska](https://balonart.hr/figure-od-balona/) | - |  |
 | Хорватия | [Balon Studio](https://balonstudio.wixsite.com/web-shop/single-post/2015/05/04/balonski-luk-u-obliku-srca) | - |  |
 | Хорватия | [Joli Spot](https://joli-spot.hr/) | - |  |
 | Чехия | [Balondekor](https://www.balondekor.cz/portfolio/organicka-balonkova-girlanda/) | - |  |
 | Чехия | [Balonkar](https://balonkar.cz/balonkove-dekorace-na-akce/) | - |  |
 | Швейцария | [Ballon Box](https://www.ballonbox.ch/ballondekorationen) | - |  |
+| Швейцария | [Ballondekor Schweiz](https://www.ballondekor.ch/ballondekor/bild-galerie.html) | - |  |
+| Швейцария | [Ballonerie Schweiz](https://ballonerie.ch/pages/ballondekorationen) | - |  |
 | Швейцария | [Ballonhaus](https://ballonhaus.ch/arbeitsbereich/events/) | - |  |
 | Швейцария | [Balloons Galore Schweiz](https://balloonsgalore.ch/) | - |  |
 | Швеция | [Artmagine](https://artmagine.se/ballongdekorationer) | - |  |

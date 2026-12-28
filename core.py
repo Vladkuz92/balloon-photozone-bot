@@ -81,7 +81,7 @@ SRCSET_RE = re.compile(r'(?:srcset|data-srcset)=["\']([^"\']+)["\']', re.I)
 BAD_IMG_WORDS = re.compile(r"logo|icon|avatar|sprite|favicon|placeholder|blank|pixel|banner|badge|author|"
                            r"emoji|gravatar|doubleclick|/ads?/|advert|tracking|spacer|\.svg|\.gif|"
                            # с 15.12.2026: заглушки сайта (общая обложка для соцсетей) и вставки с чужих сайтов (фото автора)
-                           r"meta-image|default|fallback|share-image|og-image-default|/embed/", re.I)
+                           r"meta-image|(?<!sites/)default|fallback|share-image|og-image-default|/embed/", re.I)
 
 
 def _best_from_srcset(srcset):
