@@ -38,13 +38,32 @@ def expand(row):
         if h not in host(x): res.setdefault(host(x),x)
     print("LIST ok",u,"внутр.",len(inn),"сайтов",len(res))
     return [(c,x) for x in res.values()]
-rows=[l.split() for l in open("cand.txt") if l.strip()];seen={host(u) for _,u in rows}
-rows=[r for r in rows if host(r[1]) not in known or host(r[1]) in("globosfloresyfiestas.com",)]
+rows=[l.split() for l in open("cand.txt") if l.strip()]
+rows=[r for r in rows if host(r[1]) not in known]
+# страницы мастеров в каталогах: каждая - отдельный источник
+def vend(row):
+    c,u=row;out={}
+    try: r=bot.get(u,20)
+    except Exception as e: print("DIR !!",u,str(e)[:90]);return []
+    h=host(r.url);L=links(r.text[:3_000_000],r.url)
+    lv1=[x for x in L if host(x)==h and x!=r.url]
+    cats=[x for x in lv1 if BAL.search(x) or re.search(r"supplier|dodavat|services?/|directory|foto|dekor",x)][:70]
+    def one(x):
+        try: q=bot.get(x,15)
+        except Exception: return []
+        return [y for y in links(q.text[:2_000_000],q.url) if host(y)==h and BAL.search(y+" "+links(q.text[:2_000_000],q.url).get(y,""))]
+    for x in cats: out[x]=1
+    with ThreadPoolExecutor(8) as p:
+        for z in p.map(one,cats[:40]):
+            for y in z: out[y]=1
+    print("DIR ok",u,"страниц",len(lv1),"похожих",len(out),list(out)[:4]);return [(c,x) for x in out]
+drows=[]
 with ThreadPoolExecutor(5) as p:
-    for z in p.map(expand,[l.split() for l in open("lists.txt") if l.strip()]):
+    for z in p.map(vend,[l.split() for l in open("dirs.txt") if l.strip()]):
         for c,x in z:
-            if host(x) not in seen and host(x) not in known and host(x): seen.add(host(x));rows.append((c,"https://"+urlparse(x).netloc+"/" if not x.startswith("http://") else "http://"+urlparse(x).netloc+"/"))
-print("CNT кандидатов",len(rows))
+            x=x.split("?")[0] if "paslaugos" in x or "svetki" in x else x
+            if x not in {q for _,q in drows} and x.rstrip("/") not in {s["url"].rstrip("/") for s in bot._load("sources.json",[])}: drows.append((c,x))
+print("CNT страниц каталогов",len(drows),"сайтов",len(rows))
 def shots(items,limit,used=()):
     got=[]
     for it in items:
@@ -82,7 +101,20 @@ def probe(row):
 def safe(r):
     try: return probe(r)
     except Exception as e: return dict(c=r[0],u=r[1],err="сбой "+str(e)[:60])
+def dprobe(r):
+    c,u=r
+    try:
+        q=bot.get(u,20);t=q.text[:2_500_000]
+        if len(BAL.findall(bot.clean_text(t,60000)))<4: return dict(c=c,u=u,err="не про шары")
+        if bot.is_russian(q.url,bot.clean_text(t,20000)): return dict(c=c,u=u,err="ru?")
+        it=bot.gallery_items(t,q.url)
+        if len(it)<5: return dict(c=c,u=u,err="мало фото")
+        s=shots(it[:14],14)
+        if len(s)<5: return dict(c=c,u=u,err="нет крупных фото")
+        return dict(c=c,u=u,page=q.url,n=len(it),ok=round(len(s)/min(len(it),14),2),good=len(s),title=bot.page_title(t)[:80],s=s[:7],err="")
+    except Exception as e: return dict(c=c,u=u,err=str(e)[:70])
 with ThreadPoolExecutor(20) as p: res=list(p.map(safe,rows))
+with ThreadPoolExecutor(12) as p: res+=list(p.map(dprobe,drows[:450]))
 good=[r for r in res if not r["err"] and r["good"]>=4]
 os.makedirs("preview",exist_ok=True)
 for k in range(0,len(good),8):
