@@ -291,14 +291,13 @@ def send_details(text):
 
 
 def send_to_telegram(text, photos):
-    """2-3 фото — альбом с подписью; 1 фото — фото с подписью; без фото — просто текст.
-    Если Telegram отказал — пробуем проще: одно фото, потом только текст."""
+    """2-3 фото — альбом с подписью; 1 фото — фото с подписью. Если Telegram отказал — пробуем одно фото."""
     attempts = []
     if len(photos) >= 2:
         attempts.append(photos)
     if photos:
         attempts.append(photos[:1])
-    attempts.append([])
+    # только текстом пост не выходит (решение пользователя 28.12.2026); не вышло - попробует следующий запуск
     data = {}
     for group in attempts:
         if len(group) >= 2:

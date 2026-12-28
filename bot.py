@@ -636,7 +636,7 @@ def single_post(style, by_id, lib, state, extra=""):
         text, urls = load_page(item, src)
         photos = fetch_photos(urls, state["photo_hashes"], limit=MAX_PHOTOS, tries=24)
         print(f"[ok] Кандидат: {src['name']} — {item['title']} ({item['link']}): текст {len(text)} символов, фото {len(photos)}")
-        if not photos and style != "event" or len(text) < MIN_TEXT and not photos \
+        if not photos \
                 or style == "technique" and len(text) < MIN_TECH_TEXT:
             reject(lib, item)
             continue
@@ -648,7 +648,7 @@ def single_post(style, by_id, lib, state, extra=""):
         choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
                             images=[small(p[1]) for p in photos])
         good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
-        if choice.get("fit") is not True or not choice.get("headline") or (not good and style != "event"):
+        if choice.get("fit") is not True or not choice.get("headline") or not good:
             print(f"[..] Не взят (fit={choice.get('fit')}, фото={choice.get('photos')}): {choice.get('reason') or 'без причины'}")
             reject(lib, item)
             continue
@@ -768,7 +768,7 @@ def review_post(by_id, lib, state):
                         "body", images=[small(p[1]) for p in photos])
     kept = [used[n][:2] for n in dict.fromkeys(choice.get("used") or []) if isinstance(n, int) and 0 <= n < len(used)][:3]
     good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
-    if not kept:
+    if not kept or not good:  # с 28.12.2026 ни один пост не выходит без фото (решение пользователя)
         return None
     return choice, build_post(choice, "review", [(f"{flag(s['country'])} {s['name']}", it["link"]) for it, s in kept]), good, kept
 
