@@ -3,14 +3,14 @@ name: Balloon ideas to Telegram
 on:
   schedule:
     # Запасное расписание (UTC), GitHub часто опаздывает. Главный будильник — cron-job.org.
-    # Посты по Вильнюсу: 9:00, 12:00, 15:00, 18:00, 20:30. Лишний запуск безопасен: слот не повторяется.
-    - cron: "7,37 6,7,9,10,12,13,15,16,17,18,19 * * *"
+    # Посты по Вильнюсу: 9:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 20:30. Лишний запуск безопасен: слот не повторяется.
+    - cron: "7,37 6-19 * * *"
   workflow_dispatch:
     inputs:
       style:
         description: "Вид поста (check — проверить источники, chatid — узнать номер канала, feedback — настройка отзывов, report — разбор сейчас)"
         type: choice
-        options: [auto, idea, technique, trend, world, compare, review, holiday, event, check, photos, chatid, feedback, report]
+        options: [auto, idea, pin, technique, trend, world, compare, review, holiday, event, check, photos, chatid, feedback, report]
         default: auto
       dry_run:
         description: "Пробный запуск: в канал НЕ публиковать"
