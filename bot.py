@@ -47,7 +47,9 @@ MAX_FOR_AI = 40
 US_PER_WEEK = 2           # решение пользователя: США не чаще двух раз в неделю
 MIN_TEXT = 150
 # 28.12.2026, решение пользователя: постов мало, поэтому каждый максимально подробный - альбом и отдельное сообщение с разбором
-MAX_PHOTOS = 8
+# 28.12.2026, решение пользователя: в пост идут все хорошие фото статьи; альбом Telegram - до 10, остальные следующими альбомами
+MAX_PHOTOS = 60         # только защита от страниц с сотнями картинок
+SUMMARY_PHOTOS = 10     # сравнение и обзор: фото из разных мест, хватает одного альбома
 DETAILS_LIMIT = 4000    # лимит Telegram для сообщения - 4096
 BODY_CHARS = 3500
 FULL = f"""Это подробный разбор для мастера, а не заметка. Перенеси из источника всё полезное: размеры, количество, материалы,
@@ -509,7 +511,9 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 
 Сначала реши, годится ли материал. "fit": false, если он не про оформление воздушными шарами, это реклама без идеи,
 автор из России, событие уже прошло или фактов слишком мало для честного поста.
-"photos": номера фото из этого материала, лучшее первым, до {MAX_PHOTOS}: бери все подходящие и разные. {PHOTO_OK[style]}
+"photos": номера ВСЕХ хороших фото этого материала, лучшие первыми. Количество не ограничено и не сокращай его ради краткости: канал
+смотрят ради фото. Разные ракурсы и детали одной работы тоже бери. {PHOTO_OK[style]}
+Пропусти почти одинаковые кадры, размытые и мелкие снимки, картинки не по теме.
 Не бери логотипы и портреты. {AI_OK if style == "technique" else "Не бери картинки, сделанные нейросетью. " + AI_SIGNS}
 "reason": одной фразой, почему материал не годится или почему нет подходящих фото; если всё хорошо - пустая строка.
 
@@ -570,7 +574,8 @@ def publish(text, photos):
                 f.write(data)
         print("Пробный запуск: в Telegram не отправляем.")
         return
-    core.send_to_telegram(caption, photos)
+    first = core.send_to_telegram(caption, photos)
+    core.send_more_photos(photos[first:])
     if details:
         core.send_details(details)
 
@@ -646,7 +651,7 @@ def single_post(style, by_id, lib, state, extra=""):
     for i in dict.fromkeys(n for n in (picks[:5] if isinstance(picks, list) else []) if isinstance(n, int) and 0 <= n < len(pool)):
         item, src = pool[i], by_id[pool[i]["src"]]
         text, urls = load_page(item, src)
-        photos = fetch_photos(urls, state["photo_hashes"], limit=MAX_PHOTOS, tries=24)
+        photos = fetch_photos(urls, state["photo_hashes"], limit=MAX_PHOTOS, tries=MAX_PHOTOS + 20)
         print(f"[ok] Кандидат: {src['name']} — {item['title']} ({item['link']}): текст {len(text)} символов, фото {len(photos)}")
         if not photos \
                 or style == "technique" and len(text) < MIN_TECH_TEXT:
@@ -662,7 +667,7 @@ def single_post(style, by_id, lib, state, extra=""):
     for item, src, text, photos in ready[:3]:
         print(f"[ok] Материал: {src['name']} — {item['title']}")
         choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
-                            images=[small(p[1]) for p in photos])
+                            images=[small(p[1], 640 if len(photos) <= 12 else 480) for p in photos])
         good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
         if choice.get("fit") is not True or not choice.get("headline") or not good:
             print(f"[..] Не взят (fit={choice.get('fit')}, фото={choice.get('photos')}): {choice.get('reason') or 'без причины'}")
@@ -758,7 +763,7 @@ def review_post(by_id, lib, state):
             break
     if len(set(countries)) < 4:
         return None
-    photos = [p for u in used for p in fetch_photos(u[3], state["photo_hashes"], limit=1, tries=4)][:8]
+    photos = [p for u in used for p in fetch_photos(u[3], state["photo_hashes"], limit=1, tries=4)][:SUMMARY_PHOTOS]
     posts = "\n".join(f"- {p['country']}: {p['headline']}. {p.get('summary', '')[:150]}" for p in state["posted"]
                       if p["date"] >= month and p.get("headline"))
     blocks = "\n\n".join(f"{n}. {s['country_name']}, {s['name']}, {it['date'] or 'без даты'}: {it['title']}\n<<<\n{t}\n>>>"
@@ -779,11 +784,11 @@ def review_post(by_id, lib, state):
 {STYLE}
 
 Верни ТОЛЬКО JSON: {{"headline": "...", "summary": "до 200 символов", "body": "...",
-"used": [номера 3 главных материалов], "photos": [до {MAX_PHOTOS} номеров разных фото, где видно оформление шарами]}}
+"used": [номера 3 главных материалов], "photos": [до {SUMMARY_PHOTOS} номеров разных фото, где видно оформление шарами]}}
 {AI_SIGNS}""",
                         "body", images=[small(p[1]) for p in photos])
     kept = [used[n][:2] for n in dict.fromkeys(choice.get("used") or []) if isinstance(n, int) and 0 <= n < len(used)][:3]
-    good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
+    good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:SUMMARY_PHOTOS]
     if not kept or not good:  # с 28.12.2026 ни один пост не выходит без фото (решение пользователя)
         return None
     return choice, build_post(choice, "review", [(f"{flag(s['country'])} {s['name']}", it["link"]) for it, s in kept]), good, kept
