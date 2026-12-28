@@ -1043,6 +1043,7 @@ def main():
         feedback.status()
         return
     if MODE == "report":
+        feedback.collect(False)
         feedback.weekly(state, force=True)
         return
     if MODE == "chatid":
