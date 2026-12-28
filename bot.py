@@ -44,6 +44,7 @@ KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одн
 MAX_FOR_AI = 40
 US_PER_WEEK = 2           # решение пользователя: США не чаще двух раз в неделю
 MIN_TEXT = 150
+MIN_TECH_TEXT = 300   # с 28.12.2026: приём без описания (одна строка под видео) - не материал, ИИ додумывает советы
 HOLIDAY_DAYS = (18, 30)   # за сколько дней до праздника выпускать подборку
 
 HOLIDAYS = {(2, 14): "День святого Валентина", (3, 8): "8 Марта", (6, 1): "День защиты детей",
@@ -325,7 +326,9 @@ def load_page(item, src):
     """Возвращает (текст, адреса фото)."""
     if src["kind"] == "youtube":
         m = re.search(r"(?:v=|shorts/)([\w-]{11})", item["link"])
-        shots = [f"https://i.ytimg.com/vi/{m.group(1)}/{n}.jpg" for n in ("maxresdefault", "sddefault")] if m else []
+        # у Shorts обычная обложка - размытые поля по бокам; oardefault - чистый вертикальный кадр, его нет - нет и поста
+        names = ("oardefault",) if "/shorts/" in item["link"] else ("maxresdefault", "sddefault")
+        shots = [f"https://i.ytimg.com/vi/{m.group(1)}/{n}.jpg" for n in names] if m else []
         return item.get("text", ""), shots
     if item.get("img"):
         return f"Подпись к фото: {item['text']}" if item.get("text") else "", list(dict.fromkeys([bigger(item["img"]), item["img"]]))
@@ -416,7 +419,8 @@ WHAT = {
 BODY = {
     "idea": "разбор работы на выбранном фото: цвета, форма, декор, какой приём из неё можно взять себе",
     "world": "что сделано, чем отличается, что из этого можно взять себе",
-    "technique": "суть приёма по шагам, где пригодится, на что обратить внимание",
+    "technique": "суть приёма по шагам, материалы и размеры, если они названы. Каждый шаг и совет - только из текста источника; "
+                 "своих советов, предположений и общих фраз не добавляй. Если в тексте нет описания, как это делать, - fit=false",
     "trend": "что именно в моде, с примерами из источника, и как применить в фотозоне",
     "event": "что это, даты, город, для кого, что там будет полезного мастеру; чего на странице нет - так и скажи",
     "holiday": "2-4 идеи к празднику с цветами и декором, что стоит закупить заранее",
@@ -560,6 +564,8 @@ def candidates(style, by_id, lib, state):
         src = by_id.get(it["src"])
         if not src or src["section"] not in SECTIONS[style] or key in bad or already_posted("" if it.get("img") else it["title"], it["link"], state):
             continue
+        if src["kind"] == "youtube" and len(it.get("text", "")) < MIN_TECH_TEXT:
+            continue
         if src["country"] == "US" and us_full and style not in ("event", "review"):
             continue
         if style in ("world", "compare") and not src["country"]:
@@ -600,7 +606,8 @@ def single_post(style, by_id, lib, state, extra=""):
         text, urls = load_page(item, src)
         photos = fetch_photos(urls, state["photo_hashes"])
         print(f"[ok] Текст {len(text)} символов, фото {len(photos)}")
-        if not photos and style != "event" or len(text) < MIN_TEXT and not photos:
+        if not photos and style != "event" or len(text) < MIN_TEXT and not photos \
+                or style == "technique" and len(text) < MIN_TECH_TEXT:
             reject(lib, item)
             continue
         choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
