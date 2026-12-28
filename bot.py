@@ -9,7 +9,8 @@
          среда за 3-4 недели до праздника — holiday, пятница — event, если есть будущее событие.
 
 Ручные режимы: check (проверить все источники, без ИИ), chatid (узнать номер закрытого канала).
-Источники — sources.json. Российских источников нет и быть не должно (решение пользователя).
+Источники — sources.json. Российских сайтов нет и быть не должно (решение пользователя); для Pinterest русские авторы
+и подписи разрешены (28.12.2026).
 """
 import calendar
 import hashlib
@@ -17,6 +18,7 @@ import datetime as dt
 import html
 import json
 import os
+import random
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -41,7 +43,7 @@ STYLES = ("idea", "technique", "trend", "world", "compare", "review", "holiday",
 SLOT_WINDOW_MIN = 150   # опоздание будильника; для вечернего поста - EVENING_WINDOW_MIN
 EVENING_WINDOW_MIN = 90
 SAME_STUDIO_DAYS = 3     # решение пользователя 28.12.2026: одна студия не чаще раза в три дня
-CRAWL_PER_RUN = 12        # источников за один запуск: 3 запуска в день — около 36 источников
+CRAWL_PER_RUN = 20        # источников за один запуск: 5 постов в день — около 100 источников
 KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одного сайта
 MAX_FOR_AI = 40
 US_PER_WEEK = 2           # решение пользователя: США не чаще двух раз в неделю
@@ -199,6 +201,23 @@ def youtube_items(src):
     return feed_items(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel}").content)
 
 
+def pinterest_items(src):
+    """Открытая лента Pinterest (последние ~25 пинов профиля или доски). Каждый пин — отдельная работа.
+    Даты не берём: иначе пины всегда стояли бы впереди галерей, у которых дат нет."""
+    path = urlparse(src["url"]).path.strip("/")
+    out = []
+    for e in feedparser.parse(get(f"https://www.pinterest.com/{path}" + (".rss" if "/" in path else "/feed.rss")).content).entries:
+        raw = e.get("summary") or ""
+        m = re.search(r"https://i\.pinimg\.com/[^\"'\s<>]+", raw)
+        link = (e.get("link") or "").strip()
+        if not m or "/pin/" not in link:
+            continue
+        text = clean_text(raw, 300) or clean_text(e.get("title"), 200)
+        out.append({"title": clean_text(e.get("title"), 200) or src["name"], "link": link, "date": "", "text": text,
+                    "img": re.sub(r"pinimg\.com/[^/]+/", "pinimg.com/736x/", m.group(0))})
+    return out
+
+
 def link_items(page, base):
     """Ссылки на записи с той же страницы сайта (когда у сайта нет ленты)."""
     host, path = urlparse(base).hostname, urlparse(base).path.rstrip("/")
@@ -286,6 +305,8 @@ def collect(src):
     """Все записи одного источника. Бросает ошибку, если сайт не открылся."""
     if src["kind"] == "youtube":
         return youtube_items(src)
+    if src["kind"] == "pinterest":
+        return pinterest_items(src)
     r = get(src["url"])
     page = r.text[:2_000_000]
     if is_russian(r.url, clean_text(page, 20000)):
@@ -471,7 +492,7 @@ PHOTO_OK = {"idea": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Под
 
 
 def describe(i, it, src):
-    where = src["country_name"] or "страна не указана"
+    where = "доска Pinterest, авторы неизвестны" if src.get("board") else src["country_name"] or "страна не указана"
     return f"{i}. [{where}; {src['name']}; {it['date'] or 'без даты'}{'; галерея' if it.get('img') else ''}] {it['title']}"
 
 
@@ -482,7 +503,7 @@ def pick_prompt(pool, by_id, style, recent, extra=""):
 Сегодня {dt.datetime.now(TIMEZONE):%d.%m.%Y}. Выбери материал для рубрики. Нужно: {WHAT[style]}.{extra}
 
 Не подходят: полёты на воздушных шарах с корзиной, страницы цен и заказа, доставка, общие слова без идеи,
-материалы из России, то, что уже было в канале. Свежее при равном интересе лучше старого.
+материалы из России (кроме досок Pinterest), то, что уже было в канале. Свежее при равном интересе лучше старого.
 Пост будет подробным: предпочитай материалы, где описаны состав, размеры и сборка. «Галерея» - страница с фото работ студии почти без
 текста: из неё выйдет подборка до 10 работ, поэтому из одной галереи называй только один материал.
 
@@ -531,22 +552,29 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 
 def gallery_prompt(src, titles, style, extra=""):
     rows = "\n".join(f"{i}. {t}" for i, t in enumerate(titles))
+    whose = f"галерея студии {src['name']}, страна: {src['country_name'] or 'не указана - не называй её'}."
+    if src.get("board"):
+        whose = (f"доска Pinterest «{src['name']}», куда человек собрал ЧУЖИЕ работы разных мастеров. Кто их сделал и в какой стране, "
+                 "неизвестно: не пиши «студия», «мастер из ...» и не называй страну, если этого нет в подписи к этому фото. "
+                 "Обучающие картинки, схемы, товары и наборы для продажи сюда не бери.")
+    elif src["kind"] == "pinterest":
+        whose = f"профиль Pinterest студии {src['name']}, страна: {src['country_name'] or 'не указана - не называй её'}. Там бывают и чужие работы: если подпись называет другого автора, не приписывай работу студии."
     return f"""{ROLE}
 
 Рубрика: {LABELS[style]}. Сегодня {dt.datetime.now(TIMEZONE):%d.%m.%Y}.{extra}
-Источник: галерея студии {src['name']}, страна: {src['country_name'] or 'не указана - не называй её'}.
+Источник: {whose}
 Каждое фото - отдельная работа. Подписи с сайта (часто их нет или это просто название страницы):
 <<<
 {rows}
 >>>
 
-Сделай подборку: до {SUMMARY_PHOTOS} лучших и РАЗНЫХ работ этой студии. Если есть из чего выбрать, бери работы, которые вместе раскрывают одну тему
+Сделай подборку: до {SUMMARY_PHOTOS} лучших и РАЗНЫХ работ. Если есть из чего выбрать, бери работы, которые вместе раскрывают одну тему
 (повод, палитра, форма, приём), и назови её в заголовке. Одну и ту же работу с разных сторон второй раз не бери.
 {PHOTO_OK[style]} Не бери логотипы, портреты, объявления, коллажи и картинки, сделанные нейросетью. {AI_SIGNS}
 Почти всё известно только по фото: описывай то, что ясно видно (форма, цвета, крупные и мелкие шары, фон, декор, свет, расположение).
 Сантиметры, количество шаров и марки не называй, если их нет в подписи: по фото их не узнать. Пиши «мелкие», «крупные».
 
-"works" - выбранные работы, лучшая первой: номер фото и текст до 200 символов, что в этой работе интересно мастеру. Номер фото в тексте не пиши.
+"works" - выбранные работы, лучшая первой: номер фото и текст до 200 символов, что в этой работе интересно мастеру. Номер фото в тексте не пиши, с «На фото» не начинай, иностранных слов вместо русских не ставь.
 "body" - после списка работ: **Что общего** (цвета, формы, приёмы, которые повторяются), **Что взять себе** (конкретные решения для своей фотозоны).
 Не повторяй в "body" описания работ. Без общих фраз и догадок.
 "bad" - номера фото, которые каналу не подходят совсем: не оформление шарами, реклама, логотип, нейросеть. Хорошие, но не вошедшие сюда не ставь.
@@ -590,6 +618,10 @@ def build_post(choice, style, links):
 
 def source_label(src):
     where = f"{flag(src['country'])} {src['country_name']}".strip()
+    if src.get("board"):  # страна того, кто ведёт доску, а не мастера - в посте не показываем
+        return f"Источник: доска Pinterest «{src['name']}»"
+    if src["kind"] == "pinterest":
+        return f"Источник: {src['name']} в Pinterest" + (f" ({where})" if where else "")
     return f"Источник: {src['name']}" + (f" ({where})" if where else "")
 
 
@@ -622,7 +654,9 @@ def publish(text, photos):
 def interleave(items, limit):
     """Поровну от каждого источника, свежие первыми — чтобы один большой блог не занял весь список."""
     groups = {}
-    for it in sorted(items, key=lambda x: x["date"] or x["seen"][:4], reverse=True):
+    month = str(dt.datetime.now(TIMEZONE).date() - dt.timedelta(days=30))
+    items = random.sample(items, len(items))  # источников сотни, в список влезают 40: каждый раз разные
+    for it in sorted(items, key=lambda x: x["date"] if x["date"] >= month else "", reverse=True):
         groups.setdefault(it["src"], []).append(it)
     out = []
     while groups and len(out) < limit:
@@ -655,7 +689,7 @@ def candidates(style, by_id, lib, state):
             continue
         if src["name"] in tired:
             continue
-        if style in ("world", "compare") and not src["country"]:
+        if style in ("world", "compare") and (not src["country"] or src.get("board")):
             continue
         out.append(it)
     if style == "world":  # страна, которой не было неделю; если таких нет — любая
@@ -671,7 +705,7 @@ def recent_titles(state, n=40):
 def remember(state, lib, slot, style, used, headline, summary, photos):
     today = str(dt.datetime.now(TIMEZONE).date())
     for n, (it, src) in enumerate(used):
-        state["posted"].append({"date": today, "style": style, "country": src["country"], "source": src["name"],
+        state["posted"].append({"date": today, "style": style, "country": "" if src.get("board") else src["country"], "source": src["name"],
                                 "link": it["link"], "source_title": it["title"], "headline": headline if n == 0 else "",
                                 "summary": summary if n == 0 else ""})
     state["slots"] = (state["slots"] + [slot])[-90:]
