@@ -4,7 +4,7 @@ from urllib.parse import urljoin,urlparse
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
 import bot
-BAL=re.compile(r"balloon|ballon|globos|bal[oõ]es|bal[aã]o|palloncin|μπαλ[οό]ν|lufi|léggömb|balon|baloane|ballong|õhupall|ilmapallo|バルーン|балон|шар|气球|氣球|풍선|ลูกโป่ง",re.I)
+BAL=re.compile(r"balloon|ballon|globos|balion|bóng bay|בלונ|bal[oõ]es|bal[aã]o|palloncin|μπαλ[οό]ν|lufi|léggömb|balon|baloane|ballong|õhupall|ilmapallo|バルーン|балон|шар|气球|氣球|풍선|ลูกโป่ง",re.I)
 GAL=re.compile(r"galer|galler|galéri|galeri|portfol|portafol|our-?work|recent-?work|works|projec|proyect|projet|realiz|realis|réalis|trabaj|trabalh|foto|photo|bilder|refer|calism|çalış|instal|event|decor|deco|dekor|arch|garland|girland|guirnal|balloon|ballon|balon|balo|globo|case|lavori|allestim|μπαλ|corporate|wedding|birthday",re.I)
 STRONG=re.compile(r"galer|galler|galéri|portfol|portafol|our-?work|recent-?work|realiza|realisa|trabaj|trabalh|refer|calism|works|projec|proyect|lavori|gallery",re.I)
 BADH=re.compile(r"facebook|instagram|twitter|x\.com|youtu|pinterest|tiktok|linkedin|google|goo\.gl|whatsapp|wa\.me|yelp|apple\.|amazon|paypal|wordpress\.org|gravatar|wix\.com|shopify\.com|cloudflare|t\.me|vimeo|trustpilot|tripadvisor|gov\b|wikipedia|maps\.|schema\.org|w3\.org|jotform|calendly|mailto|bit\.ly|linktr|\.ru$|\.ru/|elfsight|godaddy|squarespace\.com$|weebly\.com$|etsy|ebay|theknot|weddingwire|thumbtack|easyweddings",re.I)
@@ -45,19 +45,29 @@ def G(u):
 drows=[]
 def put(c,x,rx=None):
     if (c,x,rx) not in drows: drows.append((c,x,rx))
+
+t=G("https://www.addtoevent.co.uk/suppliers/the-balloon-vault").text
+P=[m.start() for m in re.finditer(r"styles/x_large/",t)];print("CNT ate len",len(t),"первые/последние",P[:3],P[-3:])
+for m in re.finditer(r"(?i)similar|you may also|other suppliers|recommended|nearby|related",t): print("CNT ate mark",m.start(),repr(t[max(0,m.start()-60):m.start()+60]))
+seen=set()
+for m in re.finditer(r"styles/x_large/[^\"'\s]+uploads/[a-f0-9-]+/([^\"'\s]+)",t):
+    if m.group(1) not in seen: seen.add(m.group(1));print("CNT ate img",m.start(),m.group(1))
+t=G("https://svetki.com/lv/services/balonu-dekoracijas-foto-zonas-un-davanas-pop-the-balloon-n4axg7").text
+z=sorted(set(re.findall(r"https?:[^\"'\s,]*media\.svetki[^\"'\s,]+",t)));print("CNT sv",len(z),z[:40])
+for u in ("https://paslaugos.lt/balionai-helio-balionai","https://paslaugos.lt/fotosieneles-nuoma"):
+    t=G(u).text;print("CNT pl",[x for x in dict.fromkeys(re.findall(r'href="(/[a-z0-9-/]+)"',t)) if re.search("dekor|balion|fotos|svent|puos",x)][:60])
 # addtoevent
 sup={}
 q=["https://www.addtoevent.co.uk/listings/balloon-decorations"]
 r=G(q[0]);T=r.text if r else ""
 city=list(dict.fromkeys(re.findall(r'href="(?:https://www\.addtoevent\.co\.uk)?(/listings/balloon-decorations/[a-z-]+)"',T)))
 pg=sorted(set(re.findall(r'[?&]page=(\d+)',T)));print("DIR ate города",len(city),city[:5],"стр",pg)
-for x in [q[0]]+["https://www.addtoevent.co.uk"+z for z in (city or ["/listings/balloon-decorations/"+z for z in "london manchester birmingham leeds glasgow bristol liverpool edinburgh cardiff sheffield newcastle nottingham kent essex surrey".split()])][:60]+[q[0]+"?page=%d"%i for i in range(1,8)]:
+for x in []and["https://www.addtoevent.co.uk"+z for z in (city or ["/listings/balloon-decorations/"+z for z in "london manchester birmingham leeds glasgow bristol liverpool edinburgh cardiff sheffield newcastle nottingham kent essex surrey".split()])][:60]+[q[0]+"?page=%d"%i for i in range(1,8)]:
     r=G(x)
     if r:
         for z in re.findall(r'href="(?:https://www\.addtoevent\.co\.uk)?(/suppliers/[a-z0-9-]+)',r.text): sup[z]=1
-for z in list(sup): put("GB","https://www.addtoevent.co.uk"+z,r"https://www\.addtoevent\.co\.uk/sites/default/files/styles/x_large/[^\"'\s,)&]+uploads/[^\"'\s,)&]+")
 print("DIR ate",len(sup))
-for u in ("https://paslaugos.lt/balionai-helio-balionai","https://paslaugos.lt/fotosieneles-nuoma","https://paslaugos.lt/fotosieneles-nuoma?page=2","https://paslaugos.lt/balionu-dekoracijos","https://paslaugos.lt/svenciu-dekoravimas"):
+for u in ("https://paslaugos.lt/balionai-helio-balionai","https://paslaugos.lt/fotosieneles-nuoma","https://paslaugos.lt/fotosieneles-nuoma?page=2","https://paslaugos.lt/svenciu-dekoravimas","https://paslaugos.lt/balionai-helio-balionai/vilniuje","https://paslaugos.lt/balionai-helio-balionai/kaune","https://paslaugos.lt/balionai-helio-balionai/klaipedoje","https://paslaugos.lt/balionai-helio-balionai/siauliuose","https://paslaugos.lt/balionai-helio-balionai/panevezyje","https://paslaugos.lt/balionai-helio-balionai/alytuje","https://paslaugos.lt/balionai-helio-balionai/palangoje","https://paslaugos.lt/balionai-helio-balionai/marijampoleje","https://paslaugos.lt/fotosieneles-nuoma/vilniuje","https://paslaugos.lt/fotosieneles-nuoma/kaune","https://paslaugos.lt/fotosieneles-nuoma/klaipedoje","https://paslaugos.lt/fotosieneles-nuoma/siauliuose","https://paslaugos.lt/fotosieneles-nuoma/panevezyje","https://paslaugos.lt/fotosieneles-nuoma/alytuje","https://paslaugos.lt/fotosieneles-nuoma/palangoje","https://paslaugos.lt/fotosieneles-nuoma/marijampoleje","https://paslaugos.lt/svenciu-dekoravimas/vilniuje","https://paslaugos.lt/svenciu-dekoravimas/kaune","https://paslaugos.lt/svenciu-dekoravimas/klaipedoje","https://paslaugos.lt/svenciu-dekoravimas/siauliuose","https://paslaugos.lt/svenciu-dekoravimas/panevezyje","https://paslaugos.lt/svenciu-dekoravimas/alytuje","https://paslaugos.lt/svenciu-dekoravimas/palangoje","https://paslaugos.lt/svenciu-dekoravimas/marijampoleje"):
     r=G(u)
     if r:
         for z in re.findall(r'href="(/[a-z0-9-]+-[a-z]{2}\d{2,4})"',r.text): put("LT","https://paslaugos.lt"+z)
