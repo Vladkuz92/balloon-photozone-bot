@@ -270,6 +270,9 @@ def _drop_last_sentence(text):
     return text[:cut + 1].rstrip() if cut > 0 else ""
 
 
+SENT = []  # номера вышедших сообщений: по ним лайки и замечания привязываются к посту
+
+
 def _tg(method, **kwargs):
     # Сначала проверяем связь безобидным getMe (с повторами) и шлём пост по уже открытому соединению:
     # обрыв связи не срывает пост, а сам пост никогда не отправляется повторно вслепую.
@@ -284,7 +287,11 @@ def _tg(method, **kwargs):
             time.sleep(10 * (attempt + 1))
     else:
         raise RuntimeError("Нет связи с Telegram")
-    return session.post(f"{api}/{method}", timeout=90, **kwargs).json()
+    data = session.post(f"{api}/{method}", timeout=90, **kwargs).json()
+    if data.get("ok") and method.startswith("send") and method != "sendChatAction":
+        got = data["result"]
+        SENT.extend(m["message_id"] for m in (got if isinstance(got, list) else [got]))
+    return data
 
 
 def send_details(text):
