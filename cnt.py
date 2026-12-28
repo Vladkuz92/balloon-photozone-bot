@@ -4,14 +4,6 @@ from urllib.parse import urljoin,urlparse
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
 S=[(l.split()[0],u) for l in open("fl.txt") for u in l.split()[1:]]
-try:
-    have={urlparse(s["url"]).path.strip("/") for s in json.load(open("sources.json")) if "paslaugos.lt" in s["url"]}
-    for u in ("https://paslaugos.lt/vestuviu-dekoravimas","https://paslaugos.lt/vestuvine-floristika","https://paslaugos.lt/foto-sieneles-nuoma"):
-        try:
-            for p in dict.fromkeys(re.findall(r'href=["\'](?:https://paslaugos\.lt)?/([a-z0-9-]+-[a-z]{2}\d{2,4})["\']',bot.get(u).text)):
-                if p not in have and ("LT","paslaugos.lt/"+p) not in S: S.append(("LT","paslaugos.lt/"+p))
-        except Exception as e: print("CNT каталог",u,str(e)[:80])
-except Exception as e: print("CNT",e)
 GAL=re.compile(r"galer|galler|portfol|work|wedding|event|project|proyect|projet|realiza|boda|matrimon|mariage|hochzeit|casament|casam|decor|install|ceremon|backdrop|our-|referen|styling|inspir",re.I)
 BAD=re.compile(r"\.(css|js|png|jpe?g|svg|xml|pdf|webp|ico)|wp-json|/feed|contact|about|privacy|cart|account|shop|product|terms|faq|bouquet|login",re.I)
 def dom(u): return urlparse(u).netloc.replace("www.","")
@@ -29,6 +21,8 @@ def one(cu):
     if "/" not in u:
         L=[y for y in dict.fromkeys(urljoin(r.url,x.strip()) for x in re.findall(r'href=["\']([^"\'#?]+)',t)) if dom(y)==dom(r.url) and GAL.search(urlparse(y).path) and not BAD.search(y)]
         L.sort(key=lambda y:(0 if re.search("galer|galler|portfol|install|ceremon|backdrop",y,re.I) else 1,len(y)))
+    try: o["links"]=[x["link"] for x in bot.link_items(t,r.url)]
+    except Exception: pass
     best=[]
     for y in [r.url]+L[:9]:
         try:
@@ -62,4 +56,4 @@ json.dump([{k:v for k,v in o.items() if k!="s"} for o in G],open("preview/good.j
 print("CNT всего",len(S),"с фото",len(G))
 for o in R:
     if len(o["s"])<3: print("CNT -",o["c"],o["u"],o["err"] or f"фото {len(o['s'])} {o['pages'][:2]}")
-for i,o in enumerate(G): print("CNT",i,o["c"],o["u"],o.get("title"),"RU" if o.get("ru") else "",o["best"],o["pages"][:3])
+for i,o in enumerate(G): print("CNT",i,o["c"],"записей",len(o.get("links",[])),o.get("links",[])[:5]) if o.get("links") else None;print("CNT",i,o["c"],o["u"],o.get("title"),"RU" if o.get("ru") else "",o["best"],o["pages"][:3])
