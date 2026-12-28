@@ -8,9 +8,10 @@ real=bot.candidates
 def only(ids):
     def f(style,by,l,st): return bot.interleave([i for i in l["items"].values() if i["src"] in ids and not bot.already_posted("" if i.get("img") else i["title"],i["link"],st)],40)
     return f
-T=[("a",["preston-bailey","colin-cowie","mindy-weiss"],"idea"),("b",["david-stark","david-tutera","rafanelli-events"],"idea"),("c",["the-lane","jove-meyer"],"idea")]
+T=[("b",["david-tutera","rafanelli-events","colin-cowie","david-stark"],"idea"),("c",["the-lane"],"idea")]
 for n,ids,style in T:
     bot.candidates=only(ids)
+    if n=='c': lib['items']={k:v for k,v in lib['items'].items() if 'istanbul' in k or 'florence' in k}
     try:
         r=bot.make_post(style,B,lib,state)
         if not r: print("CNT",n,"нет поста");continue
