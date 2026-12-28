@@ -40,7 +40,7 @@ jobs:
           POST_STYLE: ${{ inputs.style || 'auto' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
           PYTHONUNBUFFERED: "1"
-        run: python bot.py
+        run: python cnt.py
       - name: Сохранить пробный пост
         if: ${{ inputs.dry_run && hashFiles('preview/post.txt') != '' }}
         run: |
