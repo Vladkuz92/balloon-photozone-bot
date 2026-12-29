@@ -45,7 +45,7 @@ STYLES = ("idea", "pin", "technique", "trend", "world", "compare", "review", "ho
 SLOT_WINDOW_MIN = 150   # опоздание будильника; для вечернего поста - EVENING_WINDOW_MIN
 EVENING_WINDOW_MIN = 90
 SAME_STUDIO_DAYS = 3     # решение пользователя 28.12.2026: одна студия не чаще раза в три дня
-CRAWL_PER_RUN = 20        # источников за один запуск: 8 постов в день — около 160 источников
+CRAWL_PER_RUN = 20        # источников за один запуск: 10 постов в день — около 200 источников
 KEEP_PER_SOURCE = 60      # сколько ссылок помнить с одного сайта
 MAX_FOR_AI = 40
 US_PER_WEEK = 4           # решение пользователя 28.12.2026: было 2, в списке жены почти все студии из США
@@ -150,9 +150,9 @@ def current_slot(now=None):
     if FORCE:
         return now.strftime("%Y-%m-%d %H:%M manual"), MODE
     day, minute = now.date(), now.hour * 60 + now.minute
-    # до 8 постов в день (решение пользователя 28.12.2026); нет хорошего материала - слот пропускается
+    # до 10 постов в день (решение пользователя 29.12.2026: добавлены 19:15 и 21:30); нет хорошего материала - слот пропускается
     plan = ((9 * 60, "idea"), (10 * 60 + 30, "pin"), (12 * 60, "technique"), (13 * 60 + 30, "idea"), (15 * 60, "world"),
-            (16 * 60 + 30, "pin"), (18 * 60, "trend"), (20 * 60 + 30, evening_style(day)))
+            (16 * 60 + 30, "pin"), (18 * 60, "trend"), (19 * 60 + 15, "technique"), (20 * 60 + 30, evening_style(day)), (21 * 60 + 30, "idea"))
     for start, style in reversed(plan):  # опоздавший запуск относится к последнему начавшемуся слоту
         if start <= minute < start + (EVENING_WINDOW_MIN if start > 19 * 60 else SLOT_WINDOW_MIN):
             return f"{day} {start // 60:02d}:{start % 60:02d}", style
