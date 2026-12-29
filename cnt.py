@@ -8,7 +8,7 @@ for r in L.splitlines():
     s,c,cn,n,u=r.split("|");S.append(dict(id=re.sub(r"\W+","-",n.lower()).strip("-"),name=n,country=c,country_name=cn,section=s,kind="site",url=u,active=True,note=""))
 json.dump(S,open("newsc.json","w"),ensure_ascii=False)
 def one(s):
-    try: it=bot.collect(s)
+    try: bot.is_russian=lambda u,t="": False; it=bot.collect(s)
     except Exception as e: return s,[],[],str(e)[:90]
     ph=[];tx=[]
     for x in it[:6]:

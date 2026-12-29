@@ -1,66 +1,51 @@
-L='''news|GB|Великобритания|Progressive Party|https://partyworldwide.net/
-news|NL|Нидерланды|Thursd|https://thursd.com/news
+L='''news|GB|Великобритания|Progressive Party|https://partyworldwide.net/feed/
+news|NL|Нидерланды|Thursd|https://thursd.com/articles
 news|NL|Нидерланды|Thursd Events|https://thursd.com/events
-news|US|США|Florists' Review|https://floristsreview.com/
-news|US|США|BizBash Decor|https://www.bizbash.com/event-design/event-decor
-news|US|США|BizBash Style|https://www.bizbash.com/style-decor
-news|||Florint|https://florint.org/news
-news|GB|Великобритания|Event Industry News|https://www.eventindustrynews.com/
-news|US|США|Special Events|https://www.specialevents.com/
-news|US|США|My Modern Met Balloons|https://mymodernmet.com/tag/balloon-art/
-news|US|США|My Modern Met Installation|https://mymodernmet.com/category/installation/
-news|US|США|Colossal Installation|https://www.thisiscolossal.com/tags/installation/
-news|US|США|Colossal Flowers|https://www.thisiscolossal.com/tags/flowers/
-news|IT|Италия|designboom Installations|https://www.designboom.com/tag/art-installations/
-news|IT|Италия|designboom Inflatables|https://www.designboom.com/tag/inflatables/
-news|GB|Великобритания|Dezeen Installations|https://www.dezeen.com/tag/installations/
-news|IT|Италия|Fuorisalone|https://www.fuorisalone.it/en/magazine
-news|GB|Великобритания|BAPIA|https://bapiaonline.com/
-news|GB|Великобритания|NABAS|https://www.nabas.co.uk/news
-news|US|США|Balloon Council|https://www.balloonsinternational.org/
-news|||Nozzle Up|https://www.nozzleup.eu/
-news|US|США|Gemar USA News|https://gemarusa.com/news/
-news|IT|Италия|Gemar|https://www.gemar.it/en/news/
-news|CO|Колумбия|Sempertex News|https://sempertex.com/en/blog
-news|US|США|Qualatex|https://us.qualatex.com/en-us/balloon-images/
-news|US|США|Anagram|https://www.anagramballoons.com/news
-news|US|США|Betallic|https://betallic.com/blog
-news|ES|Испания|Balloon Story|https://balloonstory.com/
-news|DE|Германия|Christmasworld News|https://christmasworld.messefrankfurt.com/frankfurt/en/press/press-releases.html
-news|DE|Германия|Conzoom Trends|https://conzoom.solutions/en/trends.html
-news|DE|Германия|Heimtextil Trends|https://heimtextil.messefrankfurt.com/frankfurt/en/trends.html
-news|NL|Нидерланды|FloralDaily|https://www.floraldaily.com/
-news|NL|Нидерланды|Flower Council|https://www.flowercouncil.co.uk/
-news|GB|Великобритания|RHS Shows|https://www.rhs.org.uk/shows-events/news
-news|GB|Великобритания|Flowers from the Farm|https://www.flowersfromthefarm.co.uk/news/
-news|GB|Великобритания|Fusion Flowers|https://www.fusionflowers.com/
-news|BE|Бельгия|Fleur Creatif|https://www.fleurcreatif.com/en/
-news|GB|Великобритания|Creative Boom|https://www.creativeboom.com/tag/installation/
-trend|US|США|The Knot Trends|https://www.theknot.com/trends
-trend|US|США|The Wed|https://thewed.com/magazine
-trend|US|США|Love Inc|https://loveincmag.com/
-trend|NL|Нидерланды|Barts Boekje|https://www.bartsboekje.com/en/weddings/
-trend|DK|Дания|Vogue Scandinavia|https://www.voguescandinavia.com/weddings
-trend|GB|Великобритания|Rock My Wedding|https://www.rockmywedding.co.uk/
-trend|GB|Великобритания|Love My Dress|https://www.lovemydress.net/
-trend|GB|Великобритания|Hitched|https://www.hitched.co.uk/wedding-planning/decoration/
-trend|FR|Франция|La Mariee aux Pieds Nus|https://lamarieeauxpiedsnus.com/
-trend|BR|Бразилия|Lapis de Noiva|https://lapisdenoiva.com/
-trend|BR|Бразилия|Constance Zahn|https://www.constancezahn.com/
-trend|AU|Австралия|Polka Dot Wedding|https://polkadotwedding.com/
-trend|AU|Австралия|Hello May|https://hellomay.com.au/
-trend|IN|Индия|WedMeGood Decor|https://www.wedmegood.com/blog/
-trend|IN|Индия|ShaadiSaga|https://www.weddingbazaar.com/blog
-trend|AE|ОАЭ|Arabia Weddings|https://www.arabiaweddings.com/news
-trend|SG|Сингапур|The Wedding Vow|https://www.theweddingvow.com/
-trend|ID|Индонезия|Bridestory|https://www.bridestory.com/blog
-trend|US|США|Style Me Pretty|https://www.stylemepretty.com/
-trend|US|США|Green Wedding Shoes|https://greenweddingshoes.com/
-trend|US|США|Ruffled|https://ruffledblog.com/
-trend|US|США|Kara's Party Ideas|https://karaspartyideas.com/
-trend|US|США|100 Layer Cake|https://www.100layercake.com/
-trend|US|США|Pantone|https://www.pantone.com/articles
-trend|ES|Испания|Telva Novias|https://www.telva.com/novias.html
-trend|MX|Мексика|Bodas Vogue MX|https://www.vogue.mx/novias
-trend|PL|Польша|Slubna Glowa|https://slubnaglowa.pl/
-trend|UA|Украина|Wedding Ukraine|https://weddywood.com.ua/'''
+news|US|США|BizBash|https://www.bizbash.com/rss
+news|US|США|BizBash Florals|https://www.bizbash.com/catering-design/florals
+news|IT|Италия|designboom Art|https://www.designboom.com/art/
+news|IT|Италия|designboom Feed|https://www.designboom.com/feed/
+news|NL|Нидерланды|FloralDaily|https://www.floraldaily.com/rss.xml/
+news|DE|Германия|Christmasworld Blog|https://christmasworld.messefrankfurt.com/frankfurt/en.html
+news|IT|Италия|Balloon Museum News|https://balloonmuseum.world/news/
+news|US|США|Floral Events Oasis|https://oasisfloral.com/events/
+news|US|США|Flower Magazine|https://flowermag.com/
+news|GB|Великобритания|Flowerona|https://flowerona.com/
+news|GB|Великобритания|Floristry Trade Club|https://www.floristrytradeclub.co.uk/
+news|US|США|Botanical Brouhaha|https://botanicalbrouhaha.com/
+trend|US|США|Green Wedding Shoes|https://greenweddingshoes.com/feed/
+trend|US|США|Ruffled|https://ruffledblog.com/feed/
+trend|BR|Бразилия|Constance Zahn|https://www.constancezahn.com/feed/
+trend|AU|Австралия|Hello May|https://hellomay.com.au/feed/
+trend|NL|Нидерланды|Barts Boekje|https://www.bartsboekje.com/en/
+trend|NL|Нидерланды|Girls of Honour|https://girlsofhonour.nl/
+trend|NL|Нидерланды|ThePerfectWedding|https://www.theperfectwedding.nl/artikelen
+trend|CA|Канада|WedLuxe|https://wedluxe.com/
+trend|US|США|Strictly Weddings|https://strictlyweddings.com/
+trend|US|США|Munaluchi|https://munaluchibridal.com/
+trend|FR|Франция|French Wedding Style|https://www.frenchweddingstyle.com/
+trend|FR|Франция|With a Love Like That|https://www.withalovelikethat.fr/
+trend|FR|Франция|Madame C|https://leblogdemadamec.fr/
+trend|GB|Великобритания|Whimsical Wonderland|https://whimsicalwonderlandweddings.com/
+trend|GB|Великобритания|Boho Weddings|https://www.boho-weddings.com/
+trend|IE|Ирландия|One Fab Day|https://onefabday.com/
+trend|DE|Германия|Hochzeitswahn|https://www.hochzeitswahn.de/
+trend|DE|Германия|Hochzeitsguide|https://www.hochzeitsguide.com/
+trend|DE|Германия|Frieda Theres|https://www.friedatheres.com/
+trend|ES|Испания|Una Boda Original|https://unabodaoriginal.es/
+trend|ES|Испания|Casilda se casa|https://casildasecasa.com/
+trend|IT|Италия|Wedding Wonderland|https://www.weddingwonderland.it/
+trend|PL|Польша|Bridelle|https://bridelle.pl/
+trend|PL|Польша|Abc Slubu|https://abcslubu.pl/
+trend|MY|Малайзия|The Wedding Notebook|https://theweddingnotebook.com/
+trend|IN|Индия|WeddingSutra|https://www.weddingsutra.com/blog/
+trend|IN|Индия|ShaadiWish|https://shaadiwish.com/blog/
+trend|SG|Сингапур|Hitchbird|https://www.hitchbird.com/blog/
+trend|VN|Вьетнам|Marry VN|https://www.marry.vn/
+trend|US|США|Catch My Party|https://catchmyparty.com/blog
+trend|US|США|Project Nursery Parties|https://projectnursery.com/parties/
+trend|LT|Литва|Vestuves|https://www.vestuviugidas.lt/straipsniai
+trend|SE|Швеция|Brollopstorget|https://www.brollopstorget.se/
+trend|ZA|ЮАР|Southbound Bride|https://southboundbride.com/
+trend|KR|Корея|Wedding21|https://www.wedding21.co.kr/
+trend|JP|Япония|ARCH DAYS|https://archdays.com/'''
