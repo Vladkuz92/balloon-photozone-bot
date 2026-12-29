@@ -39,6 +39,10 @@ def clean_text(raw, limit=300):
 
 
 def normalize_link(link):
+    # обычные видео YouTube различаются только хвостом ?v=..., без него все ролики считались одной ссылкой (исправлено 29.12.2026)
+    video = re.search(r"youtube\.com/watch\?(?:.*&)?v=([\w-]{11})", link, re.I)
+    if video:
+        return f"https://www.youtube.com/watch?v={video.group(1)}"
     return link.split("?")[0].rstrip("/").lower()
 
 

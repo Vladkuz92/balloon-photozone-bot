@@ -234,7 +234,7 @@
   "country_name": "",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/@BalloonSage",
+  "url": "https://www.youtube.com/channel/UCBJU5gNzXfE_goH0gmXo6hQ",
   "active": true
  },
  {
@@ -254,7 +254,7 @@
   "country_name": "",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/@InflatedecorateCelebrate",
+  "url": "https://www.youtube.com/channel/UC-fV71_csohhN34dPJxlRGA",
   "active": true
  },
  {
@@ -264,7 +264,7 @@
   "country_name": "",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/user/askmeforaballoon",
+  "url": "https://www.youtube.com/channel/UCBuQCyzSc9BL1qXRY69AqCQ",
   "active": true
  },
  {
@@ -284,7 +284,7 @@
   "country_name": "Украина",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/watch?v=4RsV61dbHUQ",
+  "url": "https://www.youtube.com/channel/UCUA6-XnD77G5Rlz4r49x2Qg",
   "active": true
  },
  {
@@ -645,7 +645,7 @@
   "country_name": "",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/@Balloons4you",
+  "url": "https://www.youtube.com/channel/UCXONW6NLE4OujPG2iE0qOlw",
   "active": true
  },
  {
@@ -655,7 +655,7 @@
   "country_name": "",
   "section": "technique",
   "kind": "youtube",
-  "url": "https://www.youtube.com/watch?v=Dqi-JgYcL0U",
+  "url": "https://www.youtube.com/channel/UCKiAFP8-I7Z7EWCXso5wRuA",
   "active": true
  },
  {
@@ -6293,6 +6293,226 @@
   "section": "technique",
   "kind": "youtube",
   "url": "https://www.youtube.com/channel/UCPQCcUmNbAOijfByMkglA-w",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "gustavo-gg",
+  "name": "Gustavo GG",
+  "country": "AR",
+  "country_name": "Аргентина",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCFBbckHYDY_F17nEeK6zKVw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "sempertex",
+  "name": "Sempertex",
+  "country": "CO",
+  "country_name": "Колумбия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC5t-ii_MfpEFXgbV2NeV3Sw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "sr-globos",
+  "name": "Sr. Globos",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCa4CpNCIN7N6tSrQ1v80D9A",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "baloes-sao-roque",
+  "name": "Balões São Roque",
+  "country": "BR",
+  "country_name": "Бразилия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCu2txLVCYP14NhJcRq57WEQ",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "curso-de-baloes",
+  "name": "Curso de balões",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCSZtSAptH6MjAn88QPaB8-Q",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "spark-side",
+  "name": "SPARK SIDE",
+  "country": "PH",
+  "country_name": "Филиппины",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCWlJHpzdX5UnuwvtFnLJ28A",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "chicorico",
+  "name": "Balloon & Gift ChicoRico",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC9kqcBEOSGafG535LLt8mww",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "sharunishki",
+  "name": "ШАРунишки",
+  "country": "UA",
+  "country_name": "Украина",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCwcpaqYaOohrp9hTX5tqMhw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "partydeco",
+  "name": "PartyDeco",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UChpXqNnE80IvvXFhw6A7oEA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "z-balonami",
+  "name": "z Balonami",
+  "country": "PL",
+  "country_name": "Польша",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCYSa3ewavFpeL27yk-u_2HQ",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "gemar-balloons",
+  "name": "Gemar Balloons",
+  "country": "IT",
+  "country_name": "Италия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCqH4rHC66WZhEk8opzXY4iw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "candyglam-events",
+  "name": "CandyGlam Events Design",
+  "country": "DE",
+  "country_name": "Германия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCvWBxdnOYkwWa4wi_DFGgxA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "mybbshowershop",
+  "name": "Mybbshowershop.com",
+  "country": "FR",
+  "country_name": "Франция",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCjys2luiSWh9HCVEUm0Z6VA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "maman-balloon",
+  "name": "Maman Balloon",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCJe2B4ck_uSOTe_mO7YOK-Q",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "event-answer",
+  "name": "Event Answer",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCprGlC3bmw2PwORsTmKuqmg",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "balloons-and-business",
+  "name": "Balloons and Business",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCmdZeEecEPgX5D1mY5eIh_w",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "kashays-fab-events",
+  "name": "Kashay’s Fab Events and Designs",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCNkIuavfBBro5W4imW-FFbg",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "vici-balloons",
+  "name": "Vici Balloons",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC159FDXEUWZsOB60qRfXKRQ",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "decoraciones-globos",
+  "name": "decoracionesglobos",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC5IW8Ara-vEGuaupcAj7-7w",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "elisabeth-irwin",
+  "name": "Elisabeth Irwin",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCk-IBdprPccGMHQFNQXuuGg",
   "active": true,
   "note": ""
  }
