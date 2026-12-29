@@ -529,6 +529,13 @@ def pick_prompt(pool, by_id, style, recent, extra=""):
 Верни ТОЛЬКО JSON: {{"indexes": [лучший и ещё 4 запасных]}}. Если не подходит ни один - {{"indexes": [-1]}}."""
 
 
+# проба 29.12.2026: в описании были только материалы, а ИИ сочинил по ним шаги сборки
+VIDEO_NOTE = """Это ВИДЕО. Ты видишь только его описание и обложку, сам ролик ты не смотрел.
+Раздел «Как делать» пиши, только если шаги прямо перечислены в описании, и не добавляй от себя ни одного. Если в описании одни материалы или общие слова,
+раздел «Как делать» пропусти целиком, шаги не восстанавливай ни по материалам, ни по обложке; в summary скажи, что сама сборка показана в видео.
+Чего автор не говорил, ему не приписывай. Короткий честный разбор лучше длинного. Нехватка шагов в описании - не причина для "fit": false, если понятно, что собирают."""
+
+
 def write_prompt(item, src, text, style, n_photos, extra=""):
     return f"""{ROLE}
 
@@ -549,6 +556,7 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 Если на странице несколько разных работ, разбирай каждую отдельным пунктом и не смешивай их детали.
 То, чего нет в тексте, описывай только по фото и только то, что ясно видно.
 {NO_BALLOONS if style in ("idea", "world", "holiday") else ""}
+{VIDEO_NOTE if src["kind"] == "youtube" else ""}
 
 {STYLE}
 
@@ -612,22 +620,28 @@ def flag(code):
     return "".join(chr(0x1F1E6 + ord(c) - 65) for c in code) if len(code) == 2 else ""
 
 
+VIDEO_RE = re.compile(r"youtube\.com/(?:watch|shorts)|youtu\.be/|instagram\.com/(?:reel|tv)/", re.I)
+
+
 def build_post(choice, style, links):
     """Возвращает (подпись к альбому, подробный разбор). Разбор, который помещается под фото, отдельно не выносится.
     links: [(текст ссылки, адрес)]. Длинное подрезается целыми предложениями."""
     headline = f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')).strip().rstrip('!'))}</b>"
     summary, body = str(choice.get("summary") or "").strip(), str(choice.get("body") or "").strip()
-    sources = "\n".join(f'🔗 <a href="{html.escape(u, quote=True)}">{esc(t)}</a>' for t, u in links)
+    link = lambda icon, t, u: f'{icon} <a href="{html.escape(u, quote=True)}">{esc(t)}</a>'
+    sources = "\n".join(link("🔗", t, u) for t, u in links)
+    # решение пользователя 29.12.2026: из видео в пост идёт обложка, описание и ссылка; сам ролик не отправляем
+    watch = "\n".join(f"<b>{link('▶️', 'Смотреть видео', u)}</b>" for _, u in links if VIDEO_RE.search(u))
     quote = lambda b: f"<blockquote expandable>{esc(b)}</blockquote>" if b else ""
     join = lambda *parts: "\n\n".join(p for p in parts if p)
-    one = join(LABELS[style], headline, esc(summary), quote(body), sources)
+    one = join(LABELS[style], headline, esc(summary), watch, quote(body), sources)
     if tg_len(one) <= CAPTION_LIMIT:
         return one, ""
-    while tg_len(join(LABELS[style], headline, esc(summary))) > CAPTION_LIMIT and summary:
+    while tg_len(join(LABELS[style], headline, esc(summary), watch)) > CAPTION_LIMIT and summary:
         summary = _drop_last_sentence(summary)
     while tg_len(join("📖 <b>Подробный разбор</b>", quote(body), sources)) > DETAILS_LIMIT and body:
         body = _drop_last_sentence(body)
-    return join(LABELS[style], headline, esc(summary)), join("📖 <b>Подробный разбор</b>", quote(body), sources)
+    return join(LABELS[style], headline, esc(summary), watch), join("📖 <b>Подробный разбор</b>", quote(body), sources)
 
 
 def source_label(src):
