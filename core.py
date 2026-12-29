@@ -322,20 +322,22 @@ def send_details(text):
 ALBUM = 10  # больше Telegram в один альбом не принимает
 
 
-def send_more_photos(photos):
-    """Остальные фото поста - альбомами до 10, без звука. Пост уже вышел, поэтому сбой здесь его не отменяет (иначе вышел бы дубль)."""
+def send_more_photos(photos, caption=""):
+    """Остальные фото поста - альбомами до 10, без звука, у первого подпись, к какому посту они относятся. Пост уже вышел, поэтому сбой здесь его не отменяет (иначе вышел бы дубль)."""
     sent = 0
     for start in range(0, len(photos), ALBUM):
         group = photos[start:start + ALBUM]
         base = {"chat_id": TELEGRAM_CHANNEL, "disable_notification": "true"}
+        note = {"caption": caption, "parse_mode": "HTML"} if caption and start == 0 else {}
         for _ in range(4):
             try:
                 if len(group) > 1:
                     media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(group))]
+                    media[0].update(note)
                     data = _tg("sendMediaGroup", data={**base, "media": json.dumps(media)},
                                files={f"p{i}": (f"p{i}.jpg", p[1], "image/jpeg") for i, p in enumerate(group)})
                 else:
-                    data = _tg("sendPhoto", data=base, files={"photo": ("p0.jpg", group[0][1], "image/jpeg")})
+                    data = _tg("sendPhoto", data={**base, **note}, files={"photo": ("p0.jpg", group[0][1], "image/jpeg")})
             except Exception as e:
                 data = {"description": str(e).replace(TELEGRAM_TOKEN or "\0", "***")}
             wait = (data.get("parameters") or {}).get("retry_after")
