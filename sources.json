@@ -6141,5 +6141,181 @@
   "url": "https://www.stellarbackdrops.com/backdrops",
   "active": true,
   "note": ""
+ },
+ {
+  "id": "custom-event-creations",
+  "name": "CustomEventCreations",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCBYYzbugQUbf_fPJQ3xGpCA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "noozay-decor",
+  "name": "NooZay Decor",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC3xCYIB5Lh1ZsVqZtpoLa_g",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "ship-our-wedding",
+  "name": "Ship Our Wedding",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC9XoiqPJTy1rjX8-DipRRbw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "lings-moment",
+  "name": "Ling's Moment",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCIH4X4Tk28t4gN6-kvqV4Uw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "yes-event-decor",
+  "name": "Yes! Event Decor & More",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCk5qc2jTyrjjczmuKqnW8EA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "sodo-creations",
+  "name": "SODO Creations",
+  "country": "US",
+  "country_name": "США",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC1YLfCZlstM5Hp95siGbrTw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "video-aulas-decoracao",
+  "name": "Video Aulas Decoração",
+  "country": "BR",
+  "country_name": "Бразилия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCYqQctnxaa3k2KKj-sc6QRA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "sharon-cabanillas",
+  "name": "Sharon Cabanillas",
+  "country": "PE",
+  "country_name": "Перу",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCQFZR_njYsOccwqYOQLd1tg",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "wf-decor-flowers",
+  "name": "WF Decor Flowers",
+  "country": "",
+  "country_name": "",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC-5Crd0zq2pBhD2glyTR8ZA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "fiva-story",
+  "name": "Fiva Story",
+  "country": "ID",
+  "country_name": "Индонезия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCg1TmBx8buhnT13tsXlJ2zw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "arsi-dekorasi",
+  "name": "Arsi Dekorasi",
+  "country": "ID",
+  "country_name": "Индонезия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UC_DNIIESJy2zmDH5F_PPg6w",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "crafty-max",
+  "name": "Crafty Max",
+  "country": "PH",
+  "country_name": "Филиппины",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCof3Wu6JaigAcaaptfZuJYA",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "kim-thuong-decor",
+  "name": "Kim Thương Decor",
+  "country": "VN",
+  "country_name": "Вьетнам",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCpbXQYDtM43bYUgoHDStn2w",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "eylora-organizasyon",
+  "name": "Eylora Organizasyon",
+  "country": "TR",
+  "country_name": "Турция",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCEHTVv_kRZ8-A_t2kYRMYRg",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "the-ivy-institute",
+  "name": "The Ivy Institute",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCu72wBjxkGnQXtvSUc0RElw",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "lalithas-lasting-impressions",
+  "name": "Lalitha's Lasting Impressions",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "technique",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCPQCcUmNbAOijfByMkglA-w",
+  "active": true,
+  "note": ""
  }
 ]
