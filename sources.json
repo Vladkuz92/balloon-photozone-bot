@@ -6165,17 +6165,6 @@
   "note": ""
  },
  {
-  "id": "ship-our-wedding",
-  "name": "Ship Our Wedding",
-  "country": "US",
-  "country_name": "США",
-  "section": "technique",
-  "kind": "youtube",
-  "url": "https://www.youtube.com/channel/UC9XoiqPJTy1rjX8-DipRRbw",
-  "active": true,
-  "note": ""
- },
- {
   "id": "lings-moment",
   "name": "Ling's Moment",
   "country": "US",
@@ -6194,17 +6183,6 @@
   "section": "technique",
   "kind": "youtube",
   "url": "https://www.youtube.com/channel/UCk5qc2jTyrjjczmuKqnW8EA",
-  "active": true,
-  "note": ""
- },
- {
-  "id": "sodo-creations",
-  "name": "SODO Creations",
-  "country": "US",
-  "country_name": "США",
-  "section": "technique",
-  "kind": "youtube",
-  "url": "https://www.youtube.com/channel/UC1YLfCZlstM5Hp95siGbrTw",
   "active": true,
   "note": ""
  },
