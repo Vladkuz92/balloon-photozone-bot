@@ -2,8 +2,8 @@ import re,bot,os,json,requests
 from io import BytesIO
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
-V="""78SIuT4eOn4 Ln1sOWE6lGI no-a8TLVJgk fxNk2kTmSog M_c5dc5O3k8 s-nHMQbZPuo H2LgnQihjOY heRlWRLWxT4 yZXHn0Spf8Y S1dg2S8hqG0 OO0eEwLByyk 4NcGYg48clI rvsopsI8xaQ _QDPGHczblA JPgl-pwVbhI OFcnQjDhQUE flqnsHpgWQo W60SqO1Y9OA -G2AbNfKYis lDq2osdFubk 4vz3x5GMM0s h0lMMUBrm3k hkQUMFG8ca8 _R2F8mDcviE OeuLJ-brRYs ipWMX4sfKAI XpNdjaYbHyE Sv8eBx4UhjQ zqMhP-8kgf0 vWj78lryZpY 2abGGJe7No0 T7h8IEXUuhY ooobquMwa44 gRxbeawNqHE FhwxRNSWhvs doeTLlkBV3Y Ic6yS9-yZOk 9iibfZI5INs tHNWelOXxyY cTFjM3W-RcQ bhu68KDHMZ8 fVHvUrRHm50 MlYef6yf8j0 N5aBmYlB18s aPXPCZw8Z3A EV0zS4LE4MQ WQJ8t5pNJak dkgZJCL2KZo 3O_2RsMVkCc 6-Nah2Z4OUo Et1u-8QZjd4 DpHq3HMnp3Q uLNNsCkp5Ak""".split()
-U=[f"https://www.youtube.com/watch?v={v}" for v in V]+["https://www.youtube.com/user/FlowerSchool","https://www.youtube.com/@floristsreview"]+["https://www.youtube.com/@"+h for h in ("YesEventDecor","CustomEventCreations","ShipOurWedding","CVLinens","efavormart","FlowerMoxie","TeamFlower","lalithaslastingimpressions","EventsByEastern","BashBesties")]
+V="""gi9NcIjE5fE 6J3hqtdPOak 4M_VFq8dq7g KYj0FT0SMQQ t9_TmLbTHQo acDMIU7bpsI NOmYtGLCA1s FSgdg-K4irI 1m-a_GwOqg8 opgIMaXeY_o yZwB9QYiYA0 NF6Xg0g18Zo wocSpRLsp08 JQxqiweyiRc q0zoEicvFeY UKFuL73DETg nyNhYDIFeHY GVO3CWRydKg q5_HmVPWGKM lAmN1BEdtUw 9fHBybOZVn0 JZUv8B2YUdk Cx4BF0R_Uqc ce-tMPDuu5o ytuG9dO26Cc 0q_DwkmZ8GE 9SXWpnaj9-0 mHrwVlZiYIg CZ0MHyACOe4 mxhqMGiKrVQ Y6Fj5XrRVYU -GhKSKsb6oY jwkUSuo_ZUE dfaxnc_Qb9s""".split()
+U=[f"https://www.youtube.com/watch?v={v}" for v in V]+["https://www.youtube.com/@decorcuoikimhy","https://www.youtube.com/channel/UCEHTVv_kRZ8-A_t2kYRMYRg"]+["https://www.youtube.com/playlist?list="+x for x in ("PLENtlax46i3JcZzgCnyhpVlxfZHgZwo0Y","PL_qcDVuV-7Tu56NRvoFodNOLSeRmOI7_S")]
 def ch(u):
     try:
         t=requests.get(u,headers=bot.BROWSER_HEADERS,cookies={"SOCS":"CAI"},timeout=25).text
