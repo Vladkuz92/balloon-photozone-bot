@@ -19,13 +19,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://partistryballoons.com/blog/",
-  "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 73,
+  "items": 3,
+  "last": "2026-11-30",
+  "photos": 3,
+  "text": 3408,
   "error": "",
-  "sample": "https://partistryballoons.com/blog/",
-  "ok": false
+  "sample": "https://partistryballoons.com/back-to-school-balloon-decor-amazon/",
+  "ok": true
  },
  {
   "id": "ultimate-balloon",
@@ -131,13 +131,13 @@
   "country": "Австралия",
   "section": "idea",
   "url": "https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/",
-  "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "items": 10,
+  "last": "2026-11-04",
+  "photos": 3,
+  "text": 4686,
   "error": "",
-  "sample": "https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/",
-  "ok": false
+  "sample": "https://www.balloonsgalore.net.au/valentines-day-balloon-decorations/",
+  "ok": true
  },
  {
   "id": "eli-decor",
@@ -186,13 +186,13 @@
   "name": "Balloon Sage",
   "country": "",
   "section": "technique",
-  "url": "https://www.youtube.com/@BalloonSage",
+  "url": "https://www.youtube.com/channel/UCBJU5gNzXfE_goH0gmXo6hQ",
   "items": 15,
-  "last": "2026-12-28",
+  "last": "2023-11-11",
   "photos": 1,
-  "text": 116,
+  "text": 135,
   "error": "",
-  "sample": "https://www.youtube.com/shorts/aPQ5Kbl3oyQ",
+  "sample": "https://www.youtube.com/shorts/Qq390LHizFo",
   "ok": true
  },
  {
@@ -214,7 +214,7 @@
   "name": "InflatedecorateCelebrate",
   "country": "",
   "section": "technique",
-  "url": "https://www.youtube.com/@InflatedecorateCelebrate",
+  "url": "https://www.youtube.com/channel/UC-fV71_csohhN34dPJxlRGA",
   "items": 15,
   "last": "2026-12-28",
   "photos": 1,
@@ -228,7 +228,7 @@
   "name": "Ask Me For A Balloon",
   "country": "",
   "section": "technique",
-  "url": "https://www.youtube.com/user/askmeforaballoon",
+  "url": "https://www.youtube.com/channel/UCBuQCyzSc9BL1qXRY69AqCQ",
   "items": 15,
   "last": "2026-12-28",
   "photos": 1,
@@ -256,14 +256,14 @@
   "name": "BalloonTime",
   "country": "Украина",
   "section": "technique",
-  "url": "https://www.youtube.com/watch?v=4RsV61dbHUQ",
-  "items": 0,
-  "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "не нашёл номер канала YouTube",
-  "sample": "",
-  "ok": false
+  "url": "https://www.youtube.com/channel/UCUA6-XnD77G5Rlz4r49x2Qg",
+  "items": 15,
+  "last": "2024-11-18",
+  "photos": 2,
+  "text": 476,
+  "error": "",
+  "sample": "https://www.youtube.com/watch?v=4RsV61dbHUQ",
+  "ok": true
  },
  {
   "id": "starry-sky-balloon",
@@ -287,11 +287,11 @@
   "url": "https://amberexpo.pl/en/events/world-balloon-festival-2027/",
   "items": 1,
   "last": "2026-10-21",
-  "photos": 1,
-  "text": 1933,
+  "photos": 0,
+  "text": 0,
   "error": "",
   "sample": "https://amberexpo.pl/en/events/world-balloon-festival-2027/",
-  "ok": true
+  "ok": false
  },
  {
   "id": "float-fulcrum",
@@ -341,13 +341,13 @@
   "country": "США",
   "section": "event",
   "url": "https://www.burtonandburton.com/ballooniversity/default.aspx",
-  "items": 0,
+  "items": 1,
   "last": "",
   "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='www.burtonandburton.com', port=443): Max retries exceeded with url: /ballooniversity/default.aspx (Caused by ConnectTimeoutError(<HTTP",
-  "sample": "",
-  "ok": false
+  "text": 425,
+  "error": "",
+  "sample": "https://www.burtonandburton.com/ballooniversity/default.aspx",
+  "ok": true
  },
  {
   "id": "sempertex-europe-workshops",
@@ -384,12 +384,12 @@
   "section": "event",
   "url": "https://theballoonguild.com/resources/balloon-industry-events-and-training/",
   "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "last": "2023-12-23",
+  "photos": 3,
+  "text": 5749,
   "error": "",
   "sample": "https://theballoonguild.com/resources/balloon-industry-events-and-training/",
-  "ok": false
+  "ok": true
  },
  {
   "id": "balloon-coach",
@@ -453,13 +453,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://alinaballoon.com/blog/",
-  "items": 1,
+  "items": 13,
   "last": "",
-  "photos": 0,
-  "text": 73,
+  "photos": 1,
+  "text": 4063,
   "error": "",
-  "sample": "https://alinaballoon.com/blog/",
-  "ok": false
+  "sample": "https://alinaballoon.com/blog/retirement-balloon-decorations/",
+  "ok": true
  },
  {
   "id": "balloons-by-liliia",
@@ -592,7 +592,7 @@
   "name": "Balloons4you",
   "country": "",
   "section": "technique",
-  "url": "https://www.youtube.com/@Balloons4you",
+  "url": "https://www.youtube.com/channel/UCXONW6NLE4OujPG2iE0qOlw",
   "items": 15,
   "last": "2024-02-23",
   "photos": 1,
@@ -606,14 +606,14 @@
   "name": "Don't Forget The Balloons",
   "country": "",
   "section": "technique",
-  "url": "https://www.youtube.com/watch?v=Dqi-JgYcL0U",
-  "items": 0,
-  "last": "",
-  "photos": 0,
+  "url": "https://www.youtube.com/channel/UCKiAFP8-I7Z7EWCXso5wRuA",
+  "items": 15,
+  "last": "2026-10-13",
+  "photos": 1,
   "text": 0,
-  "error": "не нашёл номер канала YouTube",
-  "sample": "",
-  "ok": false
+  "error": "",
+  "sample": "https://www.youtube.com/shorts/vf3bPOqrTGI",
+  "ok": true
  },
  {
   "id": "cv-linens",
@@ -624,7 +624,7 @@
   "items": 31,
   "last": "2026-12-10",
   "photos": 3,
-  "text": 11239,
+  "text": 11246,
   "error": "",
   "sample": "https://www.cvlinens.com/blogs/styling-tips/pantone-color-of-the-year-2027-aqua-splash-event-decor",
   "ok": true
@@ -635,13 +635,13 @@
   "country": "Великобритания",
   "section": "technique",
   "url": "https://blog.balloonmarket.co.uk/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "403 Client Error: Forbidden for url: https://blog.balloonmarket.co.uk/",
-  "sample": "",
-  "ok": false
+  "photos": 3,
+  "text": 10404,
+  "error": "",
+  "sample": "https://blog.balloonmarket.co.uk/2025/04/",
+  "ok": true
  },
  {
   "id": "elevate-decor-by-sam",
@@ -649,13 +649,13 @@
   "country": "Великобритания",
   "section": "technique",
   "url": "https://elevatedecorbysam.co.uk/blog/",
-  "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "items": 11,
+  "last": "2026-12-10",
+  "photos": 2,
+  "text": 11304,
   "error": "",
-  "sample": "https://elevatedecorbysam.co.uk/blog/",
-  "ok": false
+  "sample": "https://elevatedecorbysam.co.uk/blog/wedding-balloon-decoration-ideas/",
+  "ok": true
  },
  {
   "id": "digital-moments",
@@ -719,13 +719,13 @@
   "country": "Япония",
   "section": "event",
   "url": "https://jban.jp/",
-  "items": 0,
+  "items": 1,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='jban.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jban.jp', port=443) at 0x7",
-  "sample": "",
-  "ok": false
+  "photos": 2,
+  "text": 744,
+  "error": "",
+  "sample": "https://jban.jp/",
+  "ok": true
  },
  {
   "id": "cap-expo",
@@ -789,13 +789,13 @@
   "country": "Япония",
   "section": "idea",
   "url": "https://www.balloonart-japan.com/blog/",
-  "items": 0,
+  "items": 21,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='www.balloonart-japan.com', port=443): Max retries exceeded with url: /blog/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.",
-  "sample": "",
-  "ok": false
+  "photos": 3,
+  "text": 361,
+  "error": "",
+  "sample": "https://www.balloonart-japan.com/blog/anniversary20261221/",
+  "ok": true
  },
  {
   "id": "loved-up-balloons",
@@ -803,13 +803,13 @@
   "country": "Япония",
   "section": "idea",
   "url": "https://lovedup-balloons.com/case/",
-  "items": 0,
-  "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='lovedup-balloons.com', port=443): Max retries exceeded with url: /case/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lovedup-",
-  "sample": "",
-  "ok": false
+  "items": 26,
+  "last": "2026-07-17",
+  "photos": 3,
+  "text": 1526,
+  "error": "",
+  "sample": "https://lovedup-balloons.com/case/2026/07/17/bar-mitzvah-balloon-decoration/",
+  "ok": true
  },
  {
   "id": "balloon-kitchen",
@@ -831,13 +831,13 @@
   "country": "Китай",
   "section": "idea",
   "url": "https://qq.miqixuan.com/",
-  "items": 1,
+  "items": 0,
   "last": "",
-  "photos": 3,
-  "text": 540,
-  "error": "",
-  "sample": "https://qq.miqixuan.com/",
-  "ok": true
+  "photos": 0,
+  "text": 0,
+  "error": "500 Server Error: Internal Server Error for url: https://qq.miqixuan.com/",
+  "sample": "",
+  "ok": false
  },
  {
   "id": "beautifly",
@@ -873,13 +873,13 @@
   "country": "Сингапур",
   "section": "idea",
   "url": "https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/",
-  "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "items": 11,
+  "last": "2026-12-29",
+  "photos": 3,
+  "text": 9381,
   "error": "",
-  "sample": "https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/",
-  "ok": false
+  "sample": "https://www.thatballoons.com/balloon-letter-layouts/",
+  "ok": true
  },
  {
   "id": "artsy-balloons",
@@ -887,13 +887,13 @@
   "country": "Сингапур",
   "section": "idea",
   "url": "https://artsyballoons.com/",
-  "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "items": 4,
+  "last": "2026-12-25",
+  "photos": 3,
+  "text": 4217,
   "error": "",
-  "sample": "https://artsyballoons.com/",
-  "ok": false
+  "sample": "https://artsyballoons.com/2026/12/23/world-quality-week-decoration-photo-backdrop-singapore/",
+  "ok": true
  },
  {
   "id": "cherishx",
@@ -933,7 +933,7 @@
   "last": "",
   "photos": 0,
   "text": 0,
-  "error": "HTTPSConnectionPool(host='theartofballoons.nl', port=443): Max retries exceeded with url: /blog/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='theartofb",
+  "error": "502 Server Error: Bad Gateway for url: https://theartofballoons.nl/blog/",
   "sample": "",
   "ok": false
  },
@@ -971,7 +971,7 @@
   "country": "Колумбия",
   "section": "idea",
   "url": "https://www.fiestaboxco.com/arcos-de-globos-y-decoraciones",
-  "items": 51,
+  "items": 60,
   "last": "",
   "photos": 2,
   "text": 0,
@@ -1055,13 +1055,13 @@
   "country": "Корея",
   "section": "idea",
   "url": "https://www.charmingballoon.co.kr/",
-  "items": 0,
+  "items": 24,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='www.charmingballoon.co.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.char",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 65,
+  "error": "",
+  "sample": "https://www.charmingballoon.co.kr/#14597c995b",
+  "ok": true
  },
  {
   "id": "one-balloon",
@@ -1391,13 +1391,13 @@
   "country": "Чехия",
   "section": "idea",
   "url": "https://www.balondekor.cz/portfolio/organicka-balonkova-girlanda/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 216,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.balondekor.cz/portfolio/organicka-balonkova-girlanda/#252dc8076a",
+  "ok": true
  },
  {
   "id": "balonkar",
@@ -1601,13 +1601,13 @@
   "country": "Испания",
   "section": "idea",
   "url": "https://giramon.net/galeria/globos-y-decoracion/decoracion-con-globos/arcos-y-columnas-de-globos/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://giramon.net/galeria/globos-y-decoracion/decoracion-con-globos/arcos-y-columnas-de-globos/#3dae5c2c7f",
+  "ok": true
  },
  {
   "id": "tabatha",
@@ -1657,13 +1657,13 @@
   "country": "Румыния",
   "section": "idea",
   "url": "https://zoukaevents.ro/baloane-arcade/",
-  "items": 0,
+  "items": 24,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 57,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://zoukaevents.ro/baloane-arcade/#cdd757b8b5",
+  "ok": true
  },
  {
   "id": "baloane-net",
@@ -1671,12 +1671,12 @@
   "country": "Румыния",
   "section": "idea",
   "url": "https://baloane.net/galerie_baloane_paste.php",
-  "items": 0,
+  "items": 24,
   "last": "",
   "photos": 0,
-  "text": 0,
+  "text": 55,
   "error": "",
-  "sample": "",
+  "sample": "https://baloane.net/galerie_baloane_paste.php#a0e1bc6fd9",
   "ok": false
  },
  {
@@ -1741,13 +1741,13 @@
   "country": "Нидерланды",
   "section": "idea",
   "url": "https://deballonnenkoning.nl/ballondecoratie/organic-ballondecoratie/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 149,
+  "error": "",
+  "sample": "https://deballonnenkoning.nl/ballondecoratie/organic-ballondecoratie/#3db25ef4f6",
+  "ok": true
  },
  {
   "id": "juicy-events",
@@ -1797,13 +1797,13 @@
   "country": "Словакия",
   "section": "idea",
   "url": "https://www.miloore.sk/balonova-vyzdoba/",
-  "items": 0,
+  "items": 13,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
-  "error": "403 Client Error: Forbidden for url: https://www.miloore.sk/balonova-vyzdoba/",
-  "sample": "",
-  "ok": false
+  "error": "",
+  "sample": "https://www.miloore.sk/balonova-vyzdoba/#69593d2af7",
+  "ok": true
  },
  {
   "id": "vyzdoba-a-dekoracie",
@@ -1867,13 +1867,13 @@
   "country": "Норвегия",
   "section": "idea",
   "url": "https://youballong.com/galleri/",
-  "items": 0,
+  "items": 16,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://youballong.com/galleri/#6df8620b9d",
+  "ok": true
  },
  {
   "id": "ballonkompagniet",
@@ -1909,13 +1909,13 @@
   "country": "Болгария",
   "section": "idea",
   "url": "https://bubbleland.bg/ukrasa-za-rozhden-den-sofia/",
-  "items": 0,
+  "items": 6,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 121,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://bubbleland.bg/ukrasa-za-rozhden-den-sofia/#f1e85fdec3",
+  "ok": true
  },
  {
   "id": "chateau-balon",
@@ -1923,13 +1923,13 @@
   "country": "Болгария",
   "section": "idea",
   "url": "https://chateaubalon.bg/produkt-etiket/organic_arches/",
-  "items": 0,
+  "items": 6,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 48,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://chateaubalon.bg/produkt-etiket/organic_arches/#19c896eb71",
+  "ok": true
  },
  {
   "id": "event-studio-22",
@@ -2063,13 +2063,13 @@
   "country": "Португалия",
   "section": "idea",
   "url": "https://www.missaopossivel.com/decoracao-com-baloes/",
-  "items": 0,
+  "items": 40,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 2,
+  "text": 39,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.missaopossivel.com/decoracao-com-baloes/#151dc9d9e4",
+  "ok": true
  },
  {
   "id": "fasoulides",
@@ -2091,13 +2091,13 @@
   "country": "Венгрия",
   "section": "idea",
   "url": "https://lufiverzum.hu/referenciak",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='lufiverzum.hu', port=443): Max retries exceeded with url: /referenciak (Caused by ConnectTimeoutError(<HTTPSConnection(host='lufiverzu",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 24,
+  "error": "",
+  "sample": "https://lufiverzum.hu/referenciak#72297e2733",
+  "ok": true
  },
  {
   "id": "parade",
@@ -2105,13 +2105,13 @@
   "country": "Венгрия",
   "section": "idea",
   "url": "https://www.parade.hu/referenciaink",
-  "items": 0,
+  "items": 48,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 32,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.parade.hu/referenciaink#a137334b7e",
+  "ok": true
  },
  {
   "id": "3dpartycenter",
@@ -2119,13 +2119,13 @@
   "country": "Венгрия",
   "section": "idea",
   "url": "https://3dpartycenter.hu/referenciaink/",
-  "items": 0,
+  "items": 39,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://3dpartycenter.hu/referenciaink/#db92a3490f",
+  "ok": true
  },
  {
   "id": "ballongverkstan",
@@ -2413,12 +2413,12 @@
   "country": "Польша",
   "section": "idea",
   "url": "https://panbalon.pl/galeria/",
-  "items": 0,
+  "items": 60,
   "last": "",
   "photos": 0,
   "text": 0,
-  "error": "HTTPSConnectionPool(host='panbalon.pl', port=443): Max retries exceeded with url: /galeria/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='panbalon.pl', ",
-  "sample": "",
+  "error": "",
+  "sample": "https://panbalon.pl/galeria/#203154867c",
   "ok": false
  },
  {
@@ -2525,13 +2525,13 @@
   "country": "Румыния",
   "section": "idea",
   "url": "https://partylino.ro/",
-  "items": 0,
+  "items": 41,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://partylino.ro/#eb84ce15c8",
+  "ok": true
  },
  {
   "id": "bespokeballoons",
@@ -2735,13 +2735,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://www.creationsbyantoinette.com/",
-  "items": 0,
+  "items": 29,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.creationsbyantoinette.com/#aa2f0b64a0",
+  "ok": true
  },
  {
   "id": "ballooniacs",
@@ -2791,13 +2791,13 @@
   "country": "Великобритания",
   "section": "idea",
   "url": "https://clairesfloralandballoondesigns.co.uk/gallery/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://clairesfloralandballoondesigns.co.uk/gallery/#e6621aa222",
+  "ok": true
  },
  {
   "id": "balloonacyatlanta",
@@ -2805,13 +2805,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://balloonacyatlanta.com/index.php/corporate-gallery/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://balloonacyatlanta.com/index.php/corporate-gallery/#c502b81e9a",
+  "ok": true
  },
  {
   "id": "northtexasballoons",
@@ -2819,13 +2819,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://northtexasballoons.com/corporate-balloon-decor/",
-  "items": 0,
+  "items": 14,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 59,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://northtexasballoons.com/corporate-balloon-decor/#64260dea22",
+  "ok": true
  },
  {
   "id": "eventaccentsco",
@@ -2833,13 +2833,13 @@
   "country": "США",
   "section": "idea",
   "url": "https://eventaccentsco.com/corporate-balloons-gallery/",
-  "items": 0,
+  "items": 56,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 99,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://eventaccentsco.com/corporate-balloons-gallery/#e69a786fcd",
+  "ok": true
  },
  {
   "id": "balloonsgalore",
@@ -3883,13 +3883,13 @@
   "country": "Польша",
   "section": "idea",
   "url": "https://panibalon.pl/dekoracje/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 35,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://panibalon.pl/dekoracje/#c138a82d3a",
+  "ok": true
  },
  {
   "id": "balonowyswiat",
@@ -3911,13 +3911,13 @@
   "country": "Польша",
   "section": "idea",
   "url": "https://balonowedekoracje.pl/portfolio/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
-  "error": "HTTPSConnectionPool(host='balonowedekoracje.pl', port=443): Max retries exceeded with url: /portfolio/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='bal",
-  "sample": "",
-  "ok": false
+  "error": "",
+  "sample": "https://balonowedekoracje.pl/portfolio/#7fbbb48c0e",
+  "ok": true
  },
  {
   "id": "balon-art",
@@ -4079,13 +4079,13 @@
   "country": "Румыния",
   "section": "idea",
   "url": "https://baloaneoradea.ro/corporate/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://baloaneoradea.ro/corporate/#75844c1b96",
+  "ok": true
  },
  {
   "id": "decorbaloane",
@@ -4093,13 +4093,13 @@
   "country": "Румыния",
   "section": "idea",
   "url": "https://decorbaloane.ro/",
-  "items": 0,
+  "items": 37,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://decorbaloane.ro/#141691517f",
+  "ok": true
  },
  {
   "id": "balonart",
@@ -4107,13 +4107,13 @@
   "country": "Хорватия",
   "section": "idea",
   "url": "https://balonart.hr/figure-od-balona/",
-  "items": 0,
+  "items": 12,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 64,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://balonart.hr/figure-od-balona/#cc8e1f6b57",
+  "ok": true
  },
  {
   "id": "balondekor-2",
@@ -4238,7 +4238,7 @@
   "photos": 1,
   "text": 134,
   "error": "",
-  "sample": "https://shimmerandconfetti.com/collections/balloon-garland?shpxid=6c9b22aa-26ac-4114-bfc9-cc362447651a#5a6c937b48",
+  "sample": "https://shimmerandconfetti.com/collections/balloon-garland?shpxid=aedb0606-9cdf-41b9-ba0d-7358ec265750#5a6c937b48",
   "ok": true
  },
  {
@@ -5381,13 +5381,13 @@
   "country": "Греция",
   "section": "idea",
   "url": "https://lilyfleur.gr/portfolio/",
-  "items": 0,
+  "items": 52,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 36,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://lilyfleur.gr/portfolio/#2f233184ce",
+  "ok": true
  },
  {
   "id": "manfler",
@@ -5423,13 +5423,13 @@
   "country": "Италия",
   "section": "idea",
   "url": "https://www.floreventi.com/en/portfolio/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.floreventi.com/en/portfolio/#de7b6cd1f7",
+  "ok": true
  },
  {
   "id": "leandro-flowers",
@@ -5437,13 +5437,13 @@
   "country": "Италия",
   "section": "idea",
   "url": "https://www.leandroflowers.com/wedding/",
-  "items": 0,
+  "items": 12,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://www.leandroflowers.com/wedding/#18aba52455",
+  "ok": true
  },
  {
   "id": "fedefloraldesign",
@@ -5526,7 +5526,7 @@
   "photos": 1,
   "text": 216,
   "error": "",
-  "sample": "https://www.thebackdropboutique.co.uk/#1047f875c2",
+  "sample": "https://www.thebackdropboutique.co.uk/#8661fb3dae",
   "ok": true
  },
  {
@@ -5535,13 +5535,13 @@
   "country": "Великобритания",
   "section": "idea",
   "url": "https://midlandsflowerwallco.co.uk/flower-wall-hire/",
-  "items": 0,
+  "items": 16,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 43,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://midlandsflowerwallco.co.uk/flower-wall-hire/#be2425bfdb",
+  "ok": true
  },
  {
   "id": "frog-prince",
@@ -5605,13 +5605,13 @@
   "country": "Польша",
   "section": "idea",
   "url": "https://bridevibes.pl/portfolio/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='bridevibes.pl', port=443): Max retries exceeded with url: /portfolio/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='bridevibes",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 83,
+  "error": "",
+  "sample": "https://bridevibes.pl/portfolio/#0315055fd7",
+  "ok": true
  },
  {
   "id": "cocktaildecor",
@@ -5661,13 +5661,13 @@
   "country": "Турция",
   "section": "idea",
   "url": "https://davetimorganizasyon.com/nisan-organizasyonu",
-  "items": 0,
+  "items": 32,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 57,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://davetimorganizasyon.com/nisan-organizasyonu#50e386c6aa",
+  "ok": true
  },
  {
   "id": "marry-me-events",
@@ -5675,13 +5675,13 @@
   "country": "Турция",
   "section": "idea",
   "url": "https://marryme-events.com/",
-  "items": 0,
+  "items": 18,
   "last": "",
-  "photos": 0,
-  "text": 0,
+  "photos": 1,
+  "text": 57,
   "error": "",
-  "sample": "",
-  "ok": false
+  "sample": "https://marryme-events.com/#d1b42dc674",
+  "ok": true
  },
  {
   "id": "dona-organizasyon",
@@ -5689,13 +5689,13 @@
   "country": "Турция",
   "section": "idea",
   "url": "https://www.donaorganizasyon.com/galeri/",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
+  "photos": 1,
   "text": 0,
-  "error": "HTTPSConnectionPool(host='www.donaorganizasyon.com', port=443): Max retries exceeded with url: /galeri/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww",
-  "sample": "",
-  "ok": false
+  "error": "",
+  "sample": "https://www.donaorganizasyon.com/galeri/#bbf01663d4",
+  "ok": true
  },
  {
   "id": "karem-events",
@@ -5746,12 +5746,12 @@
   "section": "idea",
   "url": "https://boutiquesouk.com/portfolio-item/jessica-darren/",
   "items": 1,
-  "last": "",
-  "photos": 0,
-  "text": 80,
+  "last": "2019-08-16",
+  "photos": 3,
+  "text": 2062,
   "error": "",
   "sample": "https://boutiquesouk.com/portfolio-item/jessica-darren/",
-  "ok": false
+  "ok": true
  },
  {
   "id": "okasie",
@@ -5899,13 +5899,13 @@
   "country": "Япония",
   "section": "idea",
   "url": "https://www.dramaticflowers.jp/service/event2/index.html",
-  "items": 0,
+  "items": 60,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='www.dramaticflowers.jp', port=443): Max retries exceeded with url: /service/event2/index.html (Caused by ConnectTimeoutError(<HTTPSCon",
-  "sample": "",
-  "ok": false
+  "photos": 1,
+  "text": 23,
+  "error": "",
+  "sample": "https://www.dramaticflowers.jp/service/event2/index.html#e8b00ea9e9",
+  "ok": true
  },
  {
   "id": "flower-creation-room",
@@ -5913,13 +5913,13 @@
   "country": "Япония",
   "section": "idea",
   "url": "https://flowercreationroom.com/works/",
-  "items": 0,
+  "items": 13,
   "last": "",
-  "photos": 0,
-  "text": 0,
-  "error": "HTTPSConnectionPool(host='flowercreationroom.com', port=443): Max retries exceeded with url: /works/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='flowe",
-  "sample": "",
-  "ok": false
+  "photos": 3,
+  "text": 866,
+  "error": "",
+  "sample": "https://flowercreationroom.com/works/sorano-hotel-lobby-display/",
+  "ok": true
  },
  {
   "id": "mondo-floral-designs",
