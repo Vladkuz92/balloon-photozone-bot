@@ -16,7 +16,7 @@ def row(s, end):
 
 
 for key, name in (("idea", "Студии с настоящими работами (идеи, мир, сравнение)"), ("trend", "Тренды и цвета"),
-                  ("technique", "Техника"), ("event", "События")):
+                  ("news", "Новости"), ("technique", "Видео"), ("event", "События")):
     part = sorted((s for s in on if s["section"] == key), key=lambda s: (not s["country_name"], s["country_name"], s["name"]))
     out += [f"## {name} ({len(part)})\n", "| Страна | Источник | Последняя | Заметка |", "|---|---|---|---|"]
     out += [row(s, f"{last.get(s['id']) or '-'} | {s.get('note') or ''} |") for s in part] + [""]

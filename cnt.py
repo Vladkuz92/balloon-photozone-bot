@@ -1,32 +1,21 @@
-import bot,json,re,os
-from io import BytesIO
-from concurrent.futures import ThreadPoolExecutor
-from PIL import Image,ImageDraw
-from newsc import L
-S=[]
-for r in L.splitlines():
-    s,c,cn,n,u=r.split("|");S.append(dict(id=re.sub(r"\W+","-",n.lower()).strip("-"),name=n,country=c,country_name=cn,section=s,kind="site",url=u,active=True,note=""))
-json.dump(S,open("newsc.json","w"),ensure_ascii=False)
-def one(s):
-    try: bot.is_russian=lambda u,t="": False; it=bot.collect(s)
-    except Exception as e: return s,[],[],str(e)[:90]
-    ph=[];tx=[]
-    for x in it[:6]:
-        if len(ph)>=6: break
-        try:
-            t,u=bot.load_page(x,s);tx.append(len(t));ph+=bot.fetch_photos(u,[p[2] for p in ph],limit=2,tries=5)
-        except Exception as e: tx.append(-1)
-    return s,it,ph,tx
-with ThreadPoolExecutor(8) as p: R=list(p.map(one,S))
-os.makedirs("preview",exist_ok=True)
-for k in range(0,len(R),9):
-    im=Image.new("RGB",(1330,9*170),"white");d=ImageDraw.Draw(im)
-    for i,(s,it,ph,tx) in enumerate(R[k:k+9]):
-        d.text((4,i*170+2),f"{k+i} "+s["url"],fill="black")
-        for j,p in enumerate(ph[:7]):
-            q=Image.open(BytesIO(p[1]));q.thumbnail((186,150));im.paste(q,(j*190,i*170+16))
-    im.save(f"preview/s{k//9}.jpg",quality=80)
-for i,(s,it,ph,tx) in enumerate(R):
-    print("CNT",i,s["name"],len(it),"фото",len(ph),tx,"| датированных",sum(bool(x["date"]) for x in it),max([x["date"] for x in it] or [""]))
-    for x in it[:5]: print("CNT    ",x["date"],x["title"][:85])
+import os,json,datetime as dt
+os.environ["POST_STYLE"]="idea";os.environ["DRY_RUN"]="true"
+import bot,core,shutil
+S=[s for s in json.load(open("sources.json")) if s["active"]];lib=json.load(open("library.json"));st=json.load(open("posted.json"))
+lib.setdefault("crawled",{})
+bot.crawl(S,lib,ids=[s["id"] for s in S if s["section"] in("trend","news","event")])
+by={s["id"]:s for s in S}
+os.makedirs("preview",exist_ok=True);log=[]
+ORD=os.environ.get("STY","video,news,trend,idea").split(",")
+for n in ORD:
+    pool=bot.candidates(n,by,lib,st);print("CNT",n,"материалов",len(pool))
+    if n in("news","trend"):
+        for it in pool: print("CNT   ",it["src"],it["date"],it["title"][:80])
+    try: r=bot.make_post(n,by,lib,st)
+    except Exception as e: print("CNT ошибка",n,str(e)[:200]);continue
+    if not r: print("CNT нет поста",n);continue
+    c,text,ph,used=r
+    open(f"preview/{n}.txt","w").write(text[0]+"\n\n----РАЗБОР----\n"+text[1]+"\n\nФОТО "+str(len(ph)))
+    for i,p in enumerate(ph[:12]): open(f"preview/{n}{i:02d}.jpg","wb").write(p[1])
+    print("CNT пост",n,used[0][1]["name"],used[0][0]["link"],"фото",len(ph))
 open("preview/post.txt","w").write("x")
