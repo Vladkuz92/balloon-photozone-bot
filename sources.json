@@ -306,7 +306,8 @@
   "section": "technique",
   "kind": "site",
   "url": "https://starryskyballoon.com/organic-balloon-garland-tutorial/",
-  "active": true
+  "active": false,
+  "note": "уроки сборки, каналу больше не нужны"
  },
  {
   "id": "sue-bowler-balloon-blog",
@@ -685,20 +686,22 @@
   "name": "Balloon Market",
   "country": "GB",
   "country_name": "Великобритания",
-  "section": "technique",
+  "section": "trend",
   "kind": "site",
   "url": "https://blog.balloonmarket.co.uk/",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "elevate-decor-by-sam",
   "name": "Elevate Decor by Sam",
   "country": "GB",
   "country_name": "Великобритания",
-  "section": "technique",
+  "section": "trend",
   "kind": "site",
   "url": "https://elevatedecorbysam.co.uk/blog/",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "balloons-online",
@@ -727,10 +730,11 @@
   "name": "Digital Moments",
   "country": "",
   "country_name": "",
-  "section": "technique",
+  "section": "trend",
   "kind": "site",
   "url": "https://digitalmomentsrio.com/blogs/digital-moments-blog",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "happenings",
@@ -740,7 +744,8 @@
   "section": "technique",
   "kind": "site",
   "url": "https://happenings.pl/blog/",
-  "active": true
+  "active": false,
+  "note": "уроки сборки, каналу больше не нужны"
  },
  {
   "id": "balloon-industry-calendar",
@@ -1079,10 +1084,11 @@
   "name": "PartyPro",
   "country": "NL",
   "country_name": "Нидерланды",
-  "section": "technique",
+  "section": "trend",
   "kind": "site",
   "url": "https://www.partypro.nl/blogs/blogs",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "happy-balloon",
@@ -6513,6 +6519,328 @@
   "section": "technique",
   "kind": "youtube",
   "url": "https://www.youtube.com/channel/UCk-IBdprPccGMHQFNQXuuGg",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "progressive-party",
+  "name": "Progressive Party",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "news",
+  "kind": "site",
+  "url": "https://partyworldwide.net/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "thursd",
+  "name": "Thursd",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "news",
+  "kind": "site",
+  "url": "https://thursd.com/news",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "thursd-events",
+  "name": "Thursd Events",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "news",
+  "kind": "site",
+  "url": "https://thursd.com/events",
+  "active": true,
+  "note": "",
+  "world": true
+ },
+ {
+  "id": "florists-review-news",
+  "name": "Florists' Review News",
+  "country": "US",
+  "country_name": "США",
+  "section": "news",
+  "kind": "site",
+  "url": "https://floristsreview.com/",
+  "active": true,
+  "note": "",
+  "world": true
+ },
+ {
+  "id": "bapia",
+  "name": "BAPIA",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "news",
+  "kind": "site",
+  "url": "https://bapiaonline.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "florint",
+  "name": "Florint",
+  "country": "",
+  "country_name": "",
+  "section": "news",
+  "kind": "site",
+  "url": "https://florint.org/news",
+  "active": true,
+  "note": "",
+  "world": true
+ },
+ {
+  "id": "my-modern-met-инсталляции",
+  "name": "My Modern Met: инсталляции",
+  "country": "US",
+  "country_name": "США",
+  "section": "news",
+  "kind": "site",
+  "url": "https://mymodernmet.com/category/installation/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "colossal",
+  "name": "Colossal",
+  "country": "US",
+  "country_name": "США",
+  "section": "news",
+  "kind": "site",
+  "url": "https://www.thisiscolossal.com/tags/installation/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "gemar-usa-news",
+  "name": "Gemar USA News",
+  "country": "US",
+  "country_name": "США",
+  "section": "news",
+  "kind": "site",
+  "url": "https://gemarusa.com/news/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "nozzle-up",
+  "name": "Nozzle Up",
+  "country": "",
+  "country_name": "",
+  "section": "event",
+  "kind": "site",
+  "url": "https://www.nozzleup.eu/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "balloon-story",
+  "name": "Balloon Story",
+  "country": "",
+  "country_name": "",
+  "section": "event",
+  "kind": "site",
+  "url": "https://balloonstory.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "the-wed",
+  "name": "The Wed",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://thewed.com/magazine",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "100-layer-cake",
+  "name": "100 Layer Cake",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.100layercake.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "style-me-pretty",
+  "name": "Style Me Pretty",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.stylemepretty.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "kara-s-party-ideas",
+  "name": "Kara's Party Ideas",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://karaspartyideas.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "catch-my-party",
+  "name": "Catch My Party",
+  "country": "US",
+  "country_name": "США",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://catchmyparty.com/blog",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "love-my-dress",
+  "name": "Love My Dress",
+  "country": "GB",
+  "country_name": "Великобритания",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.lovemydress.net/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "one-fab-day",
+  "name": "One Fab Day",
+  "country": "IE",
+  "country_name": "Ирландия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://onefabday.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "polka-dot-wedding",
+  "name": "Polka Dot Wedding",
+  "country": "AU",
+  "country_name": "Австралия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://polkadotwedding.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "lápis-de-noiva",
+  "name": "Lápis de Noiva",
+  "country": "BR",
+  "country_name": "Бразилия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://lapisdenoiva.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "bridestory",
+  "name": "Bridestory",
+  "country": "ID",
+  "country_name": "Индонезия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.bridestory.com/blog",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "girls-of-honour",
+  "name": "Girls of Honour",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://girlsofhonour.nl/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "barts-boekje",
+  "name": "Barts Boekje",
+  "country": "NL",
+  "country_name": "Нидерланды",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.bartsboekje.com/en/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "wedluxe",
+  "name": "WedLuxe",
+  "country": "CA",
+  "country_name": "Канада",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://wedluxe.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "madame-c",
+  "name": "Madame C",
+  "country": "FR",
+  "country_name": "Франция",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://leblogdemadamec.fr/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "hochzeitsguide",
+  "name": "Hochzeitsguide",
+  "country": "DE",
+  "country_name": "Германия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.hochzeitsguide.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "casilda-se-casa",
+  "name": "Casilda se casa",
+  "country": "ES",
+  "country_name": "Испания",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://casildasecasa.com/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "weddingsutra",
+  "name": "WeddingSutra",
+  "country": "IN",
+  "country_name": "Индия",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://www.weddingsutra.com/blog/",
+  "active": true,
+  "note": ""
+ },
+ {
+  "id": "arch-days",
+  "name": "ARCH DAYS",
+  "country": "JP",
+  "country_name": "Япония",
+  "section": "trend",
+  "kind": "site",
+  "url": "https://archdays.com/",
   "active": true,
   "note": ""
  }
