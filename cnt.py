@@ -6,7 +6,7 @@ lib.setdefault("crawled",{})
 bot.crawl(S,lib,ids=[s["id"] for s in S if s["section"] in("trend","news","event")])
 by={s["id"]:s for s in S}
 os.makedirs("preview",exist_ok=True);log=[]
-ORD=os.environ.get("STY","video,news,trend,idea").split(",")
+ORD=os.environ.get("STY","trend").split(",")
 for n in ORD:
     pool=bot.candidates(n,by,lib,st);print("CNT",n,"материалов",len(pool))
     if n in("news","trend"):

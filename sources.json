@@ -689,7 +689,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://blog.balloonmarket.co.uk/",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "elevate-decor-by-sam",
@@ -699,7 +700,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://elevatedecorbysam.co.uk/blog/",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "balloons-online",
@@ -731,7 +733,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://digitalmomentsrio.com/blogs/digital-moments-blog",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "happenings",
@@ -1084,7 +1087,8 @@
   "section": "trend",
   "kind": "site",
   "url": "https://www.partypro.nl/blogs/blogs",
-  "active": true
+  "active": false,
+  "note": "советы покупателям, каналу не подходит"
  },
  {
   "id": "happy-balloon",
