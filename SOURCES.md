@@ -3,7 +3,7 @@
 > Для бота `balloon-photozone-bot`. Рабочий список - `sources.json` в репозитории, здесь копия для чтения.
 > Российских источников не брать; упор на студии с настоящими работами (решения пользователя 27.12.2026). Цель - 300: Европа 110, Азия 90, США и Канада 40, Латинская Америка 25, Ближний Восток и Африка 20, Австралия и Новая Зеландия 15.
 
-**27.12.2026: рабочих 460 из 593.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
+**27.12.2026: рабочих 483 из 622.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
 «Последняя» - дата самой свежей записи, «-» - сайт дат не показывает.
 
 ## Студии с настоящими работами (идеи, мир, сравнение) (387)
@@ -11,7 +11,7 @@
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
 | Австралия | [Balloon Daddy](https://balloondaddy.com.au/) | - |  |
-| Австралия | [Balloons Galore](https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/) | - |  |
+| Австралия | [Balloons Galore](https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/) | 2026-11-04 |  |
 | Австралия | [Balloonville](https://www.pinterest.com/balloonville_/garlands/) | - |  |
 | Австралия | [Belle Balloons](https://www.pinterest.com/belleballoons/) | - |  |
 | Австралия | [Big Light Letters](https://www.biglightletters.com.au/balloons) | - |  |
@@ -142,7 +142,7 @@
 | Ирландия | [Frog Prince](https://www.frogprince.ie/gallery/) | - |  |
 | Ирландия | [Juicy Events](https://www.juicyevents.ie/display-events-gallery) | - |  |
 | Испания | [Arcos orgánicos](https://www.pinterest.com/pina2911/arcos-org%C3%A1nicos/) | - |  |
-| Испания | [Eleyce](https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/) | 2026-12-28 |  |
+| Испания | [Eleyce](https://eleyce.es/graduaciones-decoradas-con-globos-de-varios-tamanos/) | 2026-12-24 |  |
 | Испания | [Eleyce](https://www.pinterest.com/eleycevalencia/) | - |  |
 | Испания | [Eli Decor](https://www.elidecor.es/blog) | - |  |
 | Испания | [Giramon](https://giramon.net/galeria/globos-y-decoracion/decoracion-con-globos/arcos-y-columnas-de-globos/) | - |  |
@@ -247,7 +247,7 @@
 | Норвегия | [The Balloon Company](https://theballooncompany.com/events/) | - |  |
 | Норвегия | [Youballong](https://youballong.com/galleri/) | - |  |
 | ОАЭ | [Balloons UAE](https://balloonsuae.com/past-projects/) | - |  |
-| ОАЭ | [Carousel](https://carousel.ae/wedding-portfolio/) | 2019-09-07 |  |
+| ОАЭ | [Carousel](https://carousel.ae/wedding-portfolio/) | - |  |
 | ОАЭ | [Cheeky Monkeys](https://cheekymonkeysuae.com/birthday-parties) | - |  |
 | ОАЭ | [EventChic Designs](https://www.eventchicdesigns.com/weddings) | - |  |
 | Польша | [Balon Art](https://www.balon-art.pl/) | - |  |
@@ -311,11 +311,11 @@
 | США | [North Texas Balloons](https://www.pinterest.com/northtexasballoons/balloon-decor-north-texas-balloons/) | - |  |
 | США | [Organic Arches](https://www.pinterest.com/balloonsandmoregifts/organic-arches/) | - |  |
 | США | [Organic Balloon Decor](https://www.pinterest.com/ginasballoon/organic-balloon-decor/) | - |  |
-| США | [Partistry Balloons](https://partistryballoons.com/blog/) | - |  |
+| США | [Partistry Balloons](https://partistryballoons.com/blog/) | 2026-11-30 |  |
 | США | [Partistry Balloons](https://www.pinterest.com/partistryevents/) | - |  |
 | США | [Party Perks](https://partyperksstl.com/blog/) | 2026-12-11 |  |
 | США | [Preston Bailey](https://prestonbailey.com/gallery/ceremonies/) | - |  |
-| США | [Rafanelli Events](https://www.rafanellievents.com/portfolio/) | 2024-07-01 |  |
+| США | [Rafanelli Events](https://www.rafanellievents.com/portfolio/) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.tabithasballoonbar.com/our-work) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.pinterest.com/tabithasballoonbar/) | - |  |
 | США | [The Art of the Party](https://www.theartoftheparty.com/balloon-gallery) | - |  |
@@ -324,11 +324,11 @@
 | США | [The Brat Shack](https://thebratshack.com/gallery/) | - |  |
 | США | [Vibe Balloons](https://vibeballoons.com/blog) | - |  |
 | Сербия | [Balloons Event](https://www.dekoracijabalonima.com/asimetricni-baloni) | - |  |
-| Сингапур | [Artsy Balloons](https://artsyballoons.com/) | - |  |
-| Сингапур | [Bucket Full of Roses](https://bucketfullofroses.com/portfolio/) | 2026-12-21 |  |
+| Сингапур | [Artsy Balloons](https://artsyballoons.com/) | 2026-12-25 |  |
+| Сингапур | [Bucket Full of Roses](https://bucketfullofroses.com/portfolio/) | - |  |
 | Сингапур | [Fiore Dorato](https://fioredorato.com.sg/pages/weddings) | - |  |
 | Сингапур | [Floral Rhapsody](https://floralrhapsody.squarespace.com/venue-styling) | - |  |
-| Сингапур | [That Balloons](https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/) | - |  |
+| Сингапур | [That Balloons](https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/) | 2026-12-22 |  |
 | Словакия | [Balonovy sen](https://balonovysen.sk/dekoracia/dospela-oslava-balonova-vyzdoba/) | - |  |
 | Словакия | [Balonovy svet](https://balonovysvet.eu/) | - |  |
 | Словакия | [Balónová výzdoba](https://www.pinterest.com/palkova0250/bal%C3%B3nov%C3%A1-v%C3%BDzdoba/) | - |  |
@@ -388,83 +388,109 @@
 | Япония | [Balloon Park Nagoya](https://balloonpark.biz/works/%E3%83%A9%E3%82%A4%E3%83%96%E4%BC%9A%E5%A0%B4%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E8%A3%85%E9%A3%BE/) | - |  |
 | Япония | [Dramatic Flowers](https://www.dramaticflowers.jp/service/event2/index.html) | - |  |
 | Япония | [Flower Creation Room](https://flowercreationroom.com/works/) | - |  |
-| Япония | [Loved Up Balloons](https://lovedup-balloons.com/case/) | - |  |
+| Япония | [Loved Up Balloons](https://lovedup-balloons.com/case/) | 2026-07-17 |  |
 | Япония | [Loved Up Balloons](https://www.pinterest.com/lovedupballoons/balloon-sculpture-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E8%A3%85%E9%A3%BE/) | - |  |
 | Япония | [バルーン装飾](https://www.pinterest.com/mutsumiterajima/%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3%E8%A3%85%E9%A3%BE/) | - |  |
 | Япония | [装飾バルーン](https://www.pinterest.com/tonakai123123/%E8%A3%85%E9%A3%BE%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3/) | - |  |
 | ? | [North Shore Balloon Decor](https://www.northshoreballoondecor.com/blogs/news) | 2026-11-23 |  |
 | ? | [Organic balloon decor](https://www.pinterest.com/balloonbay/organic-balloon-decor/) | - |  |
 | ? | [Sempertex](https://www.pinterest.com/sempertex/) | - |  |
-| ? | [The Lane](https://thelane.com/category/real-weddings/) | 2026-12-18 |  |
+| ? | [The Lane](https://thelane.com/category/real-weddings/) | - |  |
 | ? | [Wilhelmina Balloons](https://wilhelminaballoons.com/balloon-garland-ideas-2026/) | 2026-12-23 |  |
 
-## Тренды и цвета (7)
+## Тренды и цвета (25)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
+| Австралия | [Polka Dot Wedding](https://polkadotwedding.com/) | - |  |
+| Бразилия | [Lápis de Noiva](https://lapisdenoiva.com/) | - |  |
+| Великобритания | [Love My Dress](https://www.lovemydress.net/) | - |  |
+| Германия | [Hochzeitsguide](https://www.hochzeitsguide.com/) | - |  |
 | Индия | [CherishX](https://blog.cherishx.com/) | 2026-12-21 |  |
+| Индия | [WeddingSutra](https://www.weddingsutra.com/blog/) | - |  |
+| Индонезия | [Bridestory](https://www.bridestory.com/blog) | - |  |
+| Ирландия | [One Fab Day](https://onefabday.com/) | - |  |
+| Испания | [Casilda se casa](https://casildasecasa.com/) | - |  |
+| Канада | [WedLuxe](https://wedluxe.com/) | - |  |
+| Нидерланды | [Barts Boekje](https://www.bartsboekje.com/en/) | - |  |
+| Нидерланды | [Girls of Honour](https://girlsofhonour.nl/) | - |  |
 | Польша | [Moderndeco](https://www.moderndeco.pl/dekoracje/) | - |  |
+| США | [100 Layer Cake](https://www.100layercake.com/) | - |  |
 | США | [CV Linens](https://www.cvlinens.com/blogs/styling-tips) | 2026-12-10 |  |
+| США | [Catch My Party](https://catchmyparty.com/blog) | - |  |
 | США | [Gemar USA](https://gemarusa.com/blog/) | - |  |
+| США | [Kara's Party Ideas](https://karaspartyideas.com/) | - |  |
+| США | [Style Me Pretty](https://www.stylemepretty.com/) | - |  |
+| США | [The Wed](https://thewed.com/magazine) | - |  |
 | Франция | [Bar à Ballons](https://www.baraballons-herblay.fr/actualites/12-tendances-de-decoration-de-fete-pour-2026.html) | 2026-05-18 |  |
+| Франция | [Madame C](https://leblogdemadamec.fr/) | - |  |
 | Швеция | [Balloonking](https://www.balloonking.com/) | - |  |
+| Япония | [ARCH DAYS](https://archdays.com/) | - |  |
 | ? | [TK Balloons](https://tk-balloons.com/blog/) | 2026-09-15 |  |
 
-## Техника (49)
+## Новости (9)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
-| Австралия | [The Ivy Institute](https://www.youtube.com/channel/UCu72wBjxkGnQXtvSUc0RElw) | 2026-11-18 |  |
-| Аргентина | [Gustavo GG](https://www.youtube.com/channel/UCFBbckHYDY_F17nEeK6zKVw) | 2026-12-26 |  |
-| Бразилия | [Balões São Roque](https://www.youtube.com/channel/UCu2txLVCYP14NhJcRq57WEQ) | 2026-12-24 |  |
-| Бразилия | [Video Aulas Decoração](https://www.youtube.com/channel/UCYqQctnxaa3k2KKj-sc6QRA) | 2026-11-17 |  |
-| Великобритания | [Balloon Market](https://blog.balloonmarket.co.uk/) | - |  |
-| Великобритания | [Elevate Decor by Sam](https://elevatedecorbysam.co.uk/blog/) | - |  |
-| Великобритания | [Lalitha's Lasting Impressions](https://www.youtube.com/channel/UCPQCcUmNbAOijfByMkglA-w) | 2026-12-28 |  |
-| Великобритания | [Maman Balloon](https://www.youtube.com/channel/UCJe2B4ck_uSOTe_mO7YOK-Q) | 2022-02-13 |  |
-| Вьетнам | [Kim Thương Decor](https://www.youtube.com/channel/UCpbXQYDtM43bYUgoHDStn2w) | 2025-10-18 |  |
-| Германия | [CandyGlam Events Design](https://www.youtube.com/channel/UCvWBxdnOYkwWa4wi_DFGgxA) | 2021-08-27 |  |
-| Индонезия | [Arsi Dekorasi](https://www.youtube.com/channel/UC_DNIIESJy2zmDH5F_PPg6w) | 2025-05-08 |  |
-| Индонезия | [Fiva Story](https://www.youtube.com/channel/UCg1TmBx8buhnT13tsXlJ2zw) | 2022-09-22 |  |
-| Италия | [Gemar Balloons](https://www.youtube.com/channel/UCqH4rHC66WZhEk8opzXY4iw) | 2026-12-18 |  |
-| Колумбия | [Sempertex](https://www.youtube.com/channel/UC5t-ii_MfpEFXgbV2NeV3Sw) | 2026-12-23 |  |
-| Нидерланды | [PartyPro](https://www.partypro.nl/blogs/blogs) | 2026-12-28 |  |
-| Перу | [Sharon Cabanillas](https://www.youtube.com/channel/UCQFZR_njYsOccwqYOQLd1tg) | 2026-12-26 |  |
-| Польша | [Happenings](https://happenings.pl/blog/) | 2021-04-07 |  |
-| Польша | [PartyDeco](https://www.youtube.com/channel/UChpXqNnE80IvvXFhw6A7oEA) | 2026-12-01 |  |
-| Польша | [z Balonami](https://www.youtube.com/channel/UCYSa3ewavFpeL27yk-u_2HQ) | 2026-12-28 |  |
-| США | [Balloons and Business](https://www.youtube.com/channel/UCmdZeEecEPgX5D1mY5eIh_w) | 2026-07-18 |  |
-| США | [CustomEventCreations](https://www.youtube.com/channel/UCBYYzbugQUbf_fPJQ3xGpCA) | 2026-12-19 |  |
-| США | [Event Answer](https://www.youtube.com/channel/UCprGlC3bmw2PwORsTmKuqmg) | 2026-12-16 |  |
+| Великобритания | [BAPIA](https://bapiaonline.com/) | - |  |
+| Великобритания | [Progressive Party](https://partyworldwide.net/) | - |  |
+| Нидерланды | [Thursd](https://thursd.com/news) | - |  |
+| Нидерланды | [Thursd Events](https://thursd.com/events) | - |  |
+| США | [Colossal](https://www.thisiscolossal.com/tags/installation/) | - |  |
+| США | [Florists' Review News](https://floristsreview.com/) | - |  |
+| США | [Gemar USA News](https://gemarusa.com/news/) | - |  |
+| США | [My Modern Met: инсталляции](https://mymodernmet.com/category/installation/) | - |  |
+| ? | [Florint](https://florint.org/news) | - |  |
+
+## Видео (43)
+
+| Страна | Источник | Последняя | Заметка |
+|---|---|---|---|
+| Австралия | [The Ivy Institute](https://www.youtube.com/channel/UCu72wBjxkGnQXtvSUc0RElw) | - |  |
+| Аргентина | [Gustavo GG](https://www.youtube.com/channel/UCFBbckHYDY_F17nEeK6zKVw) | - |  |
+| Бразилия | [Balões São Roque](https://www.youtube.com/channel/UCu2txLVCYP14NhJcRq57WEQ) | - |  |
+| Бразилия | [Video Aulas Decoração](https://www.youtube.com/channel/UCYqQctnxaa3k2KKj-sc6QRA) | - |  |
+| Великобритания | [Lalitha's Lasting Impressions](https://www.youtube.com/channel/UCPQCcUmNbAOijfByMkglA-w) | - |  |
+| Великобритания | [Maman Balloon](https://www.youtube.com/channel/UCJe2B4ck_uSOTe_mO7YOK-Q) | - |  |
+| Вьетнам | [Kim Thương Decor](https://www.youtube.com/channel/UCpbXQYDtM43bYUgoHDStn2w) | - |  |
+| Германия | [CandyGlam Events Design](https://www.youtube.com/channel/UCvWBxdnOYkwWa4wi_DFGgxA) | - |  |
+| Индонезия | [Arsi Dekorasi](https://www.youtube.com/channel/UC_DNIIESJy2zmDH5F_PPg6w) | - |  |
+| Индонезия | [Fiva Story](https://www.youtube.com/channel/UCg1TmBx8buhnT13tsXlJ2zw) | - |  |
+| Италия | [Gemar Balloons](https://www.youtube.com/channel/UCqH4rHC66WZhEk8opzXY4iw) | - |  |
+| Колумбия | [Sempertex](https://www.youtube.com/channel/UC5t-ii_MfpEFXgbV2NeV3Sw) | - |  |
+| Перу | [Sharon Cabanillas](https://www.youtube.com/channel/UCQFZR_njYsOccwqYOQLd1tg) | - |  |
+| Польша | [PartyDeco](https://www.youtube.com/channel/UChpXqNnE80IvvXFhw6A7oEA) | - |  |
+| Польша | [z Balonami](https://www.youtube.com/channel/UCYSa3ewavFpeL27yk-u_2HQ) | - |  |
+| США | [Balloons and Business](https://www.youtube.com/channel/UCmdZeEecEPgX5D1mY5eIh_w) | - |  |
+| США | [CustomEventCreations](https://www.youtube.com/channel/UCBYYzbugQUbf_fPJQ3xGpCA) | - |  |
+| США | [Event Answer](https://www.youtube.com/channel/UCprGlC3bmw2PwORsTmKuqmg) | - |  |
 | США | [Joy Expressions](https://www.youtube.com/channel/UCx7yZkNP9M6CGC1BSE0htDQ) | 2026-12-15 |  |
-| США | [Kashay’s Fab Events and Designs](https://www.youtube.com/channel/UCNkIuavfBBro5W4imW-FFbg) | 2026-08-14 |  |
-| США | [Ling's Moment](https://www.youtube.com/channel/UCIH4X4Tk28t4gN6-kvqV4Uw) | 2026-12-12 |  |
-| США | [NooZay Decor](https://www.youtube.com/channel/UC3xCYIB5Lh1ZsVqZtpoLa_g) | 2026-12-26 |  |
-| США | [Vici Balloons](https://www.youtube.com/channel/UC159FDXEUWZsOB60qRfXKRQ) | 2026-12-27 |  |
-| США | [Yes! Event Decor & More](https://www.youtube.com/channel/UCk5qc2jTyrjjczmuKqnW8EA) | 2026-12-28 |  |
-| США | [decoracionesglobos](https://www.youtube.com/channel/UC5IW8Ara-vEGuaupcAj7-7w) | 2026-11-01 |  |
-| Турция | [Eylora Organizasyon](https://www.youtube.com/channel/UCEHTVv_kRZ8-A_t2kYRMYRg) | 2026-12-21 |  |
-| Украина | [BalloonTime](https://www.youtube.com/channel/UCUA6-XnD77G5Rlz4r49x2Qg) | - |  |
-| Украина | [ШАРунишки](https://www.youtube.com/channel/UCwcpaqYaOohrp9hTX5tqMhw) | 2026-12-13 |  |
-| Филиппины | [Crafty Max](https://www.youtube.com/channel/UCof3Wu6JaigAcaaptfZuJYA) | 2026-12-04 |  |
-| Филиппины | [SPARK SIDE](https://www.youtube.com/channel/UCWlJHpzdX5UnuwvtFnLJ28A) | 2026-04-26 |  |
-| Франция | [Mybbshowershop.com](https://www.youtube.com/channel/UCjys2luiSWh9HCVEUm0Z6VA) | 2025-06-30 |  |
-| Япония | [Balloon & Gift ChicoRico](https://www.youtube.com/channel/UC9kqcBEOSGafG535LLt8mww) | 2020-12-05 |  |
+| США | [Kashay’s Fab Events and Designs](https://www.youtube.com/channel/UCNkIuavfBBro5W4imW-FFbg) | - |  |
+| США | [Ling's Moment](https://www.youtube.com/channel/UCIH4X4Tk28t4gN6-kvqV4Uw) | - |  |
+| США | [NooZay Decor](https://www.youtube.com/channel/UC3xCYIB5Lh1ZsVqZtpoLa_g) | - |  |
+| США | [Vici Balloons](https://www.youtube.com/channel/UC159FDXEUWZsOB60qRfXKRQ) | - |  |
+| США | [Yes! Event Decor & More](https://www.youtube.com/channel/UCk5qc2jTyrjjczmuKqnW8EA) | - |  |
+| США | [decoracionesglobos](https://www.youtube.com/channel/UC5IW8Ara-vEGuaupcAj7-7w) | - |  |
+| Турция | [Eylora Organizasyon](https://www.youtube.com/channel/UCEHTVv_kRZ8-A_t2kYRMYRg) | - |  |
+| Украина | [BalloonTime](https://www.youtube.com/channel/UCUA6-XnD77G5Rlz4r49x2Qg) | 2024-11-18 |  |
+| Украина | [ШАРунишки](https://www.youtube.com/channel/UCwcpaqYaOohrp9hTX5tqMhw) | - |  |
+| Филиппины | [Crafty Max](https://www.youtube.com/channel/UCof3Wu6JaigAcaaptfZuJYA) | - |  |
+| Филиппины | [SPARK SIDE](https://www.youtube.com/channel/UCWlJHpzdX5UnuwvtFnLJ28A) | - |  |
+| Франция | [Mybbshowershop.com](https://www.youtube.com/channel/UCjys2luiSWh9HCVEUm0Z6VA) | - |  |
+| Япония | [Balloon & Gift ChicoRico](https://www.youtube.com/channel/UC9kqcBEOSGafG535LLt8mww) | - |  |
 | ? | [Ask Me For A Balloon](https://www.youtube.com/channel/UCBuQCyzSc9BL1qXRY69AqCQ) | 2026-12-28 |  |
 | ? | [Balloon Art by Debbie](https://www.youtube.com/channel/UCE3Ot-uHS6VBAX7ahv7vFcQ) | 2026-09-10 |  |
 | ? | [Balloon Sage](https://www.youtube.com/channel/UCBJU5gNzXfE_goH0gmXo6hQ) | 2026-12-28 |  |
 | ? | [Balloons4you](https://www.youtube.com/channel/UCXONW6NLE4OujPG2iE0qOlw) | 2024-02-23 |  |
-| ? | [Curso de balões](https://www.youtube.com/channel/UCSZtSAptH6MjAn88QPaB8-Q) | 2026-12-24 |  |
-| ? | [Digital Moments](https://digitalmomentsrio.com/blogs/digital-moments-blog) | 2026-12-21 |  |
-| ? | [Don't Forget The Balloons](https://www.youtube.com/channel/UCKiAFP8-I7Z7EWCXso5wRuA) | - |  |
-| ? | [Elisabeth Irwin](https://www.youtube.com/channel/UCk-IBdprPccGMHQFNQXuuGg) | 2026-11-24 |  |
+| ? | [Curso de balões](https://www.youtube.com/channel/UCSZtSAptH6MjAn88QPaB8-Q) | - |  |
+| ? | [Don't Forget The Balloons](https://www.youtube.com/channel/UCKiAFP8-I7Z7EWCXso5wRuA) | 2026-10-13 |  |
+| ? | [Elisabeth Irwin](https://www.youtube.com/channel/UCk-IBdprPccGMHQFNQXuuGg) | - |  |
 | ? | [InflatedecorateCelebrate](https://www.youtube.com/channel/UC-fV71_csohhN34dPJxlRGA) | 2026-12-28 |  |
-| ? | [Sr. Globos](https://www.youtube.com/channel/UCa4CpNCIN7N6tSrQ1v80D9A) | 2026-11-25 |  |
-| ? | [Starry Sky Balloon](https://starryskyballoon.com/organic-balloon-garland-tutorial/) | 2026-12-17 |  |
+| ? | [Sr. Globos](https://www.youtube.com/channel/UCa4CpNCIN7N6tSrQ1v80D9A) | - |  |
 | ? | [US Art Balloons](https://www.youtube.com/channel/UCrMuUbopqID0jDFKxcGskTg) | 2025-07-09 |  |
-| ? | [WF Decor Flowers](https://www.youtube.com/channel/UC-5Crd0zq2pBhD2glyTR8ZA) | 2026-12-10 |  |
+| ? | [WF Decor Flowers](https://www.youtube.com/channel/UC-5Crd0zq2pBhD2glyTR8ZA) | - |  |
 
-## События (17)
+## События (19)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
@@ -476,7 +502,7 @@
 | Италия | [Balloon Museum](https://balloonmuseum.world/) | 2024-12-12 |  |
 | Польша | [World Balloon Festival](https://amberexpo.pl/en/events/world-balloon-festival-2027/) | 2026-10-21 |  |
 | США | [Balloon Coach](https://ballooncoach.com/blog/) | 2014-12-29 |  |
-| США | [Balloon Guild Calendar](https://theballoonguild.com/resources/balloon-industry-events-and-training/) | - |  |
+| США | [Balloon Guild Calendar](https://theballoonguild.com/resources/balloon-industry-events-and-training/) | 2023-12-23 |  |
 | США | [Balloon Industry Calendar](https://balloonindustrycalendar.com/) | - |  |
 | США | [Ballooniversity](https://www.burtonandburton.com/ballooniversity/default.aspx) | - |  |
 | США | [FLOAT / Fulcrum](https://floatconvention.com/) | - |  |
@@ -484,9 +510,11 @@
 | США | [Twist & Shout](https://www.balloonconvention.com/) | - |  |
 | Япония | [JBAN](https://jban.jp/) | - |  |
 | Япония | [Japan Balloon Festival](https://en.atpress.com/news/651348) | - |  |
+| ? | [Balloon Story](https://balloonstory.com/) | - |  |
+| ? | [Nozzle Up](https://www.nozzleup.eu/) | - |  |
 | ? | [Sempertex Convention](https://sempertex.com/en/pages/ibc) | - |  |
 
-## Отключены (133)
+## Отключены (139)
 
 | Страна | Источник | Причина |
 |---|---|---|
@@ -499,6 +527,7 @@
 | США | [HICO](https://hicomemphis.com/academy/) | не подошло |
 | ? | [Cursos y Estrategias](https://cursosyestrategias.com/tendencias-decoracion-con-globos-2026/) | не подошло |
 | США | [burton + BURTON](https://www.burtonandburton.com/blog/organic-balloon-garland.aspx) | не подошло |
+| ? | [Starry Sky Balloon](https://starryskyballoon.com/organic-balloon-garland-tutorial/) | уроки сборки, каналу больше не нужны |
 | Великобритания | [Sue Bowler Balloon Blog](https://theverybestballoonblog.blogspot.com/) | не подошло |
 | США | [Atlanta Balloon Designer](https://www.atlantaballoondesigner.com/) | не подошло |
 | Литва | [Kvadratu](https://www.kvadratu.lt/dekoravimas-balionais/) | не подошло |
@@ -509,8 +538,12 @@
 | Испания | [Globolandia](https://globolandia.es/blog) | не подошло |
 | Австралия | [Amazing Party Life](https://amazingpartylife.com.au/blogs/news) | не подошло |
 | ? | [Bash Besties](https://www.youtube.com/playlist?list=PLuK0AoH41EuOUnML9l3YPbP2RcHLtOnjO) | не подошло |
+| Великобритания | [Balloon Market](https://blog.balloonmarket.co.uk/) | советы покупателям, каналу не подходит |
+| Великобритания | [Elevate Decor by Sam](https://elevatedecorbysam.co.uk/blog/) | советы покупателям, каналу не подходит |
 | ? | [Balloons Online](https://balloons.online/blog/) | не подошло |
 | ? | [Balloon Art Online](https://www.balloonartonline.com/blog/) | не подошло |
+| ? | [Digital Moments](https://digitalmomentsrio.com/blogs/digital-moments-blog) | советы покупателям, каналу не подходит |
+| Польша | [Happenings](https://happenings.pl/blog/) | уроки сборки, каналу больше не нужны |
 | Корея | [Velyne](https://velyneballoon.blogspot.com/) | не подошло |
 | Корея | [Sano](https://www.sano.co.kr/) | не подошло |
 | Китай | [Shenzhen Balloon Decor](http://www.szqqzs.com/) | не подошло |
@@ -524,6 +557,7 @@
 | Италия | [Kreashop](https://www.kreashop.it/trend-eventi-2026-balloon-art-organica-legno/) | не подошло |
 | Италия | [Palloncini a Domicilio](https://www.pallonciniadomicilio.it/balloon-art-matrimonio-idee-personalizzate-che-lasciano-gli-invitati-a-bocca-aperta/) | не подошло |
 | Франция | [Idée Fête](https://ideafete.com/blogs/idees-fete) | не подошло |
+| Нидерланды | [PartyPro](https://www.partypro.nl/blogs/blogs) | советы покупателям, каналу не подходит |
 | Германия | [Happy Balloon](https://www.happyballoon.de/unsere-services/blog/) | не подошло |
 | Швеция | [PartyDekor](https://www.partydekor.se/blogg/) | не подошло |
 | Мексика | [DEGLOB](https://fantasyglobos.com.mx/decoracion-con-globos/) | не подошло |
