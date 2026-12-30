@@ -1062,6 +1062,41 @@
     173,
     174
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "style": "idea",
+   "country": "NL",
+   "source": "Your Balloons",
+   "link": "https://www.yourballoons.nl/#d2bce71b56",
+   "source_title": "Vegas bby Shoot",
+   "headline": "Световые надписи вместо фона и работа с высотой",
+   "summary": "Использование масштабных букв как центральной фигуры и создание тематических ассоциаций через фактуру.",
+   "msg": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "style": "idea",
+   "country": "NL",
+   "source": "Your Balloons",
+   "link": "https://www.yourballoons.nl/#ae2e84ecd9",
+   "source_title": "Balloon Backdrop Moët & Chandon",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2026-12-30",
+   "style": "idea",
+   "country": "NL",
+   "source": "Your Balloons",
+   "link": "https://www.yourballoons.nl/#e2d8a57f6b",
+   "source_title": "Ballondecoratie Amersfoort | Ballonnen Amersfoort | Your Balloons",
+   "headline": "",
+   "summary": ""
   }
  ],
  "slots": [
@@ -1088,7 +1123,8 @@
   "2026-12-30 16:30",
   "2026-12-30 18:00",
   "2026-12-30 19:15",
-  "2026-12-30 20:30"
+  "2026-12-30 20:30",
+  "2026-12-30 21:30"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -1243,6 +1279,9 @@
   "17257935609142706175",
   "18410464588517556031",
   "499881962962452224",
-  "44191571342585856"
+  "44191571342585856",
+  "9151314719838568447",
+  "142378130185091",
+  "15824278873709565"
  ]
 }
