@@ -2,7 +2,7 @@
 Бот закрытого канала с идеями фотозон (шары, ткани, цветы) (для вдохновения одного мастера).
 
 Расписание (Europe/Vilnius), до 10 постов в день - см. current_slot: идеи, Pinterest, видео-идея (12:00), мир, тренды (18:00),
-новости и события (19:15). В 20:30 вместо идеи: последний день месяца - review, воскресенье - compare, среда за 3-4 недели
+новости и события (19:15), миксы материалов (13:30, источники с полем "mix"). В 20:30 вместо идеи: последний день месяца - review, воскресенье - compare, среда за 3-4 недели
 до праздника - holiday, пятница - event.
 С 29.12.2026 посты не описывают состав и технику сборки: мастеру нужны идеи, тренды и события.
 
@@ -39,7 +39,7 @@ MODE = os.getenv("POST_STYLE", "auto")
 FORCE = MODE != "auto"
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"
 
-STYLES = ("idea", "pin", "video", "trend", "news", "world", "compare", "review", "holiday", "event")
+STYLES = ("idea", "mix", "pin", "video", "trend", "news", "world", "compare", "review", "holiday", "event")
 SLOT_WINDOW_MIN = 150   # опоздание будильника; для вечернего поста - EVENING_WINDOW_MIN
 EVENING_WINDOW_MIN = 90
 SAME_STUDIO_DAYS = 3     # решение пользователя 28.12.2026: одна студия не чаще раза в три дня
@@ -51,6 +51,7 @@ MIN_TEXT = 150
 # 28.12.2026, решение пользователя: постов мало, поэтому каждый максимально подробный - альбом и отдельное сообщение с разбором
 # 28.12.2026, решение пользователя: в пост идут все хорошие фото статьи; альбом Telegram - до 10, остальные следующими альбомами
 MAX_PHOTOS = 60         # только защита от страниц с сотнями картинок
+MIX_MIN = 3             # миксы материалов: меньше трёх работ - не пост, берём другую галерею
 GALLERY_LOOK = 24       # студия с галереей: столько работ смотрит ИИ, чтобы собрать подборку до 10 (решение пользователя 28.12.2026)
 MIN_ALBUM_TAIL = 4      # меньше четырёх фото сверх альбома не отправляем
 SUMMARY_PHOTOS = 10     # сравнение и обзор: фото из разных мест, хватает одного альбома
@@ -70,13 +71,13 @@ HOLIDAYS = {(2, 14): "День святого Валентина", (3, 8): "8 М
             (6, 20): "выпускные", (9, 1): "1 сентября", (10, 31): "Хэллоуин", (12, 25): "Рождество",
             (12, 31): "Новый год"}
 
-LABELS = {"idea": "🎈 Идея дня", "pin": "📌 Из Pinterest", "video": "🎬 Видео-идея", "news": "📰 Новости и события", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
+LABELS = {"idea": "🎈 Идея дня", "mix": "✨ Миксы материалов", "pin": "📌 Из Pinterest", "video": "🎬 Видео-идея", "news": "📰 Новости и события", "technique": "🛠 Техника", "trend": "📈 Тренды", "world": "🌍 Мир",
           "compare": "🌍 Как делают в разных странах", "review": "📈 Обзор месяца", "holiday": "📅 Скоро праздник",
           "event": "🏆 Событие"}
 # нет хорошего материала - время не пропускаем, выходит другая рубрика (решение пользователя 28.12.2026); не больше двух замен
-REPLACE = {"idea": ("pin", "trend"), "pin": ("idea", "world"), "world": ("pin", "idea"), "video": ("idea", "pin"), "news": ("trend", "idea"), "trend": ("idea", "pin")}
+REPLACE = {"idea": ("pin", "trend"), "mix": ("idea", "pin"), "pin": ("idea", "world"), "world": ("pin", "idea"), "video": ("idea", "pin"), "news": ("trend", "idea"), "trend": ("idea", "pin")}
 # раздел idea — студии с настоящими работами (фото просмотрены глазами); решение пользователя 27.12.2026: упор на них
-SECTIONS = {"idea": ("idea",), "pin": ("idea",), "video": ("technique",), "news": ("news", "event"), "trend": ("trend",), "world": ("idea",),
+SECTIONS = {"idea": ("idea",), "mix": ("idea",), "pin": ("idea",), "video": ("technique",), "news": ("news", "event"), "trend": ("trend",), "world": ("idea",),
             "compare": ("idea",), "review": ("trend", "idea"), "holiday": ("idea",),
             "event": ("event",)}
 
@@ -152,7 +153,7 @@ def current_slot(now=None):
         return now.strftime("%Y-%m-%d %H:%M manual"), MODE
     day, minute = now.date(), now.hour * 60 + now.minute
     # до 10 постов в день (решение пользователя 29.12.2026: добавлены 19:15 и 21:30); нет хорошего материала - слот пропускается
-    plan = ((9 * 60, "idea"), (10 * 60 + 30, "pin"), (12 * 60, "video"), (13 * 60 + 30, "idea"), (15 * 60, "world"),
+    plan = ((9 * 60, "idea"), (10 * 60 + 30, "pin"), (12 * 60, "video"), (13 * 60 + 30, "mix"), (15 * 60, "world"),
             (16 * 60 + 30, "pin"), (18 * 60, "trend"), (19 * 60 + 15, "news"), (20 * 60 + 30, evening_style(day)), (21 * 60 + 30, "idea"))
     for start, style in reversed(plan):  # опоздавший запуск относится к последнему начавшемуся слоту
         if start <= minute < start + (EVENING_WINDOW_MIN if start > 19 * 60 else SLOT_WINDOW_MIN):
@@ -377,6 +378,34 @@ def crawl(sources, lib, ids=None):
 
 # ----------------------------- СТАТЬЯ И ФОТО -----------------------------
 
+PAGE_VIDEO_RE = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|shorts/|watch\?(?:[^\"'\s<>]*?&)?v=)|youtu\.be/|i\.ytimg\.com/vi/|videoid=[\"'])([\w-]{11})(?![\w-])"
+                           r"|(?:player\.vimeo\.com/video/|//vimeo\.com/)(\d{6,12})", re.I)
+PAGE_VIDEOS = {}   # ссылка материала → ролики с его страницы (30.12.2026, решение пользователя: видео в новостях, событиях и трендах)
+VIDEO_STYLES = ("news", "event", "trend")
+
+
+def find_page_videos(page):
+    """Ролики YouTube и Vimeo, вставленные в страницу: [(название, адрес)]. Название нужно ИИ, чтобы отличить ролик события от чужого."""
+    body = re.sub(r"(?is)<(nav|footer)\b[^>]*>.*?</\1>", " ", page)
+    body = html.unescape(body).replace("\\/", "/")
+    out = []
+    for yt, vm in list(dict.fromkeys(PAGE_VIDEO_RE.findall(body)))[:6]:
+        if yt == "videoseries":
+            continue
+        url = f"https://www.youtube.com/watch?v={yt}" if yt else f"https://vimeo.com/{vm}"
+        api = "https://www.youtube.com/oembed" if yt else "https://vimeo.com/api/oembed.json"
+        try:  # закрытый или удалённый ролик названия не отдаёт - такой не нужен
+            r = requests.get(api, params={"url": url, "format": "json"}, headers=BROWSER_HEADERS, timeout=15)
+            r.raise_for_status()
+            info = r.json()
+        except (requests.RequestException, ValueError):
+            continue
+        title = clean_text(f"{info.get('title') or ''} ({info.get('author_name') or 'автор не указан'})", 200)
+        if info.get("title") and not is_russian(url, title):
+            out.append((title, url))
+    return out
+
+
 def load_page(item, src):
     """Возвращает (текст, адреса фото)."""
     if src["kind"] == "youtube":
@@ -396,6 +425,8 @@ def load_page(item, src):
     if is_russian(r.url, clean_text(page, 20000)):
         print("[!] Похоже на российский источник — пропускаю")
         return "", []
+    if src["section"] in ("news", "event", "trend"):
+        PAGE_VIDEOS[item["link"]] = find_page_videos(page)
     body = re.sub(r"(?is)<(script|style|noscript|nav|header|footer|aside|form)[^>]*>.*?</\1>", " ", page)
     article = re.search(r"(?is)<article[^>]*>(.*)</article>", body)
     whole = len(clean_text(body, 60000))
@@ -480,6 +511,8 @@ STYLE = """ПРАВИЛА:
     Говори о замысле: образ, цвет, форма, контраст, масштаб, настроение, для какого повода."""
 
 WHAT = {
+    "mix": "необычное сочетание РАЗНЫХ материалов в одной фотозоне: шары или цветы вместе с зеркалом, акрилом, неоном, гирляндами света, пампасной травой, "
+           "сухоцветами, перьями, живыми растениями, диско-шарами, пайетками или сложной драпировкой",
     "idea": "конкретная красивая фотозона (шары, ткани, цветы, свет или их сочетание), свадебная арка, фон, зона церемонии или вход, которую мастер может взять за основу",
     "pin": "красивые и разные фотозоны из шаров, тканей, цветов и их сочетаний, которые мастер может взять за основу",
     "world": "конкретная работа или местная особенность фотозон и праздничного оформления, интересная мастеру из другой страны",
@@ -501,6 +534,7 @@ HOOK = ("**На что обратить внимание** (2-3 пункта, к
 HOOK_TITLE = "**На что обратить внимание**"
 BODY = {
     "idea": HOOK,
+    "mix": HOOK,
     "pin": HOOK,
     "world": HOOK,
     "video": HOOK,
@@ -526,9 +560,16 @@ AI_OK = "Обложка с надписью или коллаж допустим
 # 28.12.2026, решение пользователя: канал о фотозонах вообще, шары не обязательны
 _DECOR = ("Должна быть видна сама фотозона или крупное оформление: арка, фон, стена, зона церемонии, вход, подвесной декор. Букеты, "
           "накрытые столы и посуда, мебель, реквизит, приглашения, указатели, торты, портреты невест и гостей, пустые залы, площадки и общие виды банкета не подходят.")
+# 30.12.2026, просьба пользователя: нестандартный декор и миксы материалов
+_MIX = _DECOR + (" ГЛАВНОЕ УСЛОВИЕ РУБРИКИ: в одной работе ясно видны минимум ДВА разных материала. Подходит сочетание шаров, живых или искусственных цветов с "
+                 "зеркальным пластиком, акрилом, неоном, гирляндами света, пампасной травой, сухоцветами, перьями, растениями в кашпо, диско-шарами, пайетками "
+                 "или драпировкой (бархат, шифон, шёлк, лён), а также такие материалы друг с другом. Только шары, шары с обычным щитом или цифрами, одни цветы "
+                 "или одна ткань - не подходят. Лучше три сильные работы, чем десять обычных.")
+MIX_NOTE = ("Это рубрика о сочетаниях материалов. Не перечисляй, что с чем соединено: это видно. Скажи, почему именно такая пара интересна и куда её повернуть. "
+            "Бери все работы, где условие выполнено, хотя бы три; меньше трёх - fit=false. Фото, которое не про сочетание материалов, просто не бери, а в bad ставь только то, что не годится каналу вообще.")
 NO_BALLOONS = ("Если шаров в работе нет, прямо не извиняйся за это. Если есть сильная мысль, как перенести идею в шары, один пункт начни словами «С шарами:»; "
                "дежурный совет вроде «добавьте шары в тон» не пиши.")
-PHOTO_OK = {"idea": _DECOR, "pin": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Подойдёт фото или афиша события.",
+PHOTO_OK = {"idea": _DECOR, "mix": _MIX, "pin": _DECOR, "world": _DECOR, "holiday": _DECOR, "event": "Подойдёт фото или афиша события.",
             "news": "Подойдёт фото события, инсталляции, новинки, прошлых лет этого события или афиша.",
             "trend": "Подойдут фотозоны, фоны, арки, шары, ткани, цветочное оформление, украшенный зал или площадка, палитра или новинка производителя. "
                      "Мебель сама по себе, накрытые столы, посуда, еда, карточки, букет в руках, наряды и мелкие предметы не подходят, даже если цвет тот самый.",
@@ -564,7 +605,19 @@ VIDEO_NOTE = """Это ВИДЕО. Ты видишь только его наз�
 Не пересказывай сборку, не перечисляй материалы и не описывай, что происходит в ролике. Чего автор не говорил, ему не приписывай."""
 
 
-def write_prompt(item, src, text, style, n_photos, extra=""):
+def video_ask(videos):
+    if not videos:
+        return ""
+    rows = "\n".join(f"{i}. {t}" for i, (t, _) in enumerate(videos))
+    return f"""
+Видео на этой странице:
+{rows}
+"video": номер ролика, который показывает само это событие, инсталляцию или тему поста. Чужая реклама, музыка, другое событие
+или сомневаешься - -1. В тексте поста о видео не пиши, ты его не смотрел.
+"""
+
+
+def write_prompt(item, src, text, style, n_photos, extra="", videos=()):
     return f"""{ROLE}
 
 Рубрика: {LABELS[style]}. Сегодня {dt.datetime.now(TIMEZONE):%d.%m.%Y}.{extra}
@@ -594,9 +647,9 @@ def write_prompt(item, src, text, style, n_photos, extra=""):
 Пропусти почти одинаковые кадры, размытые и мелкие снимки, снимки, лежащие на боку, картинки не по теме.
 Не бери логотипы и портреты. {AI_OK if style == "video" else "Не бери картинки, сделанные нейросетью. " + AI_SIGNS}
 "reason": одной фразой, почему материал не годится или почему нет подходящих фото; если всё хорошо - пустая строка.
-
+{video_ask(videos)}
 Верни ТОЛЬКО JSON:
-{{"fit": true, "headline": "...", "summary": "1-2 предложения: главная мысль, а не перечень того, что на фото, до 200 символов", "body": "...", "photos": [0, 1], "reason": ""}}"""
+{{{'"video": -1, ' if videos else ''}"fit": true, "headline": "...", "summary": "1-2 предложения: главная мысль, а не перечень того, что на фото, до 200 символов", "body": "...", "photos": [0, 1], "reason": ""}}"""
 
 
 def gallery_prompt(src, titles, style, extra=""):
@@ -633,6 +686,63 @@ def gallery_prompt(src, titles, style, extra=""):
 {{"fit": true, "headline": "...", "summary": "1-2 предложения: главная мысль, а не перечень того, что на фото, до 200 символов", "works": [0, 1], "body": "...", "bad": [], "reason": ""}}"""
 
 
+# ----------------------------- ПРОВЕРКА ТЕКСТА -----------------------------
+# 30.12.2026, решение пользователя: материалы и техника не должны проскакивать в идеи, миксы и видео
+POLISH_STYLES = ("idea", "mix", "pin", "world", "video")
+MATERIAL_RE = re.compile(r"\b(неон|акрил|пайетк|сухоцвет|пампас|макраме|льн|лён|шифон|бархат|шёлк|шелк|фольг|зеркал|пластик|фанер|дерев|металл|перь|бумаг|"
+                         r"ткан|цвет(?:ы|ов|ами|ах)\b|шар(?:ы|ов|ами|ах)\b|гирлянд|бахром|плюш|листь|зелен(?:ь|и|ью)\b|щит)", re.I)
+TECH_RE = re.compile(r"\b(натяжк|натяну|закрепл|креплен|крепит|прикрепл|каркас|стойк|сборк|собира|собран|набивк|сшит|обтянут|леск|скотч|кле[ея]|\d+\s?(?:см|м|шт)\b)", re.I)
+CLICHE_RE = re.compile(r"в оформлении|визуальн\w* магнит|интеграци|иммерсивн|премиальн|создаёт атмосфер|создает атмосфер|эффектную глубину", re.I)
+
+
+def text_faults(choice):
+    text = " ".join(str(choice.get(k) or "") for k in ("headline", "summary", "body"))
+    out = []
+    words = sorted({w.lower() for w in MATERIAL_RE.findall(text)})
+    if len(words) >= 4:
+        out.append("перечисляет материалы: " + ", ".join(words))
+    for name, rx in (("техника", TECH_RE), ("штампы", CLICHE_RE)):
+        found = sorted({w.lower() for w in rx.findall(text)})
+        if found:
+            out.append(f"{name}: " + ", ".join(found))
+    return out
+
+
+def polish(choice, style):
+    """Текст с перечнем материалов, техникой или штампами ИИ переписывает одним запросом; не вышло - остаётся прежний."""
+    faults = text_faults(choice) if style in POLISH_STYLES else []
+    if not faults:
+        return choice
+    print(f"[..] Текст на исправление - {'; '.join(faults)}")
+    draft = json.dumps({k: choice.get(k) or "" for k in ("headline", "summary", "body")}, ensure_ascii=False)
+    try:
+        new = ask_gemini(f"""{ROLE}
+
+Ты редактор. Черновик поста для рубрики {LABELS[style]}:
+<<<
+{draft}
+>>>
+Замечания: {'; '.join(faults)}.
+
+Перепиши: читательница видит фото и сама знает, из чего и как это сделано. Перечни материалов и слова о сборке убери, оставь мысль: какой образ
+получился, что в нём неожиданного, для какого повода или места его повернуть. Один материал назвать можно, если без него мысль непонятна.
+Пункт, в котором кроме состава ничего нет, удали. Новых фактов, цифр и деталей не добавляй. Смысл не меняй, длиннее не делай.
+"body": подзаголовок {HOOK_TITLE} и 2-3 пункта через «- », либо пустая строка.
+
+{STYLE}
+
+Верни ТОЛЬКО JSON: {{"headline": "...", "summary": "...", "body": "..."}}""", "headline")
+    except Exception as e:
+        print(f"[!] Текст не исправлен, остаётся прежний: {type(e).__name__}")
+        return choice
+    if not all(isinstance(new.get(k), str) for k in ("headline", "summary", "body")) or not new["headline"].strip() or not new["summary"].strip():
+        print("[!] Исправленный текст неполный, остаётся прежний")
+        return choice
+    left = text_faults(new)
+    print(f"[ok] Текст исправлен{', осталось - ' + '; '.join(left) if left else ''}")
+    return {**choice, **{k: new[k] for k in ("headline", "summary", "body")}}
+
+
 # ----------------------------- СБОРКА ПОСТА -----------------------------
 
 def esc(s):
@@ -648,7 +758,7 @@ def flag(code):
 VIDEO_RE = re.compile(r"youtube\.com/(?:watch|shorts)|youtu\.be/|instagram\.com/(?:reel|tv)/", re.I)
 
 
-def build_post(choice, style, links):
+def build_post(choice, style, links, video=""):
     """Возвращает (подпись к альбому, подробный разбор). Разбор, который помещается под фото, отдельно не выносится.
     links: [(текст ссылки, адрес)]. Длинное подрезается целыми предложениями."""
     headline = f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')).strip().rstrip('!'))}</b>"
@@ -656,8 +766,8 @@ def build_post(choice, style, links):
     link = lambda icon, t, u: f'{icon} <a href="{html.escape(u, quote=True)}">{esc(t)}</a>'
     sources = "\n".join(link("🔗", t, u) for t, u in links)
     # решение пользователя 29.12.2026: из видео в пост идёт обложка, описание и ссылка; сам ролик не отправляем
-    watch = "\n".join(f"<b>{link('▶️', 'Смотреть видео', u)}</b>" for _, u in links if VIDEO_RE.search(u))
-    if body and style in ("idea", "pin", "world", "video") and not body.startswith("**На что"):  # ИИ иногда забывает подзаголовок
+    watch = "\n".join(f"<b>{link('▶️', 'Смотреть видео', u)}</b>" for u in [u for _, u in links if VIDEO_RE.search(u)] or [video] if u)
+    if body and style in ("idea", "mix", "pin", "world", "video") and not body.startswith("**На что"):  # ИИ иногда забывает подзаголовок
         body = f"{HOOK_TITLE}\n{body}"
     quote = lambda b: f"<blockquote expandable>{esc(b)}</blockquote>" if b else ""
     join = lambda *parts: "\n\n".join(p for p in parts if p)
@@ -747,7 +857,9 @@ def candidates(style, by_id, lib, state):
         src = by_id.get(it["src"])
         if not src or src["section"] not in SECTIONS[style] or key in bad or already_posted("" if it.get("img") else it["title"], it["link"], state):
             continue
-        if (src["kind"] == "pinterest") != (style == "pin"):  # у Pinterest свои 2 слота из 8, поэтому доля известна заранее
+        if bool(src.get("mix")) != (style == "mix"):  # у миксов свои источники, другие рубрики их не расходуют
+            continue
+        if style != "mix" and (src["kind"] == "pinterest") != (style == "pin"):  # у Pinterest свои 2 слота, поэтому доля известна заранее
             continue
         if (src["kind"] == "youtube") != (style == "video"):
             continue
@@ -821,8 +933,14 @@ def gallery_post(works, src, style, lib, extra=""):
     if not chosen or not choice.get("headline"):
         reject(lib, works[0][0])
         return None
+    if style == "mix" and len(chosen) < MIX_MIN:  # галерея слабая для этой рубрики: вернёмся через две недели
+        print(f"[..] Миксов только {len(chosen)} из {len(works)} - мало")
+        for it, _ in works:
+            lib.setdefault("later", {})[normalize_link(it["link"])] = str(dt.datetime.now(TIMEZONE).date() + dt.timedelta(days=14))
+        return None
     print(f"[ok] Подборка: {len(chosen)} работ из {len(works)}")
     used = [(works[n][0], src) for n in chosen]
+    choice = polish(choice, style)
     return choice, build_post(choice, style, [(source_label(src), src["url"])]), [works[n][1] for n in chosen], used
 
 
@@ -858,7 +976,7 @@ def single_post(style, by_id, lib, state, extra=""):
             continue
         ready.append((item, src, text, photos))
     if style not in ("video", "news", "event", "trend"):  # канал смотрят ради фото: вперёд материал, где их больше; при равенстве - порядок ИИ
-        ready.sort(key=lambda x: -min(len(x[3]), 6))
+        ready.sort(key=lambda x: -min(len(x[3]), 12 if style == "mix" else 6))
     for item, src, text, photos in ready[:3]:
         print(f"[ok] Материал: {src['name']} — {item['title']}")
         if item.get("img"):
@@ -866,14 +984,20 @@ def single_post(style, by_id, lib, state, extra=""):
             if result:
                 return result
             continue
-        choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra), "fit",
+        videos = PAGE_VIDEOS.get(item["link"], []) if style in VIDEO_STYLES else []
+        choice = ask_gemini(write_prompt(item, src, text, style, len(photos), extra, videos), "fit",
                             images=[small(p[1], 640 if len(photos) <= 12 else 480) for p in photos])
         good = [photos[n] for n in dict.fromkeys(choice.get("photos") or []) if isinstance(n, int) and 0 <= n < len(photos)][:MAX_PHOTOS]
         if choice.get("fit") is not True or not choice.get("headline") or not good:
             print(f"[..] Не взят (fit={choice.get('fit')}, фото={choice.get('photos')}): {choice.get('reason') or 'без причины'}")
             reject(lib, item)
             continue
-        return choice, build_post(choice, style, [(source_label(src), item["link"])]), good, [(item, src)]
+        n = choice.get("video")
+        video = videos[n][1] if type(n) is int and 0 <= n < len(videos) else ""
+        if videos:
+            print(f"[ok] Видео на странице: {len(videos)}, в пост: {video or 'нет'}")
+        choice = polish(choice, style)
+        return choice, build_post(choice, style, [(source_label(src), item["link"])], video), good, [(item, src)]
     return None
 
 
@@ -1000,6 +1124,8 @@ def make_post(style, by_id, lib, state):
     if style == "review":
         return review_post(by_id, lib, state)
     extra = ""
+    if style == "mix":
+        extra = " " + MIX_NOTE
     if style == "holiday":
         soon = holiday_soon(dt.datetime.now(TIMEZONE).date())
         if not soon:
