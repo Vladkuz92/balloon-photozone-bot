@@ -1,0 +1,816 @@
+[
+{
+"id": "big-studio-boum",
+"name": "Studio Boum",
+"country": "GB",
+"url": "https://www.studioboum.com/en/projects",
+"kind": "site",
+"n": 60,
+"good": 6,
+"last": "",
+"ex": [
+"Acne Studios, Frieze Week, London ( 1 / 59 )",
+"Hermès, Williamsburg Opening, New York ( 2 / 59 )",
+"rhode - Kiosk Activation, Worldwide ( 3 / 59 )",
+"Hermès - Maison 166 Opening, London ( 4 / 59 )",
+"Tiffany & Co - Hidden Garden, New York ( 5 / 59 )",
+"H&M Home - Kelly Wearstler for Salone, Milan ( 6 / 59 )"
+]
+},
+{
+"id": "big-villa-eugenie",
+"name": "Villa Eugénie",
+"country": "BE",
+"url": "https://www.villaeugenie.com/",
+"kind": "site",
+"n": 60,
+"good": 6,
+"last": "",
+"ex": [
+"MUGLER WSS27 PARIS",
+"HERMES WSS27 PARIS",
+"SCHIAPARELLI WSSS27 PARIS",
+"DRIES VAN NOTEN WSS27 PARIS",
+"MARIE-ADAM LEENAERDT WSS27 PARIS",
+"HODAKOVA WSS27 PARIS"
+]
+},
+{
+"id": "big-random-studio",
+"name": "Random Studio",
+"country": "NL",
+"url": "https://random.studio/projects",
+"kind": "gallery",
+"n": 60,
+"good": 8,
+"last": "",
+"ex": [
+"Random Studio",
+"Random Studio",
+"Random Studio",
+"Random Studio",
+"Random Studio",
+"Random Studio"
+]
+},
+{
+"id": "big-marianne-guedin",
+"name": "Marianne Guedin",
+"country": "FR",
+"url": "https://www.guedin.paris/",
+"kind": "gallery",
+"n": 60,
+"good": 8,
+"last": "",
+"ex": [
+"Marianne Guedin - Scénographie végétale & artistique",
+"chemin de table fleuri louis vuitton marianne guedin",
+"défilé ralph russo 2020 marianne guedin",
+"mariage sublime beaux arts marianne guedin",
+"défilé off_white PP20 marianne guedin",
+"Marianne Guedin - Scénographie végétale & artistique"
+]
+},
+{
+"id": "big-superbien",
+"name": "Superbien",
+"country": "FR",
+"url": "https://www.superbien.studio/case-studies",
+"kind": "site",
+"n": 60,
+"good": 6,
+"last": "",
+"ex": [
+"Brand content DOOH / 3D billboard Film / Motion design LOUIS",
+"Brand content Brand experience Film / Motion design Public e",
+"Film / Motion design Immersive exhibition Videomapping SOCIÉ",
+"Brand content DOOH / 3D billboard Film / Motion design TFWA ",
+"Immersive exhibition Interactive Public event AUDEMARS PIGUE",
+"Immersive exhibition Interactive Physical installation Publi"
+]
+},
+{
+"id": "big-studioxag",
+"name": "StudioXAG",
+"country": "GB",
+"url": "https://studioxag.com/work/",
+"kind": "site",
+"n": 60,
+"good": 6,
+"last": "",
+"ex": [
+"In-Store Installations · Pop-Up Shops Sweet Atelier of Dream",
+"Brand Activations · Brand Events · Concept Stores · Interact",
+"Brand Activations · Department Stores · Interactive Experien",
+"In-Store Installations · Pop-Up Shops Layer to Reveal Crafti",
+"In-Store Installations · Pop-Up Shops The Unrolling of the B",
+"Brand Activations · Concept Stores · In-Store Installations "
+]
+},
+{
+"id": "big-millington-associates",
+"name": "Millington Associates",
+"country": "GB",
+"url": "https://www.millingtonassociates.com/",
+"kind": "gallery",
+"n": 5,
+"good": 5,
+"last": "",
+"ex": [
+"Millington Associates.",
+"MULBERRY - WINDOWS | UK",
+"NIKE - POP UP | LONDON",
+"VAN CLEEF & ARPELS - INTERIOR | UK",
+"Millington Associates."
+]
+},
+{
+"id": "big-prop-studios",
+"name": "Prop Studios",
+"country": "GB",
+"url": "https://propstudios.co.uk/",
+"kind": "site",
+"n": 20,
+"good": 5,
+"last": "",
+"ex": [
+"Social Media Influence On Store Design",
+"Missguided Dubai",
+"Ted Baker",
+"Watches Of Switzerland",
+"How to create powerful retail branding?",
+"Hennessy"
+]
+},
+{
+"id": "big-veevers-carter",
+"name": "Veevers Carter",
+"country": "GB",
+"url": "https://veeverscarter.co.uk/weddings",
+"kind": "gallery",
+"n": 10,
+"good": 8,
+"last": "",
+"ex": [
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des",
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des",
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des",
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des",
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des",
+"Wedding Flowers London | Luxury Wedding Florist | Floral Des"
+]
+},
+{
+"id": "big-rebecca-louise-law",
+"name": "Rebecca Louise Law",
+"country": "GB",
+"url": "https://www.rebeccalouiselaw.com/installations",
+"kind": "gallery",
+"n": 33,
+"good": 8,
+"last": "",
+"ex": [
+"Installations — Rebecca Louise Law",
+"Installations — Rebecca Louise Law",
+"Installations — Rebecca Louise Law",
+"Installations — Rebecca Louise Law",
+"Installations — Rebecca Louise Law",
+"Installations — Rebecca Louise Law"
+]
+},
+{
+"id": "big-steve-messam",
+"name": "Steve Messam",
+"country": "GB",
+"url": "https://www.stevemessam.co.uk/",
+"kind": "gallery",
+"n": 18,
+"good": 8,
+"last": "",
+"ex": [
+"Tower",
+"Below",
+"Bridged",
+"Watched",
+"facade",
+"Auto"
+]
+},
+{
+"id": "big-don-de-l-amour",
+"name": "Don de L'Amour",
+"country": "US",
+"url": "https://www.dondelamour.com/projects",
+"kind": "gallery",
+"n": 12,
+"good": 8,
+"last": "",
+"ex": [
+"Projects | Don de L",
+"Projects | Don de L",
+"Projects | Don de L",
+"Projects | Don de L",
+"Projects | Don de L",
+"Projects | Don de L"
+]
+},
+{
+"id": "big-lewis-miller-design",
+"name": "Lewis Miller Design",
+"country": "US",
+"url": "https://www.lewismillerdesign.com/events",
+"kind": "site",
+"n": 37,
+"good": 6,
+"last": "",
+"ex": [
+"Bridgehampton Wedding",
+"Wedding at The Waldorf Astoria",
+"Wedding Weekend in Little Pipe Cay, Bahamas",
+"Hamptons Beach Party",
+"Wedding at The Refinery at Domino",
+"Summer Wedding at The Brooklyn Museum"
+]
+},
+{
+"id": "big-raul-avila",
+"name": "Raúl Àvila",
+"country": "US",
+"url": "https://raulavilainc.com/portfolio/",
+"kind": "gallery",
+"n": 60,
+"good": 8,
+"last": "",
+"ex": [
+"Elegant dining table with colorful floral centerpieces, cand",
+"Oversized blue and white floral sculpture displayed beneath ",
+"Formal dining area featuring a towering red floral installat",
+"Pink illuminated walkway surrounded by walls of red and pink",
+"Long banquet table decorated with candles and red flowers be",
+"Floral wall featuring clusters of green, white, pink, and pu"
+]
+},
+{
+"id": "big-daisy-balloon",
+"name": "Daisy Balloon",
+"country": "JP",
+"url": "https://www.daisyballoon.com/work/",
+"kind": "gallery",
+"n": 32,
+"good": 8,
+"last": "",
+"ex": [
+"Work | Daisy Balloon",
+"Work | Daisy Balloon",
+"Work | Daisy Balloon",
+"Work | Daisy Balloon",
+"Work | Daisy Balloon",
+"Work | Daisy Balloon"
+]
+},
+{
+"id": "big-emmanuelle-moureaux",
+"name": "Emmanuelle Moureaux",
+"country": "JP",
+"url": "https://www.emmanuellemoureaux.com/",
+"kind": "gallery",
+"n": 60,
+"good": 8,
+"last": "",
+"ex": [
+"01_emmanuelle_moureaux_100_colors_55_thumbnail.jpg",
+"01_emmanuelle_moureaux_100_colors_54_thumbnail.jpg",
+"emmanuelle moureaux INC.",
+"02_emmanuelle_moureaux_100_colors_52_google_thumbnail_new_TH",
+"emmanuelle_moureaux_CFCL.jpg",
+"1_emmanuelle_moureaux_100_colors_50.jpg"
+]
+},
+{
+"id": "big-dezign-format",
+"name": "Dezign Format",
+"country": "SG",
+"url": "https://www.dezignformat.com/",
+"kind": "site",
+"n": 17,
+"good": 6,
+"last": "",
+"ex": [
+"Featured Projects",
+"The Dior Sweet Atelier of Dreams",
+"The PORTALS Experience",
+"Ralph Lauren Holiday Experience",
+"IMBA Theatre",
+"Plus44 by Lewis Hamilton"
+]
+},
+{
+"id": "big-kingsmen",
+"name": "Kingsmen",
+"country": "SG",
+"url": "https://www.kingsmen-int.com/",
+"kind": "site",
+"n": 9,
+"good": 6,
+"last": "",
+"ex": [
+"Magnum Pleasure Store, Seoul",
+"BUDS by Shangri-La",
+"Judicial Heritage Gallery",
+"Heilan Group Horse Cultural Experience Pavilion",
+"Dialogue with Time – Embrace Ageing",
+"Changi Experience Studio"
+]
+},
+{
+"id": "big-auditoire",
+"name": "Auditoire",
+"country": "FR",
+"url": "https://www.auditoire.com/",
+"kind": "site",
+"n": 19,
+"good": 4,
+"last": "",
+"ex": [
+"AUDI BRAND LAUNCH",
+"VALENTINO LANTERN FAIR",
+"PARIS 2024 OLYMPIC OPENING CEREMONY",
+"CGF in New York LIBERTY LIGHTS",
+"ADIDAS Power of Three",
+"BVLGARI POLYCHROMA"
+]
+},
+{
+"id": "big-designlab-experience",
+"name": "Designlab Experience",
+"country": "AE",
+"url": "https://www.designlabexperience.com/",
+"kind": "site",
+"n": 6,
+"good": 5,
+"last": "",
+"ex": [
+"Projects",
+"loaded = true);\" x-bind:class=\"loaded ? 'opacity-100' : 'opa",
+"loaded = true);\" x-bind:class=\"loaded ? 'opacity-100' : 'opa",
+"loaded = true);\" x-bind:class=\"loaded ? 'opacity-100' : 'opa",
+"loaded = true);\" x-bind:class=\"loaded ? 'opacity-100' : 'opa"
+]
+},
+{
+"id": "big-balich-wonder-studio",
+"name": "Balich Wonder Studio",
+"country": "IT",
+"url": "https://www.balichwonderstudio.com/en/works/",
+"kind": "gallery",
+"n": 7,
+"good": 7,
+"last": "",
+"ex": [
+"Home - Balich Wonder Studio | Live Entertainment Group",
+"Ceremonies",
+"Originals",
+"Special Projects",
+"Balich Bespoke",
+"Brand Experiences"
+]
+},
+{
+"id": "big-penique-productions",
+"name": "Penique Productions",
+"country": "ES",
+"url": "https://www.peniqueproductions.com/",
+"kind": "gallery",
+"n": 60,
+"good": 8,
+"last": "",
+"ex": [
+"Penique Productions",
+"Penique Productions",
+"Penique Productions",
+"Penique Productions",
+"Penique Productions",
+"Penique Productions"
+]
+},
+{
+"id": "big-bizbash",
+"name": "BizBash",
+"country": "US",
+"url": "https://www.bizbash.com/event-design",
+"kind": "site",
+"n": 9,
+"good": 6,
+"last": "",
+"ex": [
+"Event Decor",
+"Corporate Swag",
+"How This Gala Brought Its Mission Into Focus—Literally",
+"Dive Into These Event Design Ideas Inspired by Pantone’s Col",
+"How Capital One Business Captured the Spirit of Dallas at th",
+"See How the Event Design of Variety’s Power of Women Let the"
+]
+},
+{
+"id": "big-wade-and-leta",
+"name": "Wade and Leta",
+"country": "US",
+"url": "https://wadeandleta.com/works",
+"kind": "site",
+"n": 7,
+"good": 5,
+"last": "",
+"ex": [
+"DOT, DOT, DOT Exhibition Tokyo, Japan",
+"Catching Feelings Shanghai, China",
+"There, Now, Here Sydney, Australia",
+"Reflection Point ROCKEFELLER CENTER, New York",
+"Stop, Listen, Look Chengdu, China",
+"Monument to Movement Singapore"
+]
+},
+{
+"id": "big-marianne-guely",
+"name": "Marianne Guély",
+"country": "FR",
+"url": "https://marianne-guely.com/",
+"kind": "gallery",
+"n": 24,
+"good": 8,
+"last": "",
+"ex": [
+"Studio Marianne Guély Paris - Art Studio",
+"Studio Marianne Guély Paris - Art Studio",
+"Studio Marianne Guély Paris - Art Studio",
+"Studio Marianne Guély Paris - Art Studio",
+"Studio Marianne Guély Paris - Art Studio",
+"Studio Marianne Guély Paris - Art Studio"
+]
+},
+{
+"id": "big-noa-verhofstad",
+"name": "Noa Verhofstad",
+"country": "NL",
+"url": "https://www.noaverhofstad.com/",
+"kind": "gallery",
+"n": 36,
+"good": 8,
+"last": "",
+"ex": [
+"Stella McCartney & Adidas, instore artwork",
+"Vlisco, The Magic of Giving",
+"Hermès Knokke",
+"Bibi van der Velden flagship store, Amsterdam",
+"Rosewood Amsterdam, jewellery trolley",
+"Vlisco, Getting Ready"
+]
+},
+{
+"id": "big-camille-walala",
+"name": "Camille Walala",
+"country": "GB",
+"url": "https://www.camillewalala.com/projects",
+"kind": "site",
+"n": 31,
+"good": 5,
+"last": "",
+"ex": [
+"\"SQUARE EYES\" \"SQUARE EYES\" \"SQUARE EYES\" \"SQUARE EYES\" \"SQU",
+"AFTER 8 AFTER 8 AFTER 8 AFTER 8 AFTER 8 AFTER 8 AFTER 8 AFTE",
+"THROWING SHADE THROWING SHADE THROWING SHADE THROWING SHADE ",
+"NOW YOU SEE IT NOW YOU DON'T NOW YOU SEE IT NOW YOU DON'T NO",
+"A MAZE A MAZE A MAZE A MAZE A MAZE A MAZE A MAZE A MAZE A MA",
+"MONTREAUX JAZZ FESTIVAL 22 MONTREAUX JAZZ FESTIVAL 22 MONTRE"
+]
+},
+{
+"id": "big-morag-myerscough",
+"name": "Morag Myerscough",
+"country": "GB",
+"url": "https://www.moragmyerscough.com/",
+"kind": "site",
+"n": 34,
+"good": 4,
+"last": "",
+"ex": [
+"Clean Power",
+"These People Are Our Kinship Pavilion",
+"Shout",
+"A Good Night's Sleep",
+"Alegra",
+"Pilton Palais"
+]
+},
+{
+"id": "big-designs-in-air",
+"name": "Designs in Air",
+"country": "GB",
+"url": "https://www.designsinair.com/",
+"kind": "gallery",
+"n": 8,
+"good": 4,
+"last": "",
+"ex": [
+"Inflatable monster - Grollop - Manchester Monsters, UK - Cit",
+"Inflatable monster - Nosey Bonk Head and Hands - Visit Black",
+"Inflatable tentacles - Manchester",
+"Bespoke inflatable art for hire and commission",
+"Monster themed inflatables",
+"Custom made inflatable commissions"
+]
+},
+{
+"id": "big-parer-studio",
+"name": "Parer Studio",
+"country": "AU",
+"url": "https://www.parerstudio.com/",
+"kind": "gallery",
+"n": 49,
+"good": 8,
+"last": "",
+"ex": [
+"Parer Studio - Tasmania Australia",
+"Parer Studio - Tasmania Australia",
+"Parer Studio - Tasmania Australia",
+"Parer Studio - Tasmania Australia",
+"Parer Studio - Tasmania Australia",
+"Parer Studio - Tasmania Australia"
+]
+},
+{
+"id": "big-cyril-lancelin",
+"name": "Cyril Lancelin",
+"country": "FR",
+"url": "https://www.townandconcrete.com/",
+"kind": "site",
+"n": 22,
+"good": 2,
+"last": "",
+"ex": [
+"\"Dreams Unboxed\" is open at Taikoo Li Sanlitun in Beijing!",
+"\"Pyramid Hexflake\" at Claremont Quarter, in Perth, Australia",
+"Cyril Lancelin nominated at \"La Nuit des Selfmade\" by The Ne",
+"\"Arch Flower\" at \"Amazing Chaoyang\", 2026 Beijing Chaoyang I",
+"\"The Forest of Endless Circles\" debuts in NYC at Balloon Mus",
+"\"Pyramid Curbs\" at Synergy Art Festival in Amsterdam!"
+]
+},
+{
+"id": "big-snarkitecture",
+"name": "Snarkitecture",
+"country": "US",
+"url": "https://www.snarkitecture.com/",
+"kind": "site",
+"n": 23,
+"good": 6,
+"last": "",
+"ex": [
+"The Playground 2026",
+"One Burger Athens 2025",
+"LSC Gallery 2021",
+"Kith Paris 2021",
+"Sushi Saito Hanare Nanzuka 2020",
+"Center Court 2023"
+]
+},
+{
+"id": "big-poetic-kinetics",
+"name": "Poetic Kinetics",
+"country": "US",
+"url": "https://poetickinetics.com/",
+"kind": "gallery",
+"n": 47,
+"good": 8,
+"last": "",
+"ex": [
+"Liquid Shard floating over Pershing Square in Downtown Los A",
+"Creative Arts & Design Studio | Poetic Kinetics",
+"Upward view of Aspen Light’s multicolored kinetic leaf canop",
+"Off the Beaten Path art installation Green Mountain Falls re",
+"Two vibrant aerial sculptures from the Momentum art installa",
+"Aerial view of Cloud Play by Patrick Shearn of Poetic Kineti"
+]
+},
+{
+"id": "big-teamlab",
+"name": "teamLab",
+"country": "JP",
+"url": "https://www.teamlab.art/",
+"kind": "gallery",
+"n": 19,
+"good": 8,
+"last": "",
+"ex": [
+"メインビジュアル",
+"展示画像",
+"展示画像",
+"展示画像",
+"展示画像",
+"展示画像"
+]
+},
+{
+"id": "big-atelier-sisu",
+"name": "Atelier Sisu",
+"country": "AU",
+"url": "https://www.ateliersisu.com/",
+"kind": "gallery",
+"n": 20,
+"good": 8,
+"last": "",
+"ex": [
+"1Evanescent_MarkusRavik_126.jpg",
+"Screenshot 2023-11-14 at 4.10.37 pm.png",
+"22D392F6-C11D-43E5-8BF9-FFB82B5F0913.JPG",
+"HOME | Atelier Sisu",
+"HOME | Atelier Sisu",
+"HOME | Atelier Sisu"
+]
+},
+{
+"id": "big-zapphaire",
+"name": "Zapphaire",
+"country": "NG",
+"url": "https://www.zapphaireevents.com/",
+"kind": "gallery",
+"n": 28,
+"good": 8,
+"last": "",
+"ex": [
+"First dance under sparklers",
+"Couple at the cake table",
+"Gala ballroom set for dinner",
+"Bride's procession",
+"Themed entrance arch",
+"Bridal party in green"
+]
+},
+{
+"id": "big-banana-split",
+"name": "Banana Split",
+"country": "GB",
+"url": "https://banana-split.com/",
+"kind": "gallery",
+"n": 6,
+"good": 6,
+"last": "",
+"ex": [
+"Home",
+"Home",
+"Home",
+"Home",
+"Home",
+"Home"
+]
+},
+{
+"id": "big-hmr-designs",
+"name": "HMR Designs",
+"country": "US",
+"url": "https://hmrdesigns.com/",
+"kind": "gallery",
+"n": 13,
+"good": 8,
+"last": "",
+"ex": [
+"Lakeside wedding ceremony with white floral aisle arrangemen",
+"Colorful event dance floor with geometric graphics, disco ba",
+"Waterfront wedding ceremony with blue hydrangeas and floral ",
+"Circular event bar with red lighting and large suspended cha",
+"Long dinner table beneath lush overhead yellow florals and h",
+"Luxury tented wedding and event design by Rishi Patel with a"
+]
+},
+{
+"id": "big-kehoe-designs",
+"name": "Kehoe Designs",
+"country": "US",
+"url": "https://kehoedesigns.com/",
+"kind": "site",
+"n": 10,
+"good": 5,
+"last": "",
+"ex": [
+"Portfolio",
+"Weddings",
+"Corporate Events",
+"Bar & Bat Mitzvahs",
+"Social",
+"Experiential & Brand Activation"
+]
+},
+{
+"id": "big-mazarine",
+"name": "Mazarine",
+"country": "FR",
+"url": "https://mazarine.com/en/",
+"kind": "site",
+"n": 60,
+"good": 6,
+"last": "",
+"ex": [
+"LACOSTE - FW26 SHANGHAI",
+"LACOSTE - SS27",
+"GIVENCHY - SS27",
+"RAFAEL PAVAROTTI X IGUATEMI - DINER",
+"CHLOÉ - SS27",
+"COURRÈGES - SS27"
+]
+},
+{
+"id": "big-designboom",
+"name": "designboom",
+"country": "",
+"url": "https://www.designboom.com/tag/set-design/",
+"kind": "site",
+"n": 11,
+"good": 0,
+"last": "",
+"ex": [
+"TOP 10 fashion design moments of 2026",
+"łukasz twarkowski turns theater into a live cinematic specta",
+"dennis vanderbroeck creates settings for the moments that br",
+"how the spectacular set design of alejandro g. iñárritu’s di",
+"james chinlund fills louis vuitton’s louvre runway with hove",
+"bureau betak places geometric white runway within mist-fille"
+]
+},
+{
+"id": "big-the-impression",
+"name": "The Impression",
+"country": "",
+"url": "https://theimpression.com/best-fashion-show-sets-spring-2027/",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"Best Fashion Show Sets of Spring 2027"
+]
+},
+{
+"id": "big-the-impression-2",
+"name": "The Impression",
+"country": "",
+"url": "https://theimpression.com/the-best-runway-sets-of-fall-2026/",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"The Best Runway Sets of Fall 2026"
+]
+},
+{
+"id": "big-the-impression-3",
+"name": "The Impression",
+"country": "",
+"url": "https://theimpression.com/the-best-runway-sets-of-spring-2026/",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"The Best Runway Sets of Spring 2026"
+]
+},
+{
+"id": "big-wallpaper",
+"name": "Wallpaper",
+"country": "",
+"url": "https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-fashion-week-ss-2027",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"Discover the standout runway sets of S/S 2027"
+]
+},
+{
+"id": "big-wallpaper-2",
+"name": "Wallpaper",
+"country": "",
+"url": "https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-aw-2026",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"These are fashion month"
+]
+},
+{
+"id": "big-design-milk",
+"name": "Design Milk",
+"country": "",
+"url": "https://design-milk.com/5-balloon-installations-at-milan-design-week/",
+"kind": "page",
+"n": 1,
+"good": 1,
+"last": "",
+"ex": [
+"5 Balloon Installations at Milan Design Week"
+]
+}
+]
