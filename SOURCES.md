@@ -3,13 +3,14 @@
 > Для бота `balloon-photozone-bot`. Рабочий список - `sources.json` в репозитории, здесь копия для чтения.
 > Российских источников не брать; упор на студии с настоящими работами (решения пользователя 27.12.2026). Цель - 300: Европа 110, Азия 90, США и Канада 40, Латинская Америка 25, Ближний Восток и Африка 20, Австралия и Новая Зеландия 15.
 
-**27.12.2026: рабочих 522 из 661.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
+**27.12.2026: рабочих 569 из 708.** Проверка с серверов GitHub: сайт открывается, есть записи и крупные фото. 
 «Последняя» - дата самой свежей записи, «-» - сайт дат не показывает.
 
-## Студии с настоящими работами (идеи, мир, сравнение) (426)
+## Студии с настоящими работами (идеи, мир, сравнение) (473)
 
 | Страна | Источник | Последняя | Заметка |
 |---|---|---|---|
+| Австралия | [Atelier Sisu](https://www.ateliersisu.com/) | - |  |
 | Австралия | [Balloon Daddy](https://balloondaddy.com.au/) | - |  |
 | Австралия | [Balloon With Flowers](https://balloonwithflowers.com.au/) | - |  |
 | Австралия | [Balloons Galore](https://www.balloonsgalore.net.au/top-5-balloon-decoration-trends-for-events-in-2024/) | 2026-11-04 |  |
@@ -23,6 +24,7 @@
 | Австралия | [Fairytale Balloons](https://www.pinterest.com/fairytaleballoonsau/balloon-garlands/) | - |  |
 | Австралия | [Love Balloon Studio](https://loveballoonstudio.com.au/blog/) | 2026-10-26 |  |
 | Австралия | [Mondo Floral Designs](https://www.mondofloraldesigns.com.au/) | - |  |
+| Австралия | [Parer Studio](https://www.parerstudio.com/) | - |  |
 | Австралия | [Pink and Ivory](https://www.pinkandivory.com/) | - |  |
 | Австралия | [Print Candy](https://www.printcandy.com.au/balloons-and-party-styling) | - |  |
 | Австралия | [The Balloon Stylist](https://theballoonstylist.com.au/portfolio-item/childrens-birthdays-balloons/) | - |  |
@@ -33,6 +35,7 @@
 | Бельгия | [Art Ballon](https://www.artballon.be/nos-creations/) | - |  |
 | Бельгия | [BallonBallon](https://pro.ballonballon.com/nl/decorations-sur-mesure) | - |  |
 | Бельгия | [Mossieur Ballon](https://www.mossieur-ballon.com/en/photos/archives) | - |  |
+| Бельгия | [Villa Eugénie](https://www.villaeugenie.com/) | - |  |
 | Бельгия | [Wowparty](https://www.wowparty.be/portfolio/) | - |  |
 | Болгария | [BubbleLand](https://bubbleland.bg/ukrasa-za-rozhden-den-sofia/) | - |  |
 | Болгария | [Chateau Balon](https://chateaubalon.bg/produkt-etiket/organic_arches/) | - |  |
@@ -56,6 +59,7 @@
 | Великобритания | [Balloonsie](https://www.addtoevent.co.uk/suppliers/balloonsie) | - |  |
 | Великобритания | [Bam Bam Balloons](https://www.bambamballoons.co.uk/) | - |  |
 | Великобритания | [Bam Bam Balloons](https://www.pinterest.com/bambamballoons/) | - |  |
+| Великобритания | [Banana Split](https://banana-split.com/) | - |  |
 | Великобритания | [Bears N Blooms](https://www.addtoevent.co.uk/suppliers/bears-n-blooms) | - |  |
 | Великобритания | [Becca's Blooms and Balloons](https://www.addtoevent.co.uk/suppliers/beccas-blooms-and-balloons) | - |  |
 | Великобритания | [Belle and Blokes Events](https://www.addtoevent.co.uk/suppliers/belle-and-blokes-events) | - |  |
@@ -63,10 +67,12 @@
 | Великобритания | [Bubble Events](https://www.addtoevent.co.uk/suppliers/bubble-events) | - |  |
 | Великобритания | [Buggaballoons](https://www.addtoevent.co.uk/suppliers/buggaballoons) | - |  |
 | Великобритания | [Bunny Rose Balloons](https://www.addtoevent.co.uk/suppliers/bunny-rose-balloons) | - |  |
+| Великобритания | [Camille Walala](https://www.camillewalala.com/projects) | - |  |
 | Великобритания | [Claire's Floral and Balloon Designs](https://clairesfloralandballoondesigns.co.uk/gallery/) | - |  |
 | Великобритания | [Confetti Events](https://www.addtoevent.co.uk/suppliers/confetti-events) | - |  |
 | Великобритания | [Creative Decorations](https://www.addtoevent.co.uk/suppliers/creative-decorations) | - |  |
 | Великобритания | [Curated Moments Northants](https://www.addtoevent.co.uk/suppliers/curated-moments-northants) | - |  |
+| Великобритания | [Designs in Air](https://www.designsinair.com/) | - |  |
 | Великобритания | [Dita Rosted](https://www.ditarosted.co.uk/decor-styling-prop-box) | - |  |
 | Великобритания | [Ellabelle Decor](https://www.addtoevent.co.uk/suppliers/ellabelle-decor) | - |  |
 | Великобритания | [Evented by Mish](https://www.addtoevent.co.uk/suppliers/evented-by-mish) | - |  |
@@ -81,7 +87,9 @@
 | Великобритания | [London Balloons](https://www.londonballoons.net/balloon-gallery/) | - |  |
 | Великобритания | [Megs Event Decor](https://www.addtoevent.co.uk/suppliers/megseventdecor) | - |  |
 | Великобритания | [Midlands Flower Wall](https://midlandsflowerwallco.co.uk/flower-wall-hire/) | - |  |
+| Великобритания | [Millington Associates](https://www.millingtonassociates.com/) | - |  |
 | Великобритания | [Moments Like This Events](https://www.addtoevent.co.uk/suppliers/moments-like-this-events) | - |  |
+| Великобритания | [Morag Myerscough](https://www.moragmyerscough.com/) | - |  |
 | Великобритания | [Noble Events](https://www.addtoevent.co.uk/suppliers/noble-events) | - |  |
 | Великобритания | [Nuts About Events](https://www.addtoevent.co.uk/suppliers/nuts-about-events) | - |  |
 | Великобритания | [Oh So Bonnie](https://www.addtoevent.co.uk/suppliers/oh-so-bonnie) | - |  |
@@ -90,17 +98,23 @@
 | Великобритания | [Paul's Events and Decor](https://www.addtoevent.co.uk/suppliers/pauls-events-and-decor) | - |  |
 | Великобритания | [Pop & Present](https://www.addtoevent.co.uk/suppliers/pop-present-balloons-events) | - |  |
 | Великобритания | [Pop Party Balloons](https://www.addtoevent.co.uk/suppliers/pop-party-balloons) | - |  |
+| Великобритания | [Prop Studios](https://propstudios.co.uk/) | - |  |
+| Великобритания | [Rebecca Louise Law](https://www.rebeccalouiselaw.com/installations) | - |  |
 | Великобритания | [Shenanigans](https://www.shenanigans.events/) | - |  |
 | Великобритания | [Simon Lycett](https://www.simonlycett.co.uk/gallery) | - |  |
 | Великобритания | [Snapped and Styled Events](https://www.addtoevent.co.uk/suppliers/snapped-and-styled-events) | - |  |
 | Великобритания | [Soft Play Celebrations & Balloons](https://www.addtoevent.co.uk/suppliers/soft-play-celebrations-balloons) | - |  |
 | Великобритания | [Sparkle Events UK](https://www.addtoevent.co.uk/suppliers/sparkle-events-uk) | - |  |
+| Великобритания | [Steve Messam](https://www.stevemessam.co.uk/) | - |  |
+| Великобритания | [Studio Boum](https://www.studioboum.com/en/projects) | - |  |
+| Великобритания | [StudioXAG](https://studioxag.com/work/) | - |  |
 | Великобритания | [TDEE Events](https://www.addtoevent.co.uk/suppliers/tdee-events-rentals) | - |  |
 | Великобритания | [The Backdrop Boutique](https://www.thebackdropboutique.co.uk/) | - |  |
 | Великобритания | [The Picture Perfect Party Co](https://www.addtoevent.co.uk/suppliers/the-picture-perfect-party-co) | - |  |
 | Великобритания | [Tricky the Twister](https://www.trickythetwister.co.uk/decor) | - |  |
 | Великобритания | [Ultimate Balloon](https://ultimateballoon.co.uk/blog/) | 2026-10-19 |  |
 | Великобритания | [Ultimate Balloon](https://www.pinterest.com/ultimateballoon/) | - |  |
+| Великобритания | [Veevers Carter](https://veeverscarter.co.uk/weddings) | - |  |
 | Великобритания | [Wild About Events](https://www.addtoevent.co.uk/suppliers/wild-about-events) | - |  |
 | Великобритания | [Wild About Events](https://www.pinterest.com/wildaboutevents/) | - |  |
 | Великобритания | [balloon.co.uk](https://balloon.co.uk/archive/) | - |  |
@@ -159,9 +173,11 @@
 | Испания | [Globosymas](https://globosymas.com/) | - |  |
 | Испания | [Mi Fiesta Guay](https://mifiestaguay.com/eventos-corporativos-o-empresas-en-madrid/) | - |  |
 | Испания | [Miss Globos](https://missglobos.com/) | - |  |
+| Испания | [Penique Productions](https://www.peniqueproductions.com/) | - |  |
 | Испания | [Tabatha](https://www.tabathadecoratufiesta.com/decoracion-con-globos-pv/) | - |  |
 | Испания | [Tabatha](https://www.pinterest.com/tabathadecoratufiesta/decoraci%C3%B3n-con-globos/) | - |  |
 | Испания | [Yolanda Coronado](https://yolandacoronado.com/) | - |  |
+| Италия | [Balich Wonder Studio](https://www.balichwonderstudio.com/en/works/) | - |  |
 | Италия | [Balloon & Events](https://www.balloonevents.it/) | - |  |
 | Италия | [Balloon Artist Italia](http://www.balloonartist.it/portfolio.php?gallery=Compleanni) | - |  |
 | Италия | [Balloon Siena](https://www.balloonsiena.it/portfolio/) | - |  |
@@ -244,10 +260,13 @@
 | Мексика | [Balloonica](https://www.balloonica.mx/eventos-sociales) | - |  |
 | Мексика | [DECORAzón a tu evento](https://www.decorazonatuevento.com/) | - |  |
 | Мексика | [Monyur](https://monyur.com/decoracion-con-globos/) | - |  |
+| Нигерия | [Zapphaire](https://www.zapphaireevents.com/) | - |  |
 | Нидерланды | [Ballondecoratie Tilburg](https://ballondecoratietilburg.nl/portfolio/) | - |  |
 | Нидерланды | [Ballonnendecoratie](https://www.ballonnendecoratie.nl/) | - |  |
 | Нидерланды | [De Ballonnenkoning](https://deballonnenkoning.nl/ballondecoratie/organic-ballondecoratie/) | - |  |
+| Нидерланды | [Noa Verhofstad](https://www.noaverhofstad.com/) | - |  |
 | Нидерланды | [Out of Thin Air](https://outofthinair.nl/portfolio/) | - |  |
+| Нидерланды | [Random Studio](https://random.studio/projects) | - |  |
 | Нидерланды | [The Art of Balloons](https://theartofballoons.nl/blog/) | - |  |
 | Нидерланды | [Thema Event](https://www.pinterest.com/themaevent/) | - |  |
 | Нидерланды | [Your Balloons](https://www.yourballoons.nl/) | - |  |
@@ -259,6 +278,7 @@
 | ОАЭ | [Balloons UAE](https://balloonsuae.com/past-projects/) | - |  |
 | ОАЭ | [Carousel](https://carousel.ae/wedding-portfolio/) | 2019-09-07 |  |
 | ОАЭ | [Cheeky Monkeys](https://cheekymonkeysuae.com/birthday-parties) | - |  |
+| ОАЭ | [Designlab Experience](https://www.designlabexperience.com/) | - |  |
 | ОАЭ | [EventChic Designs](https://www.eventchicdesigns.com/weddings) | - |  |
 | Польша | [Balon Art](https://www.balon-art.pl/) | - |  |
 | Польша | [Balonowe Dekoracje](https://balonowedekoracje.pl/portfolio/) | - |  |
@@ -304,6 +324,7 @@
 | США | [Balloons by Liliia](https://balloonsbyliliia.com/balloon-decoration-ideas-2027.html) | - |  |
 | США | [Balloons by Tommy](https://www.balloonsbytommy.com/corporate.htm) | - |  |
 | США | [Balloons by Tommy](https://www.pinterest.com/balloonsbytommy/) | - |  |
+| США | [BizBash](https://www.bizbash.com/event-design) | - |  |
 | США | [Bola Balloon](https://www.pinterest.com/bolaballoonpinterest/balloon-garlands/) | - |  |
 | США | [Brooklyn Balloon Company](https://www.brooklynballooncompany.com/) | - |  |
 | США | [Bucks Balloons](https://www.bucksballoons.com/balloon-arches) | - |  |
@@ -314,10 +335,14 @@
 | США | [Creative Balloons by Cathy](https://www.creativeballoonsbycathy.com/) | - |  |
 | США | [David Stark](https://davidstarkdesign.com/personal-celebrations/) | - |  |
 | США | [David Tutera](https://www.davidtutera.com/gallery) | - |  |
+| США | [Don de L'Amour](https://www.dondelamour.com/projects) | - |  |
 | США | [Emi Rose Events](https://emiroseevents.com/portfolio/) | - |  |
 | США | [Event Accents](https://eventaccentsco.com/corporate-balloons-gallery/) | - |  |
 | США | [Fantasy Balloon Studio](https://fantasyballoonstudio.com/blog/) | 2026-12-25 |  |
+| США | [HMR Designs](https://hmrdesigns.com/) | - |  |
 | США | [Jove Meyer](https://jovemeyer.com/journal) | - |  |
+| США | [Kehoe Designs](https://kehoedesigns.com/) | - |  |
+| США | [Lewis Miller Design](https://www.lewismillerdesign.com/events) | - |  |
 | США | [Lush Balloons](https://www.lushballoons.com/collections/balloon-arch) | - |  |
 | США | [Mindy Weiss](https://mindyweiss.com/gallery/mindy-weiss-weddings-events/) | - |  |
 | США | [North Shore Balloon Decor](https://www.pinterest.com/northshoreballoondecor/) | - |  |
@@ -328,8 +353,11 @@
 | США | [Partistry Balloons](https://partistryballoons.com/blog/) | 2026-11-30 |  |
 | США | [Partistry Balloons](https://www.pinterest.com/partistryevents/) | - |  |
 | США | [Party Perks](https://partyperksstl.com/blog/) | 2026-12-11 |  |
+| США | [Poetic Kinetics](https://poetickinetics.com/) | - |  |
 | США | [Preston Bailey](https://prestonbailey.com/gallery/ceremonies/) | - |  |
 | США | [Rafanelli Events](https://www.rafanellievents.com/portfolio/) | 2024-07-01 |  |
+| США | [Raúl Àvila](https://raulavilainc.com/portfolio/) | - |  |
+| США | [Snarkitecture](https://www.snarkitecture.com/) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.tabithasballoonbar.com/our-work) | - |  |
 | США | [Tabitha's Balloon Bar](https://www.pinterest.com/tabithasballoonbar/) | - |  |
 | США | [The Art of the Party](https://www.theartoftheparty.com/balloon-gallery) | - |  |
@@ -338,11 +366,14 @@
 | США | [The Brat Shack](https://thebratshack.com/gallery/) | - |  |
 | США | [Turquoise Sky Events](https://turquoiseskyevents.com/exhibition-stand-design/) | - |  |
 | США | [Vibe Balloons](https://vibeballoons.com/blog) | - |  |
+| США | [Wade and Leta](https://wadeandleta.com/works) | - |  |
 | Сербия | [Balloons Event](https://www.dekoracijabalonima.com/asimetricni-baloni) | - |  |
 | Сингапур | [Artsy Balloons](https://artsyballoons.com/) | 2026-12-25 |  |
 | Сингапур | [Bucket Full of Roses](https://bucketfullofroses.com/portfolio/) | 2026-12-21 |  |
+| Сингапур | [Dezign Format](https://www.dezignformat.com/) | - |  |
 | Сингапур | [Fiore Dorato](https://fioredorato.com.sg/pages/weddings) | - |  |
 | Сингапур | [Floral Rhapsody](https://floralrhapsody.squarespace.com/venue-styling) | - |  |
+| Сингапур | [Kingsmen](https://www.kingsmen-int.com/) | - |  |
 | Сингапур | [That Balloons](https://www.thatballoons.com/party-balloon-decorations-in-singapore-2026/) | 2026-12-29 |  |
 | Сингапур | [The Wedding Props](https://theweddingprops.sg/services/wedding-arch/) | - |  |
 | Словакия | [Balonovy sen](https://balonovysen.sk/dekoracia/dospela-oslava-balonova-vyzdoba/) | - |  |
@@ -368,16 +399,22 @@
 | Филиппины | [Khim Cruz](https://www.khimcruz.com/weddings/) | - |  |
 | Финляндия | [Pallopiste](https://www.pinterest.com/pallopiste/) | - |  |
 | Франция | [Arche de Ballons IDF](https://www.arche-de-ballons.fr/) | - |  |
+| Франция | [Auditoire](https://www.auditoire.com/) | - |  |
 | Франция | [Balloon Event](https://www.balloonevent.fr/portfolio_page/scenographie/) | - |  |
 | Франция | [Coquelicot BallOons](https://www.coquelicot-balloons.fr/decoration-ballons/centres/) | - |  |
+| Франция | [Cyril Lancelin](https://www.townandconcrete.com/) | - |  |
 | Франция | [Dreaming Factory](https://www.pinterest.com/dreamingfactory/organic-balloons-by-dreamingfactory/) | - |  |
 | Франция | [Déco Concept](https://www.deco-concept.fr/pages/decoration-ballon-organique.html) | - |  |
 | Франция | [Décoration Ballons](https://www.decorationballons.fr/galerie-%C3%A0-th%C3%A8mes/) | - |  |
 | Франция | [Florésie](https://www.floresie.com/wedding) | - |  |
 | Франция | [Jakalila](https://jakalila.fr/arches-decors-en-ballons/) | - |  |
+| Франция | [Marianne Guedin](https://www.guedin.paris/) | - |  |
+| Франция | [Marianne Guély](https://marianne-guely.com/) | - |  |
+| Франция | [Mazarine](https://mazarine.com/en/) | - |  |
 | Франция | [My Happy Company](https://my-happy-company.com/organisateurevenementsvannes/decorateurevenement) | - |  |
 | Франция | [My Light Paris](https://mylightparis.com/backdrops-neons-photocall/) | - |  |
 | Франция | [Pic Event](https://www.pic-event.fr/portfolio/decoration-de-ballons-pour-les-particuliers/) | - |  |
+| Франция | [Superbien](https://www.superbien.studio/case-studies) | - |  |
 | Франция | [Une Fee Enchantee](https://www.unefeeenchantee.fr/about-1) | - |  |
 | Хорватия | [Balon Art Hrvatska](https://balonart.hr/figure-od-balona/) | - |  |
 | Хорватия | [Balon Studio](https://balonstudio.wixsite.com/web-shop/single-post/2015/05/04/balonski-luk-u-obliku-srca) | - |  |
@@ -403,10 +440,13 @@
 | Япония | [Balloon Art Japan](https://www.balloonart-japan.com/blog/) | - |  |
 | Япония | [Balloon Kitchen](https://balloon-kitchen.com/blogs/column) | 2026-10-14 |  |
 | Япония | [Balloon Park Nagoya](https://balloonpark.biz/works/%E3%83%A9%E3%82%A4%E3%83%96%E4%BC%9A%E5%A0%B4%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E8%A3%85%E9%A3%BE/) | - |  |
+| Япония | [Daisy Balloon](https://www.daisyballoon.com/work/) | - |  |
 | Япония | [Dramatic Flowers](https://www.dramaticflowers.jp/service/event2/index.html) | - |  |
+| Япония | [Emmanuelle Moureaux](https://www.emmanuellemoureaux.com/) | - |  |
 | Япония | [Flower Creation Room](https://flowercreationroom.com/works/) | - |  |
 | Япония | [Loved Up Balloons](https://lovedup-balloons.com/case/) | 2026-07-17 |  |
 | Япония | [Loved Up Balloons](https://www.pinterest.com/lovedupballoons/balloon-sculpture-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E8%A3%85%E9%A3%BE/) | - |  |
+| Япония | [teamLab](https://www.teamlab.art/) | - |  |
 | Япония | [バルーン装飾](https://www.pinterest.com/mutsumiterajima/%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3%E8%A3%85%E9%A3%BE/) | - |  |
 | Япония | [装飾バルーン](https://www.pinterest.com/tonakai123123/%E8%A3%85%E9%A3%BE%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3/) | - |  |
 | ? | [Backdrop · GLDragons80](https://www.pinterest.com/GLDragons80/backdrop/) | - |  |
@@ -418,6 +458,7 @@
 | ? | [Balloons · cdambrosiobonil](https://www.pinterest.com/cdambrosiobonil/balloons/) | - |  |
 | ? | [Balloons · laceburlapshop](https://www.pinterest.com/laceburlapshop/balloons/) | - |  |
 | ? | [Decor · alfred3709](https://www.pinterest.com/alfred3709/decor/) | - |  |
+| ? | [Design Milk](https://design-milk.com/5-balloon-installations-at-milan-design-week/) | - |  |
 | ? | [Disco bw gala 2027 · mergit56](https://www.pinterest.com/mergit56/disco-bw-gala-2027/) | - |  |
 | ? | [Dream On Events](https://dreamondesigns.com/portfolio.php) | - |  |
 | ? | [Event decor · ktwinkle](https://www.pinterest.com/ktwinkle/event-decor/) | - |  |
@@ -433,9 +474,15 @@
 | ? | [Party · kelliervandemark](https://www.pinterest.com/kelliervandemark/party/) | - |  |
 | ? | [Photo booth design · jolantabeitane](https://www.pinterest.com/jolantabeitane/photo-booth-design/) | - |  |
 | ? | [Sempertex](https://www.pinterest.com/sempertex/) | - |  |
+| ? | [The Impression](https://theimpression.com/best-fashion-show-sets-spring-2027/) | - |  |
+| ? | [The Impression](https://theimpression.com/the-best-runway-sets-of-fall-2026/) | - |  |
+| ? | [The Impression](https://theimpression.com/the-best-runway-sets-of-spring-2026/) | - |  |
 | ? | [The Lane](https://thelane.com/category/real-weddings/) | 2026-12-18 |  |
+| ? | [Wallpaper](https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-fashion-week-ss-2027) | - |  |
+| ? | [Wallpaper](https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-aw-2026) | - |  |
 | ? | [Wedding arch decor · stephiehh](https://www.pinterest.com/stephiehh/wedding-arch-decor/) | - |  |
 | ? | [Wilhelmina Balloons](https://wilhelminaballoons.com/balloon-garland-ideas-2026/) | 2026-12-23 |  |
+| ? | [designboom](https://www.designboom.com/tag/set-design/) | - |  |
 
 ## Тренды и цвета (25)
 

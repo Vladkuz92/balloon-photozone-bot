@@ -10,7 +10,7 @@ on:
       style:
         description: "Вид поста (check — проверить источники, chatid — узнать номер канала, feedback — настройка отзывов, report — разбор сейчас)"
         type: choice
-        options: [auto, idea, mix, pin, video, trend, news, world, compare, review, holiday, event, check, photos, chatid, feedback, report]
+        options: [auto, idea, mix, big, pin, video, trend, news, world, compare, review, holiday, event, check, photos, chatid, feedback, report]
         default: auto
       dry_run:
         description: "Пробный запуск: в канал НЕ публиковать"
