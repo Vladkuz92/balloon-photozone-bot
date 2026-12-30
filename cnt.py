@@ -1,62 +1,56 @@
-import re,bot,core
+import traceback
+try: exec(open('dbg.py').read())
+except Exception: print('CNT DBG',traceback.format_exc()[-300:])
+import json,re,os,time,bot,core
+from io import BytesIO
+from urllib.parse import urljoin,urlparse
 from concurrent.futures import ThreadPoolExecutor
-U="""https://www.designboom.com/tag/set-design/
-https://www.designboom.com/tag/fashion-show/
-https://www.designboom.com/tag/pop-up/
-https://www.designboom.com/tag/installation/
-https://www.designboom.com/design/
-https://theimpression.com/category/fashion-show-sets/
-https://theimpression.com/
-https://theimpression.com/best-fashion-show-sets-spring-2027/
-https://www.bizbash.com/catering-design/event-design-decor
-https://www.bizbash.com/event-design
-https://frameweb.com/projects
-https://frameweb.com/article
-https://design-milk.com/tag/installation/
-https://design-milk.com/
-https://retaildesignblog.net/
-https://retaildesignblog.net/category/window-display/
-https://www.thebwd.com/
-https://worldbranddesign.com/
-https://www.yatzer.com/
-https://www.yatzer.com/tags/installation
-https://wedvibes.media/
-https://weddedwonderland.com/
-https://aeworld.com/
-https://www.archdaily.com/tag/installation
-https://www.archdaily.com/tag/pop-up
-https://www.wallpaper.com/tag/fashion-shows
-https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-fashion-week-ss-2027
-https://www.thisiscolossal.com/tags/flowers/
-https://mymodernmet.com/category/installation/
-https://www.salonemilano.it/en/articles
-https://www.bureaubetak.com/
-https://www.prodject.com/
-https://spaconandx.com/
-https://mazarine.com/en/
-https://www.earlyhourslondon.com/
-https://edlibby.com/
-https://eventeleven.com/
-https://www.kmevents.com/
-https://azumamakoto.com/
-https://www.harlequin-design.com/""".split()
-def f(u):
-    try: r=bot.get(u)
-    except Exception as e: return u,"!"+str(e)[:60]
-    p=r.text;fd=re.findall(r"(?is)<link\b[^>]+application/(?:rss|atom)\+xml[^>]*>",p)
-    o=[]
-    for t in fd[:3]:
-        h=re.search(r'href=["\']([^"\']+)',t).group(1)
-        try:o.append((h[:70],len(bot.feed_items(bot.get(bot.urljoin(r.url,h)).content))))
-        except Exception as e:o.append((h[:70],str(e)[:30]))
-    try: it=bot.collect(dict(id="x",name="x",country="",country_name="",section="trend",kind="site",url=u,world=True))
-    except Exception as e: it=[];o.append(str(e)[:50])
-    src=dict(kind="site",section="trend",name="x",url=u)
-    ph=[]
-    for i in it[:3]:
-        try: ph.append(len(bot.fetch_photos(bot.load_page(i,src)[1],[],limit=9,tries=20)))
-        except Exception as e: ph.append(str(e)[:20])
-    links=len(re.findall(r"<a\b[^>]+href",p))
-    return u,r.url if r.url!=u else "",len(p),"links",links,"feeds",o,"items",len(it),"photos",ph,[(i["title"][:30],i["date"][5:]) for i in it[:3]],"" if len(it)>3 else [bot.urlparse(x).path[:50] for x in re.findall(r'<a\b[^>]+href=["\']([^"\'#]+)',p)[25:33]]
-with ThreadPoolExecutor(8) as p:
-    for x in p.map(f,U): print("CNT",*x)
+from PIL import Image,ImageDraw
+rows=[l.strip().split("|",3) for l in open("big2.txt") if l.count("|")==3]
+IDX=re.compile(r"/(works?|projects?|portfolio|cases?|case-studies|our-work|realisations|gallery|galleries|events|installations|achievements|weddings|exhibitions|selected-work)/?$",re.I)
+def idxs(url):
+    try: page=bot.get(url).text
+    except Exception: return []
+    h=(urlparse(url).hostname or "").replace("www.","")
+    L=[urljoin(url,x) for x in re.findall(r'href=["\']([^"\'#?]+)',page)]
+    return list(dict.fromkeys(x for x in L if h in (urlparse(x).hostname or "") and IDX.search(urlparse(x).path)))[:3]
+def one(r):
+    t,c,n,u=r;best=None;err=""
+    for url in [u]+(idxs(u) if t=="S" else []):
+        for kind in ("site","gallery") if t=="S" else ("site",):
+            src=dict(id=n,name=n,country=c,country_name=c,section="trend" if t=="M" else "idea",kind=kind,url=url,world=True)
+            try: items=bot.collect(src)
+            except Exception as e: err=err or str(e)[:70];continue
+            items=[i for i in items if core.normalize_link(i["link"])!=core.normalize_link(url)]
+            shots=[];good=0;ex=[]
+            if kind=="gallery":
+                for it in items[:24]:
+                    try: s=bot.fetch_photos(bot.load_page(it,src)[1],[p[2] for p in shots],limit=1,tries=2)
+                    except Exception: s=[]
+                    shots+=s
+                    if len(shots)>=8: break
+                score=len(shots)/2;good=len(shots)
+            else:
+                for it in sorted(items,key=lambda i:i["date"],reverse=True)[:5]:
+                    try: s=bot.fetch_photos(bot.load_page(it,src)[1],[p[2] for p in shots],limit=6,tries=16)
+                    except Exception: s=[]
+                    if len(s)>=3: good+=1
+                    shots+=s[:2];ex.append(it["title"][:45])
+                score=good*2
+            if score and (not best or score>best["score"]):
+                best=dict(name=n,country=c,url=url,kind=kind,n=len(items),good=good,score=score,ex=ex,t=t,last=max([i["date"] for i in items] or [""]),shots=shots[:8])
+    return r,best,err
+with ThreadPoolExecutor(10) as p: R=list(p.map(one,rows))
+os.makedirs("preview",exist_ok=True);ok=[b for _,b,_ in R if b]
+for r,b,e in R:
+    if not b: print("CNT НЕТ",r[2],e)
+for k in range(0,len(ok),8):
+    S=Image.new("RGB",(1520,1320),"white");d=ImageDraw.Draw(S)
+    for j,b in enumerate(ok[k:k+8]):
+        d.text((4,j*165+1),f"{k+j}. [{b['country']}] {b['name']} | {b['url'][:80]} | {b['kind']} n{b['n']} good{b['good']} {b['last']}".encode("latin1","replace").decode("latin1"),fill="black")
+        for m,s in enumerate(b["shots"]):
+            im=Image.open(BytesIO(s[1]));im.thumbnail((186,143));S.paste(im,(m*190,j*165+17))
+    S.save(f"preview/s{k//8:02d}.jpg",quality=80)
+for b in ok: del b["shots"]
+json.dump(ok,open("preview/found.json","w"),ensure_ascii=False,indent=0);open("preview/post.txt","w").write("x")
+print("CNT годных",len(ok),"из",len(rows))
