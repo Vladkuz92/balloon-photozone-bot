@@ -1,0 +1,112 @@
+M||designboom: декорации|https://www.designboom.com/tag/set-design/
+M||designboom: инсталляции|https://www.designboom.com/tag/art-installation/
+M|GB|Wallpaper: показы|https://www.wallpaper.com/tag/fashion-week
+M|GB|Wallpaper: мода|https://www.wallpaper.com/fashion-beauty
+M|US|The Impression|https://theimpression.com/category/fashion-show-sets/
+M|US|The Impression 2|https://theimpression.com/tag/set-design/
+M|US|BizBash|https://www.bizbash.com/catering-design/event-design-decor
+M|US|BizBash 2|https://www.bizbash.com/event-design
+M|US|BizBash опыт|https://www.bizbash.com/production-strategy/experiential-marketing-activations-sponsorships
+M|NL|Frame|https://frameweb.com/projects
+M|NL|Frame 2|https://frameweb.com/set-design
+M|US|Design Milk|https://design-milk.com/tag/installation/
+M|US|Design Milk 2|https://design-milk.com/category/art/
+M||Retail Design Blog|https://retaildesignblog.net/category/pop-up/
+M||Retail Design Blog 2|https://retaildesignblog.net/tag/pop-up/
+M||Retail Design Blog витрины|https://retaildesignblog.net/category/window-display/
+M||Best Window Displays|https://www.thebwd.com/
+M||World Brand Design|https://worldbranddesign.com/
+M|US|Trend Hunter поп-ап|https://www.trendhunter.com/pop-up
+M|US|Hypebeast инсталляции|https://hypebeast.com/tags/installation
+M|US|Hypebae|https://hypebae.com/tags/pop-up
+M|US|VMSD|https://vmsd.com/category/windows/
+M|US|Design:retail|https://www.retailtouchpoints.com/topics/store-design
+M|US|Event Marketer|https://www.eventmarketer.com/topic/experiential/
+M|IT|Salone del Mobile|https://www.salonemilano.it/en/articles
+M||ArchDaily инсталляции|https://www.archdaily.com/search/projects/categories/installations-and-structures
+M||Divisare|https://divisare.com/
+M||Yatzer|https://www.yatzer.com/
+M|US|Wedding Style Magazine|https://www.weddingstylemagazine.com/wedding-ideas/wedding-decor
+M||Wedded Wonderland|https://weddedwonderland.com/
+M||Wedvibes|https://wedvibes.media/
+M||Over The Moon|https://overthemoon.com/
+M||Thursd: инсталляции|https://thursd.com/articles
+M|AE|AE World|https://aeworld.com/
+M|ZA|VISI|https://visi.co.za/
+S|GB|Studio Boum|https://www.studioboum.com/
+S|FR|Bureau Betak|https://www.bureaubetak.com/
+S|BE|Villa Eugénie|https://www.villaeugenie.com/
+S|US|PRODJECT|https://www.prodject.com/
+S|NL|Random Studio|https://random.studio/projects
+S|NL|Random Studio 2|https://random.studio/
+S|US|Playlab|https://playlab.org/
+S|DK|Spacon & X|https://spaconandx.com/
+S|IT|Formafantasma|https://formafantasma.com/work
+S|FR|Mazarine|https://mazarine.com/en/projects
+S|FR|Agence MPV|https://www.agence-mpv.com/
+S|FR|Agence MPV 2|https://agencempv.com/
+S|FR|Marianne Guedin|https://www.guedin.paris/
+S|FR|Paf atelier|https://paf-atelier.com/
+S|FR|Design Aglaé|https://www.aglae.com/
+S|FR|Superbien|https://www.superbien.studio/
+S|FR|Potel et Chabot|https://groupepoteletchabot.com/en/our-expertise/scenography-design-potel-et-chabot
+S|GB|StudioXAG|https://studioxag.com/work/
+S|GB|StudioXAG 2|https://studioxag.com/
+S|GB|Harlequin Design|https://www.harlequin-design.com/
+S|GB|Millington Associates|https://www.millingtonassociates.com/
+S|GB|Prop Studios|https://propstudios.co.uk/
+S|GB|SEEN Studios|https://www.seen-studios.com/
+S|GB|Lucky Fox|https://www.luckyfox.co.uk/
+S|GB|Studio Mya|https://www.studiomya.co.uk/
+S|GB|Blooming Haus|https://bloominghaus.com/corporate-event-flowers
+S|GB|Blooming Haus 2|https://bloominghaus.com/
+S|GB|McQueens Flowers|https://www.mcqueensflowers.com/
+S|GB|Veevers Carter|https://veeverscarter.co.uk/
+S|GB|By Appointment Only Design|https://www.byappointmentonlydesign.com/
+S|GB|Early Hours|https://www.earlyhourslondon.com/
+S|GB|Wild at Heart|https://wildatheart.com/pages/events
+S|GB|Wildabout|https://wildabout.london/
+S|GB|Rebecca Louise Law|https://www.rebeccalouiselaw.com/
+S|GB|Steve Messam|https://www.stevemessam.co.uk/
+S|GB|Bompas & Parr|https://bompasandparr.com/work/
+S|US|Don de L'Amour|https://dondelamour.com/
+S|US|Floratorium|https://www.floratorium.com/
+S|US|Lewis Miller Design|https://www.lewismillerdesign.com/
+S|US|Raúl Àvila|https://www.raulavilainc.com/
+S|US|Van Wyck|https://www.vanwyck.net/
+S|US|Ed Libby|https://edlibby.com/
+S|US|Event Eleven|https://eventeleven.com/
+S|US|Remi + Gold|https://remiandgold.com/
+S|US|Airigami|https://airigami.com/
+S|US|Geronimo|https://geronimoballoons.com/
+S|US|Jason Hackenwerth|https://www.jasonhackenwerth.com/
+S|JP|Daisy Balloon|https://www.daisyballoon.com/
+S|JP|Azuma Makoto|https://azumamakoto.com/
+S|JP|Emmanuelle Moureaux|https://www.emmanuellemoureaux.com/
+S|JP|Nomura|https://www.nomurakougei.co.jp/en/achievements/
+S|SG|Dezign Format|https://www.dezignformat.com/
+S|SG|I_Possible|https://www.i-possible.sg/
+S|SG|Wondrous Light|https://www.kingsmen-int.com/
+S|HK|Auditoire Asia|https://www.auditoire.com/
+S|IN|Abhinav Bhagat|https://www.abhinavbhagatevents.com/
+S|IN|Altair|https://www.altairdecor.com/
+S|IN|Rani Pink|https://www.ranipink.com/
+S|AE|Designlab Experience|https://www.designlabexperience.com/
+S|AE|Goshá|https://gosha.ae/
+S|LB|Le Mariage|https://www.lemariage.me/
+S|AE|Naya Studio|https://www.nayastudio.com/
+S|AU|Stem Design|https://stemdesign.com.au/large-scale-installations-florals
+S|AU|Decorative Events|https://www.decorative.com.au/
+S|AU|Mr Cook|https://www.mrcook.com.au/
+S|AU|Glasshaus|https://www.glasshaus.com.au/
+S|AU|Eness|https://www.eness.com/projects
+S|IT|Sara Ricciardi|https://www.sararicciardi.org/
+S|IT|Sugokuii|https://www.sugokuiievents.com/
+S|IT|Balich Wonder Studio|https://www.balichwonderstudio.com/en/works/
+S|ES|Quintín? Penique|https://www.peniqueproductions.com/
+S|BR|Vic Meirelles|https://www.vicmeirelles.com.br/
+S|PL|Kwiaty Balloon|https://www.kwiatyimiut.pl/
+S|DE|Studio Mary Lennox|https://www.marylennox.de/
+S|TR|KM Events|https://www.kmevents.com/
+S|CA|Rachel A. Clingen|https://www.rachelaclingen.com/
+S|KR|Dadaocheng|https://www.gentlemonster.com/int/en/stories
