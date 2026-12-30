@@ -3,10 +3,10 @@ os.environ["POST_STYLE"]="idea";os.environ["DRY_RUN"]="true"
 import bot,core,shutil
 S=[s for s in json.load(open("sources.json")) if s["active"]];lib=json.load(open("library.json"));st=json.load(open("posted.json"))
 lib.setdefault("crawled",{})
-bot.crawl(S,lib,ids=[s["id"] for s in S if s["section"] in("trend","news","event")])
+bot.crawl(S,lib,ids=[s["id"] for s in S if s["section"]=="nope"])
 by={s["id"]:s for s in S}
 os.makedirs("preview",exist_ok=True);log=[]
-ORD=os.environ.get("STY","trend").split(",")
+ORD=os.environ.get("STY","pin,idea,world").split(",")
 for n in ORD:
     pool=bot.candidates(n,by,lib,st);print("CNT",n,"материалов",len(pool))
     if n in("news","trend"):
