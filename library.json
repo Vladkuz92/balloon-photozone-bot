@@ -131070,121 +131070,121 @@
   },
   "missaopossivel": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 40,
    "error": ""
   },
   "fasoulides": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 27,
    "error": ""
   },
   "lufiverzum": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 60,
    "error": ""
   },
   "parade": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 48,
    "error": ""
   },
   "3dpartycenter": {
-   "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
-   "found": 39,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-30T16:31:28+02:00",
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='3dpartycenter.hu', port=443): Max retries exceeded with url: /referenciaink/ (Caused by NameResolutionError(\"HTTPSConnection(host='3dp"
   },
   "ballongverkstan": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 60,
    "error": ""
   },
   "creativecelebrations": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 38,
    "error": ""
   },
   "artmagine": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 60,
    "error": ""
   },
   "izmirorganizasyon": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 26,
    "error": ""
   },
   "cheekymonkeysuae": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 41,
    "error": ""
   },
   "makinmemories": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 29,
    "error": ""
   },
   "floatsociety": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 14,
    "error": ""
   },
   "theballoonstylist": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 21,
    "error": ""
   },
   "balloondaddy": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 15,
    "error": ""
   },
   "biglightletters": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 49,
    "error": ""
   },
   "blowoutballoons": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 19,
    "error": ""
   },
   "printcandy": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 60,
    "error": ""
   },
   "balloonartisan": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 55,
    "error": ""
   },
   "balloonpark": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 25,
    "error": ""
   },
   "monyur": {
    "fails": 0,
-   "at": "2026-12-29T17:16:48+02:00",
+   "at": "2026-12-30T16:31:28+02:00",
    "found": 60,
    "error": ""
   },
@@ -133412,7 +133412,10 @@
   "https://oneballoon.co.kr/#8ad874cc6e",
   "https://oneballoon.co.kr/#ba1acd4214",
   "https://oneballoon.co.kr/#ec233b9b82",
-  "https://oneballoon.co.kr/#8d77c92742"
+  "https://oneballoon.co.kr/#8d77c92742",
+  "https://www.pinterest.com/pin/e1_afqpshxzmuyhkjtjjtn6kih-burfrkjglzv7arbfxu_hvlx4yk1m",
+  "https://www.pinterest.com/pin/e1_afqpshxzyqcph5ogwqjn8hmnm0ouuq8v_12ex7x_e32yudjvxsug",
+  "https://www.pinterest.com/pin/e1_afqpshzqfak4t0sl_aq2nz1shmnrmnfaf__9zrmtiojucx_v4eyi"
  ],
  "later": {}
 }
