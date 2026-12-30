@@ -23,7 +23,7 @@ def one(src):
         good+=len(s)>=(1 if src["kind"]=="gallery" else 3)
         shots+=s if page else s[:2]
         if len(shots)>=8 and src["kind"]=="gallery": break
-    return src,dict(name=src["name"],country=src["country"],url=src["url"],kind=src["kind"],n=len(items),good=good,last="",ex=[i["title"][:60] for i in its[:6]],shots=shots[:8]),""
+    return src,dict(id=src["id"],name=src["name"],country=src["country"],url=src["url"],kind=src["kind"],n=len(items),good=good,last="",ex=[i["title"][:60] for i in its[:6]],shots=shots[:8]),""
 rows=json.load(open("big_ready.json"))
 with ThreadPoolExecutor(10) as p: R=list(p.map(one,rows))
 for r,x,e in R: print('CNT',r['id'],r['kind'],e or (x['n'],x['good'],x['ex'][:3]))
