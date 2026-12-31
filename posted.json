@@ -1538,6 +1538,40 @@
     241,
     242
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "style": "review",
+   "country": "US",
+   "source": "The Wed",
+   "link": "https://thewed.com/magazine/trend-whimsical-florals",
+   "source_title": "Trend: Whimsical Blooms",
+   "headline": "Архитектурные объемы, чистый монохром и скульптурная органика",
+   "summary": "Итоги месяца: переход от плоских фонов к сквозным порталам, смелый монохром и флористика как самостоятельный арт-объект.",
+   "msg": [
+    243,
+    244
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "style": "review",
+   "country": "FR",
+   "source": "Madame C",
+   "link": "https://www.leblogdemadamec.fr/blog-mariage-lifestyle/destination-wedding-baleares-formentera/",
+   "source_title": "Destination wedding aux Baléares : le mariage de Laure & Erwan à Formentera",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2026-12-31",
+   "style": "review",
+   "country": "DE",
+   "source": "Hochzeitsguide",
+   "link": "https://hochzeitsguide.com/hochzeit-in-orange-monochrome-eleganz/",
+   "source_title": "Hochzeit in Orange – Monochrome Eleganz",
+   "headline": "",
+   "summary": ""
   }
  ],
  "slots": [
@@ -1573,7 +1607,8 @@
   "2026-12-31 15:00",
   "2026-12-31 16:30",
   "2026-12-31 18:00",
-  "2026-12-31 19:15"
+  "2026-12-31 19:15",
+  "2026-12-31 20:30"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -1797,6 +1832,7 @@
   "18376660133226155783",
   "13985929195923634175",
   "9223106084361670409",
-  "18374757312288062532"
+  "18374757312288062532",
+  "9291190949024624280"
  ]
 }

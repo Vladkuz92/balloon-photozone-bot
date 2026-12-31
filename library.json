@@ -141604,6 +141604,15 @@
    "text": "",
    "src": "balloonking",
    "seen": "2026-12-31"
+  },
+  "https://sciankabalonowa.pl/galeria/#e72889e282": {
+   "title": "Galeria - Ścianka Balonowa Warszawa Dekoracje Balonowe Warszawa",
+   "link": "https://sciankabalonowa.pl/galeria/#e72889e282",
+   "date": "",
+   "text": "",
+   "img": "https://sciankabalonowa.pl/wp-content/uploads/2026/01/96ac75cb-object-8our-exprience.png",
+   "src": "sciankabalonowa",
+   "seen": "2026-12-31"
   }
  },
  "crawled": {
@@ -143043,121 +143052,121 @@
   },
   "monyur": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 60,
+   "at": "2026-12-31T20:31:41+02:00",
+   "found": 0,
    "error": ""
   },
   "balloonica": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "weballoonz": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 8,
    "error": ""
   },
   "balloonique": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 44,
    "error": ""
   },
   "sciankabalonowa": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "stroimy": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 40,
    "error": ""
   },
   "panbalon": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 60,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T20:31:41+02:00",
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='panbalon.pl', port=443): Max retries exceeded with url: /galeria/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='panbalon.pl', "
   },
   "studiodb": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "coquelicot-balloons": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "deco-concept": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "pittsballoon": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "dekohamburg": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 14,
    "error": ""
   },
   "ballon-verdreher": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "chrolloballoon": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "partylino": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 41,
+   "at": "2026-12-31T20:31:41+02:00",
+   "found": 0,
    "error": ""
   },
   "bespokeballoons": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 42,
    "error": ""
   },
   "ballooncelebrations": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 29,
    "error": ""
   },
   "balloonsbash": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 22,
    "error": ""
   },
   "decoraevents": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 60,
    "error": ""
   },
   "balloontrix": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T20:31:41+02:00",
    "found": 10,
    "error": ""
   },
