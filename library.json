@@ -141593,7 +141593,7 @@
  "crawled": {
   "vibe-balloons": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 16,
    "error": ""
   },
@@ -141605,7 +141605,7 @@
   },
   "partistry-balloons": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 3,
    "error": ""
   },
@@ -141617,43 +141617,43 @@
   },
   "ultimate-balloon": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 11,
    "error": ""
   },
   "love-balloon-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 11,
    "error": ""
   },
   "kiki-baloniki": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 4,
    "error": ""
   },
   "przeplatane-marzeniami": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 42,
    "error": ""
   },
   "gaudeo": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 36,
    "error": ""
   },
   "aerostudio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 37,
    "error": ""
   },
   "gemar-usa": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 5,
    "error": ""
   },
@@ -141689,19 +141689,19 @@
   },
   "balloons-galore": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 10,
    "error": ""
   },
   "eli-decor": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 37,
    "error": ""
   },
   "moderndeco": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 18,
    "error": ""
   },
@@ -141713,45 +141713,45 @@
   },
   "joy-expressions": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 15,
    "error": ""
   },
   "balloon-sage": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBJU5gNzXfE_goH0gmXo6hQ"
   },
   "balloon-art-by-debbie": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCE3Ot-uHS6VBAX7ahv7vFcQ"
   },
   "inflatedecoratecelebrate": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC-fV71_csohhN34dPJxlRGA"
   },
   "ask-me-for-a-balloon": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBuQCyzSc9BL1qXRY69AqCQ"
   },
   "us-art-balloons": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCrMuUbopqID0jDFKxcGskTg"
   },
   "balloontime": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 15,
-   "error": ""
+   "fails": 1,
+   "at": "2026-12-31T09:01:30+02:00",
+   "found": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUA6-XnD77G5Rlz4r49x2Qg"
   },
   "burton-burton": {
    "fails": 0,
@@ -141773,7 +141773,7 @@
   },
   "world-balloon-festival": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T09:01:30+02:00",
    "found": 1,
    "error": ""
   },
@@ -145549,7 +145549,21 @@
   "https://www.yourballoons.nl/#2d3f149865",
   "https://www.yourballoons.nl/#9ff50bd69b",
   "https://www.yourballoons.nl/#b1514868e5",
-  "https://www.yourballoons.nl/#b973e2e776"
+  "https://www.yourballoons.nl/#b973e2e776",
+  "https://www.vincenzodascanio.it/#886f944bf6",
+  "https://www.vincenzodascanio.it/#a51cc8bb9d",
+  "https://www.vincenzodascanio.it/#da40db510d",
+  "https://www.vincenzodascanio.it/#2ddc93a649",
+  "https://www.vincenzodascanio.it/#eab427cd41",
+  "https://www.vincenzodascanio.it/#29903118e8",
+  "https://www.vincenzodascanio.it/#879ebf78ae",
+  "https://www.vincenzodascanio.it/#4408563991",
+  "https://www.vincenzodascanio.it/#61459677d2",
+  "https://www.vincenzodascanio.it/#a93a782be5",
+  "https://www.vincenzodascanio.it/#e1f524de4e",
+  "https://www.vincenzodascanio.it/#2c4d472a6d",
+  "https://www.vincenzodascanio.it/#c36eda703c",
+  "https://www.vincenzodascanio.it/#6663084242"
  ],
  "later": {}
 }
