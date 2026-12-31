@@ -1457,6 +1457,23 @@
    "source_title": "A gorgeous green boxwood flower wall decorated with balloons to create an extravagant backdrop. #flowerwall #greenflowerwall #flowerwallrental #balloondecor #eventdecor #balloons",
    "headline": "",
    "summary": ""
+  },
+  {
+   "date": "2026-12-31",
+   "style": "world",
+   "country": "GR",
+   "source": "Manfler",
+   "link": "https://manfler.com/portfolio/creamy-odyssey",
+   "source_title": "Creamy Odyssey Dream Art Villa, Crete 2024",
+   "headline": "Парящие арки с мягким преломлением света над водой",
+   "summary": "Неровная зеркальная фактура убирает строгую геометрию и добавляет кадрам объёма, создавая ощущение невесомости.",
+   "msg": [
+    210,
+    211,
+    212,
+    213,
+    214
+   ]
   }
  ],
  "slots": [
@@ -1488,7 +1505,8 @@
   "2026-12-31 09:00",
   "2026-12-31 10:30",
   "2026-12-31 12:00",
-  "2026-12-31 13:30"
+  "2026-12-31 13:30",
+  "2026-12-31 15:00"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -1678,6 +1696,11 @@
   "882272345274937119",
   "608962056238385151",
   "330712219647",
-  "9259543228179283967"
+  "9259543228179283967",
+  "18446462600940027904",
+  "18378077429467512831",
+  "2269814216489697020",
+  "2292120552048037888",
+  "18444615639101059553"
  ]
 }
