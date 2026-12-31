@@ -1572,6 +1572,24 @@
    "source_title": "Hochzeit in Orange – Monochrome Eleganz",
    "headline": "",
    "summary": ""
+  },
+  {
+   "date": "2026-12-31",
+   "style": "idea",
+   "country": "SG",
+   "source": "Artsy Balloons",
+   "link": "https://artsyballoons.com/2026/12/23/world-quality-week-decoration-photo-backdrop-singapore/",
+   "source_title": "World Quality Week Decoration in Singapore: A “Quality: Powering Performance” Photo Backdrop",
+   "headline": "Визуализация абстрактного слогана через образ путешествия",
+   "summary": "Студии Artsy Balloons и Jocelyn Balloons перевели абстрактную идею компании в понятную фотозону через тему путешествия.",
+   "msg": [
+    245,
+    246,
+    247,
+    248,
+    249,
+    250
+   ]
   }
  ],
  "slots": [
@@ -1608,7 +1626,8 @@
   "2026-12-31 16:30",
   "2026-12-31 18:00",
   "2026-12-31 19:15",
-  "2026-12-31 20:30"
+  "2026-12-31 20:30",
+  "2026-12-31 21:30"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -1833,6 +1852,12 @@
   "13985929195923634175",
   "9223106084361670409",
   "18374757312288062532",
-  "9291190949024624280"
+  "9291190949024624280",
+  "244041133135445887",
+  "9304440237599719391",
+  "13871245729525039071",
+  "8592149181599541",
+  "220956613756689641",
+  "1157152361256828926"
  ]
 }
