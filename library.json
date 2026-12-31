@@ -142803,121 +142803,121 @@
   },
   "dublin-balloon-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 48,
    "error": ""
   },
   "air-and-adorn": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 8,
    "error": ""
   },
   "miloore": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 13,
    "error": ""
   },
   "vyzdoba-a-dekoracie": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 36,
    "error": ""
   },
   "balonovy-sen": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 56,
    "error": ""
   },
   "balonovy-svet": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 46,
    "error": ""
   },
   "the-balloon-company": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 13,
    "error": ""
   },
   "youballong": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 16,
    "error": ""
   },
   "ballonkompagniet": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 28,
    "error": ""
   },
   "bows-and-balloons": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 5,
    "error": ""
   },
   "bubbleland": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 6,
    "error": ""
   },
   "chateau-balon": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 6,
    "error": ""
   },
   "event-studio-22": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 60,
    "error": ""
   },
   "joli-spot": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 10,
    "error": ""
   },
   "balon-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 47,
    "error": ""
   },
   "balloons-event": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 13,
    "error": ""
   },
   "kristina-dekoras": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 29,
    "error": ""
   },
   "party-inbox-2": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 29,
    "error": ""
   },
   "balloonartist": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 60,
    "error": ""
   },
   "oficinadefestas": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2026-12-31T18:01:32+02:00",
    "found": 15,
    "error": ""
   },
@@ -145604,5 +145604,7 @@
   "https://www.khimcruz.com/weddings/#8b48c77c58",
   "https://www.khimcruz.com/weddings/#f285abb605"
  ],
- "later": {}
+ "later": {
+  "https://weddingsutra.com/blog/the-2027-indian-wedding-forecast-intimacy-intention-and-quiet-craft": "2027-01-02"
+ }
 }
