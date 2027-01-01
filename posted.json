@@ -1608,6 +1608,96 @@
     255,
     256
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxh8P41DgPRAIZjkcCW0LT6wKx5vgBKFE1kTZ-3QC8fmwl6/",
+   "source_title": "Balloon clouds white gold for grand opening Luxembourg",
+   "headline": "Необычные формы и масштабирование объёмного декора",
+   "summary": "Французская студия Dreaming Factory показывает, как работать с пространством: от гигантских инсталляций под куполом до объемных порталов.",
+   "msg": [
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwuHD_88sy5iJIKR1LhSSTnkhnLR-5K32FHZjoYUCDtWUs8/",
+   "source_title": "Dreaming Factory",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxPD8hZnI6JjlHBXtaP6jQfUguOUpUi0DUGLZ88dKQAj89g/",
+   "source_title": "Dreaming Factory",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwBomGHQFWUXOu_pWHbUm-eQIVJoP48Br4ujVQ87KmzrXxz/",
+   "source_title": "Dreaming Factory",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy_r5DAh3jWN7YKwkCH_WVf_qKXeW-9Cs4UEzZVS02tCbZt/",
+   "source_title": "Organic balloon circle wedding mustard teracota gold pampa grass",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz5pKwBM5q36cqLZv8SkURu_S5OlSs_BtlE99TKNqtiHmWx/",
+   "source_title": "Dreaming Factory",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwm0ssv7bH-bdDUVmJkJSRMYlHknvshqbjl2o16qFW89lZE/",
+   "source_title": "Balloon arch baby shower table",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "pin",
+   "country": "FR",
+   "source": "Dreaming Factory",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxdgOjOx4ZldRQ6upX3e2JXA5fr-lpER-HwGVRZCrw7mEZy/",
+   "source_title": "Dreaming Factory",
+   "headline": "",
+   "summary": ""
   }
  ],
  "slots": [
@@ -1646,7 +1736,8 @@
   "2026-12-31 19:15",
   "2026-12-31 20:30",
   "2026-12-31 21:30",
-  "2027-01-01 09:00"
+  "2027-01-01 09:00",
+  "2027-01-01 10:30"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -1883,6 +1974,14 @@
   "576461014077325311",
   "13564404251032831",
   "18410574520143314944",
-  "4052462572848822272"
+  "4052462572848822272",
+  "1086576262143",
+  "18409616417907808286",
+  "18428027089442699263",
+  "1736726995661750015",
+  "13899452975895605456",
+  "72909780401323777",
+  "4048799831964442878",
+  "69272866455551"
  ]
 }
