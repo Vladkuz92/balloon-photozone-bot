@@ -1949,6 +1949,63 @@
    "msg": [
     301
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "style": "idea",
+   "country": "TR",
+   "source": "Karem Events",
+   "link": "https://www.karemevents.com/#8225bbe36e",
+   "source_title": "İstanbul’daki ilk düğünümüzü muhteşem bir enerji, yüzlerde kocaman gülümsemeler ve unutulmaz bir finalle tamamladık! ✨🌙 Sevgili Naz & Cameron’un “to the moon and back” hayalini gerçeğe dönüştürdüğümüz",
+   "headline": "Один чистый символ вместо сложного задника",
+   "summary": "Пространство строится вокруг одного выразительного объекта: светящейся луны, парящего контура или шаров на воде.",
+   "msg": [
+    302,
+    303,
+    304,
+    305,
+    306
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "style": "idea",
+   "country": "TR",
+   "source": "Karem Events",
+   "link": "https://www.karemevents.com/#4485bf4756",
+   "source_title": "Indian wedding Bodrum Reception Dinner Kempinski Bodrum",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "idea",
+   "country": "TR",
+   "source": "Karem Events",
+   "link": "https://www.karemevents.com/#776cae0e57",
+   "source_title": "Casa Nonna Bodrum Wedding",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "idea",
+   "country": "TR",
+   "source": "Karem Events",
+   "link": "https://www.karemevents.com/#02b39e33e4",
+   "source_title": "Radisson Bodrum Beach Wedding",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-01",
+   "style": "idea",
+   "country": "TR",
+   "source": "Karem Events",
+   "link": "https://www.karemevents.com/#9f562fc004",
+   "source_title": "Longest nights bring the most joyful days, the last day of Mir&Mirai’s wedding weekend was a dream come true. Clouds of flowers by the sea for the ceremony and fairy lights on an eagle’s nest for the ",
+   "headline": "",
+   "summary": ""
   }
  ],
  "slots": [
@@ -1995,7 +2052,8 @@
   "2027-01-01 16:30",
   "2027-01-01 18:00",
   "2027-01-01 19:15",
-  "2027-01-01 20:30"
+  "2027-01-01 20:30",
+  "2027-01-01 21:30"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -2274,6 +2332,11 @@
   "17303006449235836696",
   "4028442916777627648",
   "16204214712479465353",
-  "32709508855955454"
+  "32709508855955454",
+  "12553850001655601184",
+  "1890412336129047744",
+  "2305850757745737727",
+  "88239767551999",
+  "2251554623070994431"
  ]
 }
