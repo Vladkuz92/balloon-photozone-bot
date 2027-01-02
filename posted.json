@@ -2322,6 +2322,74 @@
    "source_title": "backdrop idea for my wedding",
    "headline": "",
    "summary": ""
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#d1bea4bde3",
+   "source_title": "Černo-zlatá balónková instalace na skleněném točitém schodišti",
+   "headline": "Декор как часть архитектуры: работа с лестницами, входами и потолком",
+   "summary": "Подборка масштабных решений, где оформление подстраивается под геометрию площадки и подчеркивает особенности интерьера.",
+   "msg": [
+    335,
+    336,
+    337,
+    338,
+    339,
+    340
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#afc9b1e787",
+   "source_title": "Stříbrný strop s chromovými koulemi",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#2b9fe2e53b",
+   "source_title": "Flank – vstup restaurace",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#1a0f1c4c20",
+   "source_title": "Felite Brno – andělská křídla",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#49a036dac2",
+   "source_title": "Červeno-vínová balónková girlanda na balkonu plesového sálu",
+   "headline": "",
+   "summary": ""
+  },
+  {
+   "date": "2027-01-02",
+   "style": "world",
+   "country": "CZ",
+   "source": "Balonkar",
+   "link": "https://balonkar.cz/balonkove-dekorace-na-akce/#62ad52a175",
+   "source_title": "MONIN – produktová instalace",
+   "headline": "",
+   "summary": ""
   }
  ],
  "slots": [
@@ -2373,7 +2441,8 @@
   "2027-01-02 09:00",
   "2027-01-02 10:30",
   "2027-01-02 12:00",
-  "2027-01-02 13:30"
+  "2027-01-02 13:30",
+  "2027-01-02 15:00"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -2685,6 +2754,12 @@
   "13763000461252754943",
   "1732512430954643213",
   "10552629510143",
-  "8646933395986677502"
+  "8646933395986677502",
+  "296691201911574511",
+  "225019143722629344",
+  "18446462602537310593",
+  "18435486187424005176",
+  "559008749630529536",
+  "18442240328557527040"
  ]
 }
