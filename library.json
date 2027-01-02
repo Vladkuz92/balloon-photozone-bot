@@ -142733,6 +142733,14 @@
    "img": "https://i.pinimg.com/736x/61/90/18/61901858945f5ed512e197e7393c4304.jpg",
    "src": "pin-mix-alfred3709",
    "seen": "2027-01-02"
+  },
+  "https://wadeandleta.com/works/dot-dot-dot": {
+   "title": "DOT, DOT, DOT Exhibition Tokyo, Japan",
+   "link": "https://wadeandleta.com/works/dot-dot-dot",
+   "date": "",
+   "text": "",
+   "src": "big-wade-and-leta",
+   "seen": "2027-01-02"
   }
  },
  "crawled": {
@@ -146452,121 +146460,121 @@
   },
   "big-auditoire": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 19,
    "error": ""
   },
   "big-designlab-experience": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 6,
    "error": ""
   },
   "big-balich-wonder-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 7,
    "error": ""
   },
   "big-penique-productions": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 60,
    "error": ""
   },
   "big-bizbash": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 9,
    "error": ""
   },
   "big-wade-and-leta": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 7,
    "error": ""
   },
   "big-marianne-guely": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 24,
-   "error": ""
+   "fails": 1,
+   "at": "2027-01-02T19:16:26+02:00",
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='marianne-guely.com', port=443): Read timed out. (read timeout=25)"
   },
   "big-noa-verhofstad": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 36,
    "error": ""
   },
   "big-camille-walala": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 31,
    "error": ""
   },
   "big-morag-myerscough": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 34,
    "error": ""
   },
   "big-designs-in-air": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 8,
    "error": ""
   },
   "big-parer-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 49,
    "error": ""
   },
   "big-cyril-lancelin": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 22,
    "error": ""
   },
   "big-snarkitecture": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 23,
    "error": ""
   },
   "big-poetic-kinetics": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 47,
    "error": ""
   },
   "big-teamlab": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 19,
    "error": ""
   },
   "big-atelier-sisu": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 20,
    "error": ""
   },
   "big-zapphaire": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 28,
    "error": ""
   },
   "big-banana-split": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 6,
    "error": ""
   },
   "big-hmr-designs": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T19:16:26+02:00",
    "found": 13,
    "error": ""
   },
@@ -146789,7 +146797,10 @@
   "https://www.pinterest.com/pin/e1_afqpshy8upmqeefkqjwpkoxg5trz30rpzpmho40wrm7imbkl3jnw",
   "https://www.pinterest.com/pin/e1_afqpshxv6vgwiwft9hp1blhihwwqfig-tkvhzynafrvyvusfo1qh",
   "https://www.pinterest.com/pin/e1_afqpshxo5gqholck7opv3ir3hgfypophwrqr7rqfclr1vc9wg6a3",
-  "https://balonkar.cz/balonkove-dekorace-na-akce/#6843c17240"
+  "https://balonkar.cz/balonkove-dekorace-na-akce/#6843c17240",
+  "https://sempertex.com/en/pages/ibc",
+  "https://www.nozzleup.eu",
+  "https://partyworldwide.net/qualatex-sponsors-balloon-arts-convention-italy"
  ],
  "later": {
   "https://thelane.com/florence-tuscany-wedding": "2027-01-03"

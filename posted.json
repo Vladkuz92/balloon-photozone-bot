@@ -2430,6 +2430,19 @@
     355,
     356
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "style": "news",
+   "country": "",
+   "source": "Florint",
+   "link": "https://florint.org/news/hello-amaryllis-festive-challenge-2026",
+   "source_title": "07-December-2026 Hello Amaryllis Festive Challenge 2026 The Hello Amaryllis Challenge is back for 2026! This holiday season, floral designers are invited to put their creativity to the test and showca",
+   "headline": "Флористический конкурс праздничного дизайна Hello Amaryllis",
+   "summary": "Проект Hello Amaryllis и платформа Master Florist запустили творческий конкурс с акцентом на амариллисы.",
+   "msg": [
+    357
+   ]
   }
  ],
  "slots": [
@@ -2484,7 +2497,8 @@
   "2027-01-02 13:30",
   "2027-01-02 15:00",
   "2027-01-02 16:30",
-  "2027-01-02 18:00"
+  "2027-01-02 18:00",
+  "2027-01-02 19:15"
  ],
  "photo_hashes": [
   "16916250468556030",
@@ -2817,6 +2831,7 @@
   "522205622141657088",
   "18374411877583360000",
   "18442513153774919455",
-  "2251619597262002176"
+  "2251619597262002176",
+  "513154408460525343"
  ]
 }
