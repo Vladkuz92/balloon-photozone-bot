@@ -142706,6 +142706,33 @@
    "img": "https://i.pinimg.com/736x/11/97/19/119719eecc90c7561c2cbd19b196988b.jpg",
    "src": "pin-mix-mayshelleb",
    "seen": "2027-01-02"
+  },
+  "https://www.pinterest.com/pin/e1_afqpshywvywps2qpismxxo6df6asriwt--ixrfjswdqk_4fkdssf": {
+   "title": "It’s closing day 🥰#realtor #novaarealty #realtorlife #buyingahome",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShywVywPS2qPIsmXXO6DF6ASrIwT--IxrFjSWdQK_4fKDsSF/",
+   "date": "",
+   "text": "It’s closing day 🥰#realtor #novaarealty #realtorlife #buyingahome",
+   "img": "https://i.pinimg.com/736x/b8/64/bb/b864bbe2c8ef5950a20fe75bec0ad49a.jpg",
+   "src": "pin-mix-cdambrosiobonil",
+   "seen": "2027-01-02"
+  },
+  "https://www.pinterest.com/pin/e1_afqpshywje_vkdngzdctfr0f_qfawsdfuwbcwcb5jmr4kzl6vk0v": {
+   "title": "Decor · alfred3709",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyWJe_vKdngZdCTFr0f_QfAwSDFUWBcwCB5jmR4KZL6VK0V/",
+   "date": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/61/90/18/61901858945f5ed512e197e7393c4304.jpg",
+   "src": "pin-mix-alfred3709",
+   "seen": "2027-01-02"
+  },
+  "https://www.pinterest.com/pin/e1_afqpshw3ieursp95ih7dl76hexla2jchx7u7bnypwnodvismsbeb": {
+   "title": "Decor · alfred3709",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw3iEUrsP95Ih7dL76HeXlA2jcHx7U7BNYPWnodVISmSBEB/",
+   "date": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/61/90/18/61901858945f5ed512e197e7393c4304.jpg",
+   "src": "pin-mix-alfred3709",
+   "seen": "2027-01-02"
   }
  },
  "crawled": {
@@ -146305,121 +146332,121 @@
   },
   "pin-mix-cdambrosiobonil": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 25,
    "error": ""
   },
   "pin-mix-alfred3709": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 25,
    "error": ""
   },
   "big-studio-boum": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-villa-eugenie": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-random-studio": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-marianne-guedin": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-superbien": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-studioxag": {
-   "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
-   "found": 60,
-   "error": ""
+   "fails": 1,
+   "at": "2027-01-02T18:01:28+02:00",
+   "found": 0,
+   "error": "HTTPSConnectionPool(host='studioxag.com', port=443): Read timed out. (read timeout=25)"
   },
   "big-millington-associates": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 5,
    "error": ""
   },
   "big-prop-studios": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 20,
    "error": ""
   },
   "big-veevers-carter": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 10,
    "error": ""
   },
   "big-rebecca-louise-law": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 33,
    "error": ""
   },
   "big-steve-messam": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 18,
    "error": ""
   },
   "big-don-de-l-amour": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 12,
    "error": ""
   },
   "big-lewis-miller-design": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 37,
    "error": ""
   },
   "big-raul-avila": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-daisy-balloon": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 32,
    "error": ""
   },
   "big-emmanuelle-moureaux": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 60,
    "error": ""
   },
   "big-dezign-format": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 17,
    "error": ""
   },
   "big-kingsmen": {
    "fails": 0,
-   "at": "2026-12-30T23:10:34+02:00",
+   "at": "2027-01-02T18:01:28+02:00",
    "found": 9,
    "error": ""
   },
